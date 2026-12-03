@@ -5936,5 +5936,55 @@
         "credit": "jean-louis Zimmermann from Moulins, FRANCE · CC BY 2.0"
       }
     ]
+  },
+  "par-mouffetard": {
+    "photos": [
+      {
+        "src": "images/galleries/par-mouffetard/1.jpg",
+        "alt": "Restaurant terraces along the cobbled Rue Mouffetard",
+        "source": "https://commons.wikimedia.org/wiki/File:Rue_Mouffetard,_Paris.jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Rue_Mouffetard%2C_Paris.jpg/960px-Rue_Mouffetard%2C_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "besopha · CC BY-SA 2.0"
+      },
+      {
+        "src": "images/galleries/par-mouffetard/2.jpg",
+        "alt": "A produce stall on Rue Mouffetard",
+        "source": "https://commons.wikimedia.org/wiki/File:Market,_Mouffetard,_Paris_15_October_2009.jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Market%2C_Mouffetard%2C_Paris_15_October_2009.jpg/960px-Market%2C_Mouffetard%2C_Paris_15_October_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Suvodeb Banerjee · CC BY 2.0"
+      },
+      {
+        "src": "images/galleries/par-mouffetard/3.jpg",
+        "alt": "Inside a cheese shop on Rue Mouffetard",
+        "source": "https://commons.wikimedia.org/wiki/File:Paris-Rue_Mouffetard-108-Kaese-2017-gje.jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Paris-Rue_Mouffetard-108-Kaese-2017-gje.jpg/960px-Paris-Rue_Mouffetard-108-Kaese-2017-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Gerd Eichmann · CC BY-SA 4.0"
+      }
+    ]
+  },
+  "par-butteauxcailles": {
+    "photos": [
+      {
+        "src": "images/galleries/par-butteauxcailles/1.jpg",
+        "alt": "A pink bookshop on Rue de la Butte-aux-Cailles",
+        "source": "https://commons.wikimedia.org/wiki/File:F9600_Paris_13e_rue_de_la_Butte_aux_Cailles_librairie_rwk.jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/F9600_Paris_13e_rue_de_la_Butte_aux_Cailles_librairie_rwk.jpg/960px-F9600_Paris_13e_rue_de_la_Butte_aux_Cailles_librairie_rwk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Mbzt · CC BY 4.0"
+      },
+      {
+        "src": "images/galleries/par-butteauxcailles/2.jpg",
+        "alt": "A leafy lane of small houses on the Butte-aux-Cailles",
+        "source": "https://commons.wikimedia.org/wiki/File:Butte_aux_Cailles_3,_Paris_31_May_2008.jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Butte_aux_Cailles_3%2C_Paris_31_May_2008.jpg/960px-Butte_aux_Cailles_3%2C_Paris_31_May_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "pierre bourru from Paris, France · CC BY 2.0"
+      },
+      {
+        "src": "images/galleries/par-butteauxcailles/3.jpg",
+        "alt": "Café tables on Rue de la Butte-aux-Cailles",
+        "source": "https://commons.wikimedia.org/wiki/File:Paris_13e_-_Rue_de_la_Butte-aux-Cailles_-_vue_est_4.jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Paris_13e_-_Rue_de_la_Butte-aux-Cailles_-_vue_est_4.jpg/960px-Paris_13e_-_Rue_de_la_Butte-aux-Cailles_-_vue_est_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Ordifana75 · CC BY-SA 3.0"
+      }
+    ]
   }
 }
