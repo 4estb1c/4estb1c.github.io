@@ -32,20 +32,6 @@
         "source": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8pe_bretonne_au_caramel_au_beurre_sal%C3%A9.jpg",
         "image_source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Cr%C3%A8pe_bretonne_au_caramel_au_beurre_sal%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "credit": "Arnaud 25 · CC BY-SA 4.0"
-      },
-      {
-        "src": "images/galleries/par-breizh/n2.jpg",
-        "alt": "Representative photo: a buckwheat galette with ham, egg and cheese",
-        "source": "https://commons.wikimedia.org/wiki/File:Galette_de_sarrasin_compl%C3%A8te_bretonne.jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/0/08/Galette_de_sarrasin_compl%C3%A8te_bretonne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Arnaud 25 · CC BY-SA 4.0"
-      },
-      {
-        "src": "images/galleries/par-breizh/n3.jpg",
-        "alt": "Representative photo: a buckwheat galette with a cup of cider",
-        "source": "https://commons.wikimedia.org/wiki/File:GaletteCidre.JPG",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/4/4c/GaletteCidre.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Ji-Elle · Public domain"
       }
     ]
   },
@@ -164,13 +150,6 @@
         "source": "https://commons.wikimedia.org/wiki/File:Berthillon,_29_rue_Saint-Louis-en-L%27Ile,_Paris_11_September_2019.jpg",
         "image_source": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Berthillon%2C_29_rue_Saint-Louis-en-L%27Ile%2C_Paris_11_September_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "credit": "Ricardalovesmonuments · CC BY-SA 4.0"
-      },
-      {
-        "src": "images/galleries/par-berthillon/n3.jpg",
-        "alt": "Scoop of chocolate ice cream with red fruit coulis from Berthillon",
-        "source": "https://www.flickr.com/photos/97844767@N00/501873416",
-        "image_source": "https://live.staticflickr.com/223/501873416_c93e021187_b.jpg",
-        "credit": "WordRidden · CC BY 2.0"
       }
     ]
   },
@@ -818,18 +797,18 @@
         "credit": "Dcollard · Public domain"
       },
       {
-        "src": "images/galleries/par-entrecote/n2.jpg",
-        "alt": "Steak frites at Le Relais de l'Entrecôte",
-        "source": "https://commons.wikimedia.org/wiki/File:Steak-frites_-_Le_Relais_de_l%27Entrec%C3%B4te_(Geneva).jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/6/68/Steak-frites_-_Le_Relais_de_l%27Entrec%C3%B4te_%28Geneva%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Dcollard · CC BY-SA 3.0"
+        "src": "images/galleries/par-entrecote/vent7.jpg",
+        "alt": "Representative photo: the lit awning of a Relais de l'Entrecôte at night",
+        "source": "https://www.flickr.com/photos/36504425@N05/4181252088",
+        "image_source": "https://live.staticflickr.com/2788/4181252088_27d1203f0d_b.jpg",
+        "credit": "visitingeu · CC BY-NC-SA 2.0"
       },
       {
-        "src": "images/galleries/par-entrecote/n3.jpg",
-        "alt": "Le Relais de l'Entrecôte",
-        "source": "https://www.flickr.com/photos/74105777@N00/499685133",
-        "image_source": "https://live.staticflickr.com/194/499685133_a0882f0dd6_b.jpg",
-        "credit": "adactio · CC BY 2.0"
+        "src": "images/galleries/par-entrecote/vent6.jpg",
+        "alt": "Representative photo: a Relais de l'Entrecôte terrace in the early evening",
+        "source": "https://www.flickr.com/photos/38927672@N03/7661966756",
+        "image_source": "https://live.staticflickr.com/7121/7661966756_371072faf7_b.jpg",
+        "credit": "rfzappala · CC BY-NC-SA 2.0"
       }
     ]
   },
@@ -891,31 +870,6 @@
         "source": "https://commons.wikimedia.org/wiki/File:Bourse_de_commerce,_Paris,_installation.jpg",
         "image_source": "https://upload.wikimedia.org/wikipedia/commons/5/59/Bourse_de_commerce%2C_Paris%2C_installation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "credit": "Gerda Arendt · CC BY-SA 4.0"
-      }
-    ]
-  },
-  "par-vedettes": {
-    "photos": [
-      {
-        "src": "images/galleries/par-vedettes/n1.jpg",
-        "alt": "Vedettes du Pont Neuf boat at its dock",
-        "source": "https://commons.wikimedia.org/wiki/File:Vedettes_du_Pont_Neuf,_Paris_5_July_2015.jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Vedettes_du_Pont_Neuf%2C_Paris_5_July_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Joe deSousa · CC0"
-      },
-      {
-        "src": "images/galleries/par-vedettes/n2.jpg",
-        "alt": "Representative photo: a Bateaux Mouches boat passing the Square du Vert-Galant at sunset",
-        "source": "https://www.flickr.com/photos/63234672@N04/9359792578",
-        "image_source": "https://live.staticflickr.com/7306/9359792578_9ca5949095_b.jpg",
-        "credit": "Mustang Joe · CC0"
-      },
-      {
-        "src": "images/galleries/par-vedettes/n3.jpg",
-        "alt": "The Pont Neuf glowing golden over the Seine",
-        "source": "https://www.flickr.com/photos/7691436@N06/13747326084",
-        "image_source": "https://live.staticflickr.com/7072/13747326084_6bbc94eafc_b.jpg",
-        "credit": "Lolowaro974 · CC BY-NC 2.0"
       }
     ]
   },
@@ -1398,13 +1352,6 @@
   "flo-cibreo": {
     "photos": [
       {
-        "src": "images/galleries/flo-cibreo/v1.jpg",
-        "alt": "A green sformato in tomato sauce at Trattoria Cibrèo",
-        "source": "https://www.flickr.com/photos/14315427@N00/7512018464",
-        "image_source": "https://live.staticflickr.com/7259/7512018464_29c26ee5fd_b.jpg",
-        "credit": "fabulousfabs · CC BY-NC 2.0 · adjusted"
-      },
-      {
         "src": "images/galleries/flo-cibreo/v2.jpg",
         "alt": "Representative photo: the wood-panelled room of Caffè Cibrèo, the trattoria's sister café",
         "source": "https://www.flickr.com/photos/70802036@N00/2868580089",
@@ -1824,11 +1771,11 @@
         "credit": "Dan Nguyen @ New York City · CC BY-NC 2.0"
       },
       {
-        "src": "images/galleries/par-chezjanou/n3.jpg",
-        "alt": "Dish served on a Chez Janou plate",
-        "source": "https://www.flickr.com/photos/32451477@N02/6854313698",
-        "image_source": "https://live.staticflickr.com/7251/6854313698_396163c836_b.jpg",
-        "credit": "Dan Nguyen @ New York City · CC BY-NC 2.0"
+        "src": "images/galleries/par-chezjanou/vjan0.jpg",
+        "alt": "Chez Janou's terrace lit up at night",
+        "source": "https://www.flickr.com/photos/10501421@N00/143096731",
+        "image_source": "https://live.staticflickr.com/55/143096731_7a3ef7ff8f_b.jpg",
+        "credit": "athomson · CC BY-SA 2.0"
       }
     ]
   },
@@ -3152,20 +3099,6 @@
         "source": "https://commons.wikimedia.org/wiki/File:Quai_Henri-IV_and_%C3%8Ele_Saint-Louis_from_Pont_Sully,_Paris_23_September_2016.jpg",
         "image_source": "https://upload.wikimedia.org/wikipedia/commons/2/22/Quai_Henri-IV_and_%C3%8Ele_Saint-Louis_from_Pont_Sully%2C_Paris_23_September_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "credit": "Guilhem Vellut from Paris, France · CC BY 2.0"
-      },
-      {
-        "src": "images/galleries/par-bonnie/n2.jpg",
-        "alt": "Representative photo: sunset light on the Seine in central Paris",
-        "source": "https://www.flickr.com/photos/63234672@N04/9101606755",
-        "image_source": "https://live.staticflickr.com/7350/9101606755_365630646b_b.jpg",
-        "credit": "Mustang Joe · CC0"
-      },
-      {
-        "src": "images/galleries/par-bonnie/n3.jpg",
-        "alt": "Representative photo: the Quai d'Anjou across the Seine nearby",
-        "source": "https://commons.wikimedia.org/wiki/File:Quai_d%27Anjou,_Paris_February_2012.jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Quai_d%27Anjou%2C_Paris_February_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Pierre (Rennes) from RENNES, FRANCE · CC BY 2.0"
       }
     ]
   },
@@ -3221,20 +3154,6 @@
         "source": "https://www.flickr.com/photos/10559879@N00/4372649344",
         "image_source": "https://live.staticflickr.com/2712/4372649344_1482693837_b.jpg",
         "credit": "avlxyz · CC BY-SA 2.0"
-      },
-      {
-        "src": "images/galleries/par-gillesmarchal/n2.jpg",
-        "alt": "Representative photo: a café on the Place Émile-Goudeau in Montmartre in golden light",
-        "source": "https://commons.wikimedia.org/wiki/File:Place_%C3%89mile-Goudeau,_Paris_November_2012_002.jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/1/11/Place_%C3%89mile-Goudeau%2C_Paris_November_2012_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Francisco Gonzalez · CC BY 2.0"
-      },
-      {
-        "src": "images/galleries/par-gillesmarchal/n3.jpg",
-        "alt": "Representative photo: flower-filled windows on Rue Lepic, Montmartre",
-        "source": "https://www.flickr.com/photos/85843392@N07/34330485720",
-        "image_source": "https://live.staticflickr.com/4172/34330485720_9bf7252849_b.jpg",
-        "credit": "C. B. Campbell · CC BY 2.0"
       }
     ]
   },
@@ -3328,13 +3247,6 @@
         "source": "https://commons.wikimedia.org/wiki/File:111_Rue_de_Vaugirard_Paris_2.jpg",
         "image_source": "https://upload.wikimedia.org/wikipedia/commons/0/07/111_Rue_de_Vaugirard_Paris_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "credit": "Benreis · CC BY-SA 4.0"
-      },
-      {
-        "src": "images/galleries/par-villamarquise/n3.jpg",
-        "alt": "Representative photo: two glasses of champagne with Christmas decorations",
-        "source": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B3%D0%BE%D0%B4_2022.jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/6/6d/%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B3%D0%BE%D0%B4_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Unknown authorUnknown author · CC0"
       }
     ]
   },
@@ -3413,11 +3325,18 @@
   "par-clubbarriere": {
     "photos": [
       {
-        "src": "images/galleries/par-clubbarriere/n1.jpg",
-        "alt": "Representative photo: a roulette wheel",
-        "source": "https://commons.wikimedia.org/wiki/File:Roulette_casino.JPG",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/4/49/Roulette_casino.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Oniff · CC BY-SA 4.0"
+        "src": "images/galleries/par-clubbarriere/vcas6.jpg",
+        "alt": "Representative photo: chips on a red card table",
+        "source": "https://www.flickr.com/photos/14771153@N04/6391473083",
+        "image_source": "https://live.staticflickr.com/7019/6391473083_29a7d22dbe_b.jpg",
+        "credit": "slgckgc · CC BY 2.0"
+      },
+      {
+        "src": "images/galleries/par-clubbarriere/vcas1.jpg",
+        "alt": "Representative photo: a royal flush and stacks of chips",
+        "source": "https://www.flickr.com/photos/59937401@N07/5857806294",
+        "image_source": "https://live.staticflickr.com/3289/5857806294_1256f1d949_b.jpg",
+        "credit": "Images_of_Money · CC BY 2.0"
       }
     ]
   },
@@ -3469,26 +3388,10 @@
     ]
   },
   "flo-anticotrippaio": {
-    "photos": [
-      {
-        "src": "images/galleries/flo-anticotrippaio/v1.jpg",
-        "alt": "Representative photo: a lampredotto sandwich, the Florentine tripe roll",
-        "source": "https://commons.wikimedia.org/wiki/File:Panino_lampredotto.jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Panino_lampredotto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Lamacchiacosta · CC BY-SA 4.0"
-      }
-    ]
+    "photos": []
   },
   "flo-vinattieri": {
-    "photos": [
-      {
-        "src": "images/galleries/flo-vinattieri/v1.jpg",
-        "alt": "Representative photo: a plate of stewed lampredotto with green and red sauces, served elsewhere in Florence",
-        "source": "https://www.flickr.com/photos/33997420@N00/14230982478",
-        "image_source": "https://live.staticflickr.com/5516/14230982478_c6332b6016_b.jpg",
-        "credit": "alchen_x · CC BY-SA 2.0"
-      }
-    ]
+    "photos": []
   },
   "flo-madova": {
     "photos": []
@@ -3632,13 +3535,6 @@
   },
   "flo-zaza": {
     "photos": [
-      {
-        "src": "images/galleries/flo-zaza/v1.jpg",
-        "alt": "Representative photo: a plate of ribollita, the Tuscan bread and vegetable soup",
-        "source": "https://www.flickr.com/photos/27454212@N00/16156130779",
-        "image_source": "https://live.staticflickr.com/7481/16156130779_54cc02a287_b.jpg",
-        "credit": "Kent Wang · CC BY-SA 2.0"
-      },
       {
         "src": "images/galleries/flo-zaza/v2.jpg",
         "alt": "Representative photo: pappardelle with wild boar",
@@ -4725,13 +4621,6 @@
         "credit": "Benoît Prieur · CC0"
       },
       {
-        "src": "images/galleries/par-broceliande/n2.jpg",
-        "alt": "Representative photo: a crêpe with chocolate, caramel and nuts",
-        "source": "https://commons.wikimedia.org/wiki/File:Cr%C3%AApe_chocolat-caramel_01.jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Cr%C3%AApe_chocolat-caramel_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Kev22 · CC BY 4.0"
-      },
-      {
         "src": "images/galleries/par-broceliande/n3.jpg",
         "alt": "Representative photo: a crêpe covered in orange slices and strawberries",
         "source": "https://commons.wikimedia.org/wiki/File:Cr%C3%AApe_Suzette_%C8%99i_%C8%99oricel.jpg",
@@ -4816,13 +4705,6 @@
         "source": "https://commons.wikimedia.org/wiki/File:Cr%C3%A9pe_Suzette_001.jpg",
         "image_source": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Cr%C3%A9pe_Suzette_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "credit": "Ocdp · CC0"
-      },
-      {
-        "src": "images/galleries/par-breizhodeon/n2.jpg",
-        "alt": "Representative photo: a buckwheat crêpe with caramel, cream and almonds",
-        "source": "https://commons.wikimedia.org/wiki/File:Cr%C3%AApe_dessert_%C3%A0_base_de_caramel_au_beurre_sal%C3%A9_(Le_Bouchon_Breton)_en_f%C3%A9vrier_2022.jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/0/08/Cr%C3%AApe_dessert_%C3%A0_base_de_caramel_au_beurre_sal%C3%A9_%28Le_Bouchon_Breton%29_en_f%C3%A9vrier_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Benoît Prieur · CC0"
       },
       {
         "src": "images/galleries/par-breizhodeon/n3.jpg",
