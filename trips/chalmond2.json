@@ -41,45 +41,6 @@
  ],
  "places": [
   {
-   "id": "par-asdufallafel",
-   "name": "L'As du Fallafel",
-   "lat": 48.85737,
-   "lng": 2.35912,
-   "city": "Paris",
-   "mapQuery": "L'As du Fallafel, 34 Rue des Rosiers",
-   "photoQuery": "Rue des Rosiers Paris",
-   "photoExclude": [
-    "23ruedesrosiers2"
-   ]
-  },
-  {
-   "id": "par-breizh",
-   "name": "Breizh Café",
-   "lat": 48.86065,
-   "lng": 2.36255,
-   "city": "Paris",
-   "source": "https://breizhcafe.com/",
-   "mapQuery": "Breizh Café, 109 Rue Vieille du Temple",
-   "photoQuery": "galette bretonne crêpe",
-   "photoExclude": [
-    "farine de bl",
-    "postcard",
-    "carte"
-   ],
-   "photoFiles": [
-    "File:Galette étape 02.jpg"
-   ]
-  },
-  {
-   "id": "par-enfantsrouges",
-   "name": "Marché des Enfants Rouges",
-   "lat": 48.86277,
-   "lng": 2.36181,
-   "city": "Paris",
-   "mapQuery": "Marché des Enfants Rouges, 39 Rue de Bretagne",
-   "photoQuery": "Marché des Enfants Rouges"
-  },
-  {
    "id": "par-carnavalet",
    "name": "Musée Carnavalet",
    "lat": 48.85754,
@@ -92,22 +53,6 @@
     "Musée Carnavalet garden",
     "Musée Carnavalet interior",
     "Hôtel Carnavalet courtyard"
-   ]
-  },
-  {
-   "id": "par-victorhugo",
-   "name": "Maison de Victor Hugo",
-   "lat": 48.85469,
-   "lng": 2.36643,
-   "city": "Paris",
-   "source": "https://www.maisonsvictorhugo.paris.fr/en",
-   "mapQuery": "Maison de Victor Hugo, 6 Place des Vosges",
-   "photoQuery": "Maison de Victor Hugo",
-   "photoExclude": [
-    "Carjat",
-    "Victor Hugo by",
-    "bust",
-    "buste"
    ]
   },
   {
@@ -225,20 +170,6 @@
    "photoFiles": [
     "File:Victor Hugo dit du Palais Royal Musée Rodin S.6686 Paris.jpg",
     "File:Jardin du Palais-Royal, Paris.jpg"
-   ]
-  },
-  {
-   "id": "par-orangerie",
-   "name": "Musée de l'Orangerie",
-   "lat": 48.86379,
-   "lng": 2.32262,
-   "city": "Paris",
-   "source": "https://www.musee-orangerie.fr/en",
-   "mapQuery": "Musée de l'Orangerie",
-   "photoQuery": "Musée de l'Orangerie",
-   "photoFiles": [
-    "File:Musée de L'Orangerie Water Lilies Room.jpg",
-    "File:Grand bassin octogonal Jardin des Tuileries 003.jpg"
    ]
   },
   {
@@ -454,24 +385,6 @@
    ]
   },
   {
-   "id": "par-conciergerie",
-   "name": "Conciergerie",
-   "lat": 48.85636,
-   "lng": 2.34561,
-   "city": "Paris",
-   "source": "https://www.paris-conciergerie.fr/en",
-   "mapQuery": "La Conciergerie",
-   "photoQuery": "Conciergerie Paris",
-   "photoExclude": [
-    "Edridge",
-    "Yale"
-   ],
-   "photoFiles": [
-    "File:Paris, Conciergerie -- 2014 -- 1320.jpg",
-    "File:Paris, Conciergerie, Horloge de Charles V -- 2014 -- 1324.jpg"
-   ]
-  },
-  {
    "id": "par-shakespeare",
    "name": "Shakespeare and Company",
    "lat": 48.85257,
@@ -483,33 +396,6 @@
    "photoFiles": [
     "File:Shakespeare and Company, Paris 1.jpg",
     "File:Shakespeare and Company Bookstore in Paris, France 02.jpg"
-   ]
-  },
-  {
-   "id": "par-pantheon",
-   "name": "Panthéon",
-   "lat": 48.84622,
-   "lng": 2.3464,
-   "city": "Paris",
-   "source": "https://www.paris-pantheon.fr/en",
-   "mapQuery": "Panthéon",
-   "photoQuery": "Panthéon Paris",
-   "photoFiles": [
-    "File:Panthéon de Paris in July 2022 (2).jpg",
-    "File:Panthéon de Paris (Dome).jpg"
-   ]
-  },
-  {
-   "id": "par-comptoir",
-   "name": "Le Comptoir du Relais",
-   "lat": 48.85214,
-   "lng": 2.33892,
-   "city": "Paris",
-   "mapQuery": "Le Comptoir du Relais, 9 Carrefour de l'Odéon",
-   "photoQuery": "Carrefour de l'Odéon",
-   "photoFiles": [
-    "File:9 carrefour de l'Odéon Paris 2.jpg",
-    "File:Carrefour de l'Odéon, Paris 6e 3.jpg"
    ]
   },
   {
@@ -678,16 +564,6 @@
    "city": "Paris",
    "mapQuery": "Galerie Vivienne",
    "photoQuery": "Galerie Vivienne"
-  },
-  {
-   "id": "par-bourse",
-   "name": "Bourse de Commerce, Pinault Collection",
-   "lat": 48.86283,
-   "lng": 2.34283,
-   "city": "Paris",
-   "source": "https://www.pinaultcollection.com/en/boursedecommerce",
-   "mapQuery": "Bourse de Commerce, Pinault Collection",
-   "photoQuery": "Bourse de Commerce Pinault Collection"
   },
   {
    "id": "par-vedettes",
@@ -1424,17 +1300,6 @@
    "photoFiles": []
   },
   {
-   "id": "rom-flavio",
-   "name": "Flavio al Velavevodetto",
-   "lat": 41.8762,
-   "lng": 12.4745,
-   "city": "Rome",
-   "source": "https://www.ristorantevelavevodetto.it/",
-   "mapQuery": "Flavio al Velavevodetto, Via di Monte Testaccio 97",
-   "photoQuery": "Monte Testaccio",
-   "photoFiles": []
-  },
-  {
    "id": "par-bonnie",
    "name": "Bonnie at SO/ Paris",
    "lat": 48.849983,
@@ -1486,53 +1351,6 @@
    "mapQuery": "L'Éclair de Génie, 14 Rue Pavée",
    "photoQuery": "Rue Pavée Paris",
    "source": "https://www.visitparisregion.com/fr/l-eclair-de-genie",
-   "photoFiles": []
-  },
-  {
-   "id": "par-villagestpaul",
-   "name": "Village Saint-Paul",
-   "lat": 48.852713,
-   "lng": 2.360881,
-   "city": "Paris",
-   "mapQuery": "Village Saint-Paul, Rue Saint-Paul",
-   "photoQuery": "Village Saint-Paul Paris",
-   "source": "https://parisjetaime.com/eng/culture/le-village-saint-paul-le-marais-p1368",
-   "photoFiles": [
-    "File:P1270246 Paris IV Village Saint-Paul rwk.jpg",
-    "File:Village Saint-Paul @ Le Marais @ Paris (29254277246).jpg"
-   ]
-  },
-  {
-   "id": "par-kooples",
-   "name": "The Kooples, Rue des Rosiers",
-   "lat": 48.857757,
-   "lng": 2.358119,
-   "city": "Paris",
-   "mapQuery": "The Kooples, 31 Rue des Rosiers",
-   "photoQuery": "Rue des Rosiers Paris",
-   "source": "https://parisjetaime.com/shopping/the-kooples-p2429",
-   "photoFiles": []
-  },
-  {
-   "id": "par-kiloshop",
-   "name": "Kilo Shop Le Marais",
-   "lat": 48.857321,
-   "lng": 2.354757,
-   "city": "Paris",
-   "mapQuery": "Kilo Shop, 69 Rue de la Verrerie",
-   "photoQuery": "Rue de la Verrerie Paris",
-   "source": "https://www.visitparisregion.com/en/kilo-shop-le-marais",
-   "photoFiles": []
-  },
-  {
-   "id": "par-freepstar",
-   "name": "Free'P'Star",
-   "lat": 48.855852,
-   "lng": 2.358864,
-   "city": "Paris",
-   "mapQuery": "Free'P'Star, 20 Rue de Rivoli",
-   "photoQuery": "Rue de Rivoli Saint-Paul Paris",
-   "source": "https://www.visitparisregion.com/en/free-p-star",
    "photoFiles": []
   },
   {
@@ -1659,39 +1477,6 @@
    "photoFiles": []
   },
   {
-   "id": "par-kiliwatch",
-   "name": "Kiliwatch",
-   "lat": 48.864834,
-   "lng": 2.345527,
-   "city": "Paris",
-   "mapQuery": "Kiliwatch, 64 Rue Tiquetonne",
-   "photoQuery": "Rue Tiquetonne Paris",
-   "source": "https://parisjetaime.com/shopping/kiliwatch-p2129",
-   "photoFiles": []
-  },
-  {
-   "id": "par-resetbar",
-   "name": "Reset arcade bar",
-   "lat": 48.863368,
-   "lng": 2.348267,
-   "city": "Paris",
-   "mapQuery": "Reset, 17 Rue du Cygne",
-   "photoQuery": "Rue du Cygne Paris",
-   "source": "https://www.timeout.com/paris/en/bars-and-pubs/reset-bar",
-   "photoFiles": []
-  },
-  {
-   "id": "par-danico",
-   "name": "Danico",
-   "lat": 48.86712,
-   "lng": 2.339294,
-   "city": "Paris",
-   "mapQuery": "Danico, 6 Rue Vivienne",
-   "photoQuery": "Galerie Vivienne",
-   "source": "https://www.timeout.com/paris/en/bars-and-pubs/danico",
-   "photoFiles": []
-  },
-  {
    "id": "par-gaudard",
    "name": "Sébastien Gaudard, Tuileries tearoom",
    "lat": 48.864112,
@@ -1793,16 +1578,6 @@
    "mapQuery": "Le Bar Botaniste, 10 Avenue d'Iéna",
    "photoQuery": "Shangri-La Hotel Paris",
    "source": "https://parisjetaime.com/eng/restaurant/le-bar-botaniste-p700"
-  },
-  {
-   "id": "par-terrass",
-   "name": "Terrass'' Hotel rooftop",
-   "lat": 48.886471,
-   "lng": 2.333126,
-   "city": "Paris",
-   "mapQuery": "Terrass'' Hotel, 12 Rue Joseph de Maistre",
-   "photoQuery": "Terrass Hotel Montmartre",
-   "source": "https://en.terrass-hotel.com/bar-rooftop"
   },
   {
    "id": "par-funiculaire",
@@ -1992,16 +1767,6 @@
    "mapQuery": "Benheart, Via dei Calzaiuoli 78r",
    "photoQuery": "Via dei Calzaiuoli Firenze",
    "source": "https://www.benheart.it/pages/boutiques"
-  },
-  {
-   "id": "flo-giorgio1966",
-   "name": "Giorgio 1966 Leather Factory",
-   "lat": 43.7753,
-   "lng": 11.2532,
-   "city": "Florence",
-   "mapQuery": "Giorgio 1966, Via del Canto de' Nelli 34r",
-   "photoQuery": "Mercato di San Lorenzo Firenze",
-   "source": "https://visitflorence.com/what-to-do-in-florence/shopping/buying-leather-in-florence.html"
   },
   {
    "id": "flo-madova",
@@ -2432,16 +2197,6 @@
    "mapQuery": "Palazzo Medici Riccardi, Via Cavour 3",
    "photoQuery": "Benozzo Gozzoli Magi Chapel",
    "source": "https://www.italia.it/it/toscana/firenze/luoghi-della-cultura/palazzo-medici-riccardi"
-  },
-  {
-   "id": "flo-themall",
-   "name": "The Mall Firenze",
-   "lat": 43.7003,
-   "lng": 11.457,
-   "city": "Florence",
-   "mapQuery": "The Mall Firenze, Via Europa 8, Leccio",
-   "photoQuery": "The Mall Leccio Reggello",
-   "source": "https://www.trenitalia.com/it/servizi/the-mall.html"
   },
   {
    "id": "rom-rosciolicaffe",
@@ -2949,6 +2704,118 @@
     "Fontana delle Rane",
     "Palazzo del Ragno Coppedè"
    ]
+  },
+  {
+   "id": "par-carettevosges",
+   "name": "Carette, Place des Vosges",
+   "lat": 48.856312,
+   "lng": 2.36556,
+   "city": "Paris",
+   "mapQuery": "Carette, 25 Place des Vosges",
+   "photoQuery": "Place des Vosges arcades café"
+  },
+  {
+   "id": "par-sully",
+   "name": "Hôtel de Sully and Place des Vosges",
+   "lat": 48.854636,
+   "lng": 2.363688,
+   "city": "Paris",
+   "mapQuery": "Hôtel de Sully, 62 Rue Saint-Antoine",
+   "photoQuery": "Hôtel de Sully and Place des Vosges"
+  },
+  {
+   "id": "par-couvreur",
+   "name": "Yann Couvreur",
+   "lat": 48.857447,
+   "lng": 2.358857,
+   "city": "Paris",
+   "mapQuery": "Yann Couvreur, 23 bis Rue des Rosiers",
+   "photoQuery": "Yann Couvreur"
+  },
+  {
+   "id": "par-hoteldeville",
+   "name": "Hôtel de Ville",
+   "lat": 48.856426,
+   "lng": 2.352528,
+   "city": "Paris",
+   "mapQuery": "Hôtel de Ville de Paris",
+   "photoQuery": "Hôtel de Ville"
+  },
+  {
+   "id": "par-gillesmarchal",
+   "name": "Pâtisserie Gilles Marchal",
+   "lat": 48.885621,
+   "lng": 2.337819,
+   "city": "Paris",
+   "mapQuery": "Gilles Marchal, 9 Rue Ravignan",
+   "photoQuery": "Pâtisserie Gilles Marchal"
+  },
+  {
+   "id": "par-tuileriesxmas",
+   "name": "Tuileries Christmas market",
+   "lat": 48.863566,
+   "lng": 2.326955,
+   "city": "Paris",
+   "mapQuery": "Jardin des Tuileries",
+   "source": "https://www.thisisparis.blog/christmas-markets-paris/",
+   "photoQuery": "Tuileries Christmas market"
+  },
+  {
+   "id": "par-marly",
+   "name": "Café Marly",
+   "lat": 48.861643,
+   "lng": 2.33593,
+   "city": "Paris",
+   "mapQuery": "Le Café Marly, 93 Rue de Rivoli",
+   "photoQuery": "Café Marly"
+  },
+  {
+   "id": "par-epicerie",
+   "name": "La Grande Épicerie de Paris",
+   "lat": 48.850004,
+   "lng": 2.323283,
+   "city": "Paris",
+   "mapQuery": "La Grande Épicerie de Paris, 38 Rue de Sèvres",
+   "photoQuery": "La Grande Épicerie de Paris"
+  },
+  {
+   "id": "par-grandpalais",
+   "name": "Grand Palais ice rink",
+   "lat": 48.866161,
+   "lng": 2.312223,
+   "city": "Paris",
+   "mapQuery": "Grand Palais, Avenue Winston Churchill",
+   "source": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/56582-the-grand-palais-giant-ice-rink-returns-for-christmas-2026-ticket-sales-kick-off",
+   "photoQuery": "Grand Palais ice rink"
+  },
+  {
+   "id": "par-trainbleu",
+   "name": "Le Train Bleu",
+   "lat": 48.84485,
+   "lng": 2.37352,
+   "city": "Paris",
+   "mapQuery": "Le Train Bleu, Gare de Lyon",
+   "source": "https://www.le-train-bleu.com/en/",
+   "photoQuery": "Le Train Bleu"
+  },
+  {
+   "id": "par-bateaux",
+   "name": "Bateaux Parisiens, Port de la Bourdonnais",
+   "lat": 48.860502,
+   "lng": 2.29399,
+   "city": "Paris",
+   "mapQuery": "Bateaux Parisiens, Port de la Bourdonnais",
+   "source": "https://www.bateauxparisiens.com/en.html",
+   "photoQuery": "Bateaux Parisiens, Port de la Bourdonnais"
+  },
+  {
+   "id": "par-eiffelnight",
+   "name": "The Eiffel Tower after midnight",
+   "lat": 48.85837,
+   "lng": 2.294481,
+   "city": "Paris",
+   "mapQuery": "Tour Eiffel",
+   "photoQuery": "The Eiffel Tower after midnight"
   }
  ],
  "days": [
@@ -2957,7 +2824,7 @@
    "label": "Wed · Arrive in Paris",
    "date": "Dec 30",
    "hotel": "par-lodgein",
-   "tagline": "Land at 1 PM, then a whole afternoon in the Marais: falafel, leather and vintage shops, Notre-Dame lit up, and a rooftop nightcap.",
+   "tagline": "A slow, sweet first afternoon: the Place des Vosges, pastries, ice cream, Notre-Dame at dusk, and dinner in the Marais.",
    "blocks": [
     {
      "time": "2 PM",
@@ -2988,46 +2855,23 @@
      ]
     },
     {
-     "time": "3 PM",
-     "title": "Late lunch on the Rue des Rosiers",
-     "text": "The famous pita stuffed with falafel, fried eggplant, and tahini. Eat it standing on the street. The line moves fast.",
-     "note": "Closed Friday evening and Saturday.",
+     "time": "2:45 PM",
+     "title": "Tea and pastries at Carette on the Place des Vosges",
      "stops": [
-      "par-asdufallafel"
+      "par-carettevosges"
      ],
      "mode": "transit",
-     "nearby": [
-      {
-       "id": "par-breizh",
-       "text": "Buckwheat galettes and salted-butter caramel crêpes with Breton cider. Sit-down and calm."
-      },
-      {
-       "id": "par-enfantsrouges",
-       "text": "Paris's oldest covered market, with Moroccan, Japanese, and Italian stalls at shared tables."
-      },
-      {
-       "id": "par-kooples",
-       "text": "A French label known for slim leather jackets, a few doors from L'As du Fallafel. Mid-priced and open daily."
-      },
-      {
-       "id": "par-eclairdegenie",
-       "text": "Christophe Adam's éclair shop on Rue Pavée. Glossy, inventive flavors like salted caramel and passion fruit."
-      },
-      {
-       "id": "par-freepstar",
-       "text": "A cramped, cheap vintage shop on Rue de Rivoli with racks of leather jackets. Open daily from 11 AM."
-      }
-     ]
+     "text": "Start in a tearoom under the arcades of the oldest square in Paris. Have a late lunch, a thick hot chocolate, and a pastry.",
+     "note": "Check holiday hours. Expect a short wait for a table."
     },
     {
      "time": "3:45 PM",
-     "title": "Place des Vosges and the Marais courtyards",
-     "text": "Walk the arcades around the Place des Vosges, the oldest square in Paris. Then slip into the hidden cobbled courtyards of Village Saint-Paul, full of antique dealers.",
-     "note": "Enter Village Saint-Paul through the arcades on Rue Saint-Paul or Rue Charlemagne.",
+     "title": "Place des Vosges and the Hôtel de Sully",
      "stops": [
-      "par-villagestpaul"
+      "par-sully"
      ],
      "mode": "walking",
+     "text": "Walk the red-brick arcades around the square. Then cut through the garden door into the carved stone courtyard of the Hôtel de Sully.",
      "nearby": [
       {
        "id": "par-carnavalet",
@@ -3036,47 +2880,57 @@
       {
        "id": "par-merci",
        "text": "A three-floor design and homeware store with a used-book café."
-      },
+      }
+     ]
+    },
+    {
+     "time": "4:15 PM",
+     "title": "A sweet walk to the islands",
+     "stops": [
+      "par-couvreur",
+      "par-berthillon"
+     ],
+     "mode": "walking",
+     "text": "Pick up a pastry at Yann Couvreur on Rue des Rosiers. Then cross to Île Saint-Louis for Berthillon ice cream.",
+     "note": "Berthillon is usually closed Monday and Tuesday, so Wednesday works.",
+     "nearby": [
       {
        "id": "par-genin",
        "text": "Jacques Genin makes the best caramels in Paris. Go upstairs for a millefeuille assembled to order and a thick hot chocolate."
       },
       {
-       "id": "par-kiloshop",
-       "text": "Vintage sold by weight. Leather jackets go for about €30 a kilo, so a jacket can cost under €50."
+       "id": "par-eclairdegenie",
+       "text": "Christophe Adam's éclair shop on Rue Pavée. Glossy, inventive flavors like salted caramel and passion fruit."
       }
      ]
     },
     {
-     "time": "5:15 PM",
+     "time": "5 PM",
      "title": "Notre-Dame at dusk",
      "text": "Walk across to the islands and into the restored cathedral as the light fades. Entry is free.",
-     "note": "Reserve a free timed slot on the cathedral's site to skip most of the line. It closes around 7 PM on weekdays. Stop at Berthillon on Île Saint-Louis for ice cream.",
+     "note": "Reserve a free timed slot on the cathedral's site to skip most of the line. It closes around 7 PM on weekdays.",
      "stops": [
       "par-notredame"
      ],
-     "mode": "walking",
-     "nearby": [
-      {
-       "id": "par-berthillon",
-       "text": "The island's classic ice cream maker. Salted caramel and wild strawberry."
-      }
-     ]
+     "mode": "walking"
     },
     {
      "time": "6:15 PM",
-     "title": "Leather and vintage in the Marais",
-     "text": "Walk back into the Marais and shop Rue de Rivoli and Rue des Rosiers. Try on jackets at The Kooples, then dig through the vintage racks at Free'P'Star.",
-     "note": "Most Marais shops close around 7:30 or 8 PM. Both shops are a 15-minute walk from Chez Janou.",
+     "title": "The Seine, Shakespeare and Company, and the Hôtel de Ville",
      "stops": [
-      "par-kooples",
-      "par-freepstar"
+      "par-shakespeare",
+      "par-hoteldeville"
      ],
      "mode": "walking",
+     "text": "Browse the bookshop facing Notre-Dame and buy a book to get its stamp. Then walk back over the river to the Hôtel de Ville, lit up for the holidays.",
      "nearby": [
       {
-       "id": "par-kiloshop",
-       "text": "Vintage by the kilo, where a leather jacket can cost under €50."
+       "id": "par-odette",
+       "text": "A tiny shop selling choux cream puffs in flavors like pistachio and salted caramel. A box of six is about €10."
+      },
+      {
+       "id": "par-vertgalant",
+       "text": "The leafy tip of the Île de la Cité, right by the cruise dock. It is lovely after dark."
       }
      ]
     },
@@ -3135,10 +2989,6 @@
        "text": "A speakeasy hidden behind a pizzeria's freezer door."
       },
       {
-       "id": "par-moonshiner",
-       "text": "A speakeasy hidden behind the freezer door of a pizzeria near Bastille. Walk straight through Da Vito and push the cold-room door."
-      },
-      {
        "id": "par-candelaria",
        "text": "A speakeasy behind a taqueria, a block away."
       },
@@ -3159,53 +3009,55 @@
    "label": "Thu · New Year's Eve",
    "date": "Dec 31",
    "hotel": "par-lodgein",
-   "tagline": "The Louvre, the Tuileries, and Galeries Lafayette by day. Then dinner at Villa Marquise and midnight facing the Eiffel Tower.",
+   "tagline": "Montmartre pastries, a grand old lunch hall, Christmas lights, and dinner. Then midnight on the Seine by the Eiffel Tower.",
    "blocks": [
     {
-     "time": "9 AM",
-     "title": "Musée du Louvre",
-     "text": "Go at opening and see the big three first: the Mona Lisa, the Winged Victory, and the Venus de Milo. Then the Napoleon III apartments.",
-     "note": "Timed ticket required, about €32 for non-EU visitors. Closed Tuesdays and Jan 1, so today is the day.",
+     "time": "10 AM",
+     "title": "Pastries in Abbesses",
      "stops": [
-      "par-louvre"
+      "par-gillesmarchal",
+      "par-grenierapain"
      ],
      "mode": "transit",
+     "text": "Start the last day of the year in Montmartre. Get madeleines and a pastry at Gilles Marchal, and a warm croissant at Le Grenier à Pain.",
+     "note": "Check holiday hours.",
      "nearby": [
       {
-       "id": "par-bourse",
-       "text": "François Pinault's contemporary art under a restored dome by Tadao Ando. A 10-minute walk east."
+       "id": "par-jetaime",
+       "text": "A wall of 'I love you' in 250 languages."
+      }
+     ]
+    },
+    {
+     "time": "10:45 AM",
+     "title": "Sacré-Cœur and the lanes of Montmartre",
+     "stops": [
+      "par-sacrecoeur"
+     ],
+     "mode": "walking",
+     "text": "Wander up to the basilica for the view over the whole city. Then come down past the Place du Tertre and the Rue de l'Abreuvoir.",
+     "note": "The funicular takes one Métro ticket.",
+     "nearby": [
+      {
+       "id": "par-funiculaire",
+       "text": "A two-minute funicular up the hill to Sacré-Cœur. It costs one Métro ticket, and you must validate a new one at the gate."
       },
       {
-       "id": "par-stohrer",
-       "text": "The oldest pâtisserie in Paris, open since 1730 on Rue Montorgueil. Get the baba au rhum, which they invented."
-      },
-      {
-       "id": "par-kiliwatch",
-       "text": "A huge vintage store near Les Halles with a big wall of leather jackets. Open Monday to Saturday from 10:30 AM."
-      },
-      {
-       "id": "par-resetbar",
-       "text": "A bar with free retro arcade cabinets near Les Halles. Play the old fighting and racing games with your drinks."
+       "id": "par-museemontmartre",
+       "text": "Renoir's old studio and gardens overlooking the last Montmartre vineyard."
       }
      ]
     },
     {
      "time": "12:30 PM",
-     "title": "Hot chocolate at Angelina",
-     "text": "Thick African hot chocolate and the Mont-Blanc chestnut pastry in a Belle Époque tearoom on the Rue de Rivoli.",
+     "title": "Long lunch at Bouillon Chartier",
      "stops": [
-      "par-angelina"
+      "par-chartier"
      ],
      "mode": "walking",
+     "text": "The original 1896 dining hall, all mirrors, brass racks, and waiters in long aprons. Classic French dishes at low prices.",
+     "note": "Go a little early. Check holiday hours.",
      "nearby": [
-      {
-       "id": "par-vivienne",
-       "text": "A mosaic-floored 1820s covered arcade with old bookshops, behind the Palais-Royal."
-      },
-      {
-       "id": "par-gaudard",
-       "text": "A pretty pastry tearoom facing the Tuileries, a block from Angelina. Quieter, with excellent Paris-Brest and hot chocolate."
-      },
       {
        "id": "par-victoires",
        "text": "An old-school bistro by the Place des Victoires with a cheap entrecôte under a sprig of thyme. Mains are cheap for Paris."
@@ -3214,25 +3066,6 @@
     },
     {
      "time": "2 PM",
-     "title": "The Tuileries and the Palais-Royal",
-     "text": "Walk off the hot chocolate across the Tuileries, then cut through the Palais-Royal's arcades and striped columns on the way to the covered passages.",
-     "stops": [
-      "par-palaisroyal"
-     ],
-     "mode": "walking",
-     "nearby": [
-      {
-       "id": "par-orangerie",
-       "text": "Monet's Water Lilies in two oval rooms at the end of the Tuileries. Skip it if the Louvre was enough. Book a slot if you go."
-      },
-      {
-       "id": "par-laduree",
-       "text": "The original 1862 Ladurée tearoom on Rue Royale, five minutes from the Orangerie. Buy a box of macarons or sit for a Saint-Honoré."
-      }
-     ]
-    },
-    {
-     "time": "3:30 PM",
      "title": "The covered passages",
      "text": "Walk through two glass-roofed 19th-century arcades. Passage des Panoramas has old engravers and stamp dealers. Passage Jouffroy has toy shops and the wax museum.",
      "note": "Panoramas is open 6 AM to midnight and Jouffroy 7 AM to 9:30 PM. Galeries Lafayette is a 10-minute walk.",
@@ -3243,35 +3076,76 @@
      "mode": "walking",
      "nearby": [
       {
+       "id": "par-vivienne",
+       "text": "A mosaic-floored 1820s covered arcade with old bookshops, behind the Palais-Royal."
+      },
+      {
+       "id": "par-stohrer",
+       "text": "The oldest pâtisserie in Paris, open since 1730 on Rue Montorgueil. Get the baba au rhum, which they invented."
+      },
+      {
        "id": "par-grevin",
        "text": "The wax museum at the mouth of Passage Jouffroy. Check its Dec 31 hours."
-      },
-      {
-       "id": "par-harrys",
-       "text": "The 1911 bar where the Bloody Mary was born, between Galeries Lafayette and the passages."
-      },
-      {
-       "id": "par-danico",
-       "text": "A top-50 world cocktail bar behind an Italian restaurant by the Galerie Vivienne. It opens at 6 PM."
       }
      ]
     },
     {
-     "time": "4:45 PM",
-     "title": "Galeries Lafayette",
-     "text": "See the giant Christmas tree under the stained-glass dome, then go up to the free rooftop terrace for the view.",
+     "time": "3 PM",
+     "title": "The giant Christmas tree at Galeries Lafayette",
+     "text": "See the giant tree under the stained-glass dome and the holiday windows. Then go up to the free rooftop terrace.",
      "stops": [
       "par-lafayette"
      ],
      "mode": "walking",
      "nearby": [
       {
-       "id": "par-printemps",
-       "text": "The other great department store, next door to Galeries Lafayette. Its Art Nouveau glass dome and big men's store are worth a look."
-      },
-      {
        "id": "par-grolet",
        "text": "Cédric Grolet's bakery sells famous trompe-l'œil fruit pastries and croissants. Open Wednesday to Sunday, 9 AM to 6 PM, with a line."
+      },
+      {
+       "id": "par-printemps",
+       "text": "The other great department store, next door to Galeries Lafayette. Its Art Nouveau glass dome and big men's store are worth a look."
+      }
+     ],
+     "note": "Check holiday hours."
+    },
+    {
+     "time": "4:15 PM",
+     "title": "Hot chocolate and a Mont-Blanc at Angelina",
+     "stops": [
+      "par-angelina"
+     ],
+     "mode": "transit",
+     "text": "Thick African hot chocolate and the Mont-Blanc chestnut pastry in a Belle Époque tearoom on the Rue de Rivoli.",
+     "note": "Expect a line. Check holiday hours.",
+     "nearby": [
+      {
+       "id": "par-gaudard",
+       "text": "A pretty pastry tearoom facing the Tuileries, a block from Angelina. Quieter, with excellent Paris-Brest and hot chocolate."
+      },
+      {
+       "id": "par-laduree",
+       "text": "The original 1862 Ladurée tearoom on Rue Royale, five minutes from the Orangerie. Buy a box of macarons or sit for a Saint-Honoré."
+      }
+     ]
+    },
+    {
+     "time": "5 PM",
+     "title": "Tuileries Christmas market at dusk",
+     "stops": [
+      "par-tuileriesxmas"
+     ],
+     "mode": "walking",
+     "text": "Cross the street into the gardens for the chalets, mulled wine, waffles, and rides as the lights come on.",
+     "note": "Listed as running through Jan 3. It may close early, around 7:30 PM, on Dec 31.",
+     "nearby": [
+      {
+       "id": "par-palaisroyal",
+       "text": "The arcades and striped columns of the Palais-Royal are a few minutes north."
+      },
+      {
+       "id": "par-harrys",
+       "text": "The 1911 bar where the Bloody Mary was born, between Galeries Lafayette and the passages."
       }
      ]
     },
@@ -3283,13 +3157,13 @@
      ],
      "mode": "transit",
      "text": "A flower-filled brasserie in Montparnasse with a covered, flowered terrace.",
-     "note": "Booked on the restaurant's form. Leave Galeries Lafayette by about 6:25 PM. Métro line 12 from Trinité to Falguière takes about 25 minutes with the walks. Leave dinner by 9:45 PM for the cruise. The restaurant's phone is +33 1 45 44 67 25."
+     "note": "Booked on the restaurant's form. Leave the Tuileries by 6:15 PM. Walk across the river to Rue du Bac and take Métro line 12 to Falguière, about 30 minutes in all. Concorde station shut early on New Year's Eve in 2025. Leave dinner by 9:45 PM for the cruise. The restaurant's phone is +33 1 45 44 67 25."
     },
     {
      "time": "10:30 PM",
      "title": "Midnight champagne cruise on the Seine",
      "stops": [
-      "par-eiffel"
+      "par-bateaux"
      ],
      "mode": "transit",
      "text": "Board the Bateaux Parisiens New Year's Eve cruise at the foot of the Eiffel Tower. It departs at 10:45 PM for a 1 hour 15 minute guided loop past the lit-up bridges and monuments out to the Statue of Liberty. At midnight the boat is on the Seine in front of the sparkling tower, with party favors. Each person gets a box with a 20 cl bottle of Pommery Pop champagne, a smoked salmon sesame bun, a duck foie gras roll with mango chutney, and macarons.",
@@ -3308,14 +3182,6 @@
        "text": "The Shangri-La's botanical cocktail bar is a few steps from the Trocadéro. Cocktails cost about €30. Usually open daily 6 PM to 2 AM. Ask ahead about a New Year's Eve booking or cover charge."
       },
       {
-       "id": "par-alexandre3",
-       "text": "The gilded bridge has a clear side view of the Eiffel Tower sparkle. It is calmer than the Trocadéro and close to the Champs-Élysées south entrance. Concorde, Champs-Élysées–Clemenceau, and Tuileries stations closed at 4 PM in 2025. Walk in from Invalides."
-      },
-      {
-       "id": "par-sacrecoeur",
-       "text": "The basilica steps look over the whole city. The mood is relaxed, with people popping bottles on the stairs. The Arc fireworks are far away from here and look small. Expect crowds on the steps and some loose firecrackers."
-      },
-      {
        "id": "par-arc",
        "text": "Skip unless you want the big crowd. The official show is on the Champs-Élysées. At 11:50 PM a light show is projected on the Arc de Triomphe, then fireworks start at midnight. This is the Times Square of Paris: a fenced avenue packed with hundreds of thousands of people from 7 PM, with bag checks. Étoile station closed at 2 PM in 2025. Go only if you want the big crowd."
       }
@@ -3325,7 +3191,7 @@
      "time": "12:15 AM",
      "title": "After midnight along the Seine",
      "stops": [
-      "par-eiffel",
+      "par-eiffelnight",
       "par-alexandre3"
      ],
      "mode": "walking",
@@ -3407,10 +3273,6 @@
       {
        "id": "par-carette",
        "text": "A 1927 tearoom on the Place du Trocadéro, open every day. Order the hot chocolate in a silver pot with a dish of whipped cream."
-      },
-      {
-       "id": "par-alexandre3",
-       "text": "The most ornate bridge in Paris, with gilded statues and old lamps. Walk it after dark with the Eiffel Tower in view."
       }
      ]
     },
@@ -3438,72 +3300,66 @@
   },
   {
    "id": "jan2",
-   "label": "Sat · Islands & Saint-Germain",
+   "label": "Sat · The Louvre & Saint-Germain",
    "date": "Jan 2",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Stained glass, bookshops, lunch, and shopping in Saint-Germain, then a Seine cruise, a bouillon, and a jazz cellar.",
+   "tagline": "The Louvre at opening, lunch facing the pyramid, Saint-Germain sweets and food halls, then a cruise, a bouillon, and a jazz cellar.",
    "blocks": [
     {
-     "time": "9:30 AM",
-     "title": "Sainte-Chapelle",
-     "text": "Fifteen walls of 13th-century stained glass. Morning light is best.",
-     "note": "Book a time slot. Expect an airport-style security line.",
+     "time": "9 AM",
+     "title": "A long morning at the Louvre",
+     "text": "Give it the time it deserves. See the Mona Lisa, the Winged Victory, and the Venus de Milo first. Then take the Napoleon III apartments and the French paintings slowly.",
+     "note": "Timed ticket required, about €32 for non-EU visitors. Closed Tuesdays and Jan 1.",
      "stops": [
-      "par-saintechapelle"
+      "par-louvre"
      ],
-     "mode": "transit",
-     "nearby": [
-      {
-       "id": "par-conciergerie",
-       "text": "The medieval prison where Marie Antoinette was held. A combined ticket covers both."
-      }
-     ]
+     "mode": "transit"
     },
     {
-     "time": "11 AM",
-     "title": "Shakespeare and Company",
-     "text": "The English-language bookshop facing Notre-Dame. Buy a book to get its stamp.",
+     "time": "1:30 PM",
+     "title": "Lunch at Café Marly under the Louvre arcades",
      "stops": [
-      "par-shakespeare"
+      "par-marly"
      ],
      "mode": "walking",
+     "text": "Sit on the covered terrace looking straight at the glass pyramid.",
+     "note": "Reserve, and ask for the terrace."
+    },
+    {
+     "time": "3 PM",
+     "title": "Macarons in Saint-Germain",
+     "stops": [
+      "par-herme"
+     ],
+     "mode": "walking",
+     "text": "Walk over the Pont des Arts to Pierre Hermé. Try the Ispahan with rose, lychee, and raspberry.",
      "nearby": [
       {
-       "id": "par-pantheon",
-       "text": "Foucault's pendulum and the crypt of Voltaire, Hugo, and Curie."
+       "id": "par-saintechapelle",
+       "text": "Fifteen walls of 13th-century stained glass. Morning light is best. Book an afternoon slot."
       },
       {
-       "id": "par-odette",
-       "text": "A tiny shop selling choux cream puffs in flavors like pistachio and salted caramel. A box of six is about €10."
+       "id": "par-pontdesarts",
+       "text": "The footbridge from the Louvre to the Left Bank."
       }
      ]
     },
     {
-     "time": "1 PM",
-     "title": "Lunch at Le Comptoir du Relais",
-     "text": "A tiny Saint-Germain bistro. At lunch it takes walk-ins for classic brasserie plates.",
+     "time": "4 PM",
+     "title": "Le Bon Marché and La Grande Épicerie",
      "stops": [
-      "par-comptoir"
+      "par-bonmarche",
+      "par-epicerie"
      ],
      "mode": "walking",
+     "text": "Browse the first department store in Paris. Then graze the food hall next door for cheese, chocolate, and pastries to take home.",
+     "note": "Check Saturday closing times.",
      "nearby": [
       {
-       "id": "par-herme",
-       "text": "Pierre Hermé's macarons are the best in Paris. Try the Ispahan with rose, lychee, and raspberry."
-      }
-     ]
-    },
-    {
-     "time": "2:30 PM",
-     "title": "Shopping in Saint-Germain",
-     "text": "Walk down Rue du Bac to Le Bon Marché, the first department store in Paris, with its food hall next door. Stop at Deyrolle on the way, a taxidermy shop open since 1831.",
-     "stops": [
-      "par-deyrolle",
-      "par-bonmarche"
-     ],
-     "mode": "walking",
-     "nearby": [
+       "id": "par-deyrolle",
+       "text": "A taxidermy shop open since 1831, on Rue du Bac on the way."
+      },
       {
        "id": "par-orsay",
        "text": "Impressionists in a Beaux-Arts train station, ten minutes north. Go only if you want a museum today. Book a slot."
@@ -3511,29 +3367,23 @@
      ]
     },
     {
-     "time": "5:15 PM",
-     "title": "La Samaritaine",
-     "text": "The restored Art Nouveau department store by the Pont Neuf. Look up at the glass roof and peacock fresco, and browse the leather and menswear floors.",
-     "note": "Open daily 10 AM to 8 PM, including Sundays. The Seine cruise leaves a few minutes' walk away.",
+     "time": "6 PM",
+     "title": "Evening Seine cruise",
+     "text": "An hour-long boat ride from the tip of the Île de la Cité as the bridges light up.",
      "stops": [
-      "par-samaritaine"
+      "par-vedettes"
      ],
      "mode": "walking",
      "nearby": [
       {
        "id": "par-vertgalant",
        "text": "The leafy tip of the Île de la Cité, right by the cruise dock. It is lovely after dark."
+      },
+      {
+       "id": "par-samaritaine",
+       "text": "The restored Art Nouveau department store by the Pont Neuf. Look up at the glass roof and peacock fresco."
       }
      ]
-    },
-    {
-     "time": "6:30 PM",
-     "title": "Seine cruise at dusk",
-     "text": "An hour-long boat ride from the tip of the Île de la Cité as the bridges light up.",
-     "stops": [
-      "par-vedettes"
-     ],
-     "mode": "walking"
     },
     {
      "time": "8 PM",
@@ -3569,11 +3419,11 @@
   },
   {
    "id": "jan3",
-   "label": "Sun · Versailles & Montmartre",
+   "label": "Sun · Versailles & the Grand Palais",
    "date": "Jan 3",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Versailles on its free first Sunday, then Montmartre at night: the funicular, Sacré-Cœur, a bouillon, and a rooftop.",
+   "tagline": "Versailles on its free first Sunday, then skating under the Grand Palais roof and a gilded last dinner.",
    "blocks": [
     {
      "time": "9 AM",
@@ -3605,62 +3455,30 @@
      "mode": "walking"
     },
     {
-     "time": "6 PM",
-     "title": "Sacré-Cœur and Montmartre at night",
-     "text": "Ride the funicular up from the bottom of the steps, then see the basilica lit up and the city below. Wander the Place du Tertre and down the Rue de l'Abreuvoir.",
+     "time": "6:30 PM",
+     "title": "Ice skating under the Grand Palais glass roof",
      "stops": [
-      "par-sacrecoeur"
+      "par-grandpalais"
      ],
      "mode": "transit",
-     "nearby": [
-      {
-       "id": "par-museemontmartre",
-       "text": "Renoir's old studio and gardens overlooking the last Montmartre vineyard."
-      },
-      {
-       "id": "par-jetaime",
-       "text": "A wall of 'I love you' in 250 languages."
-      },
-      {
-       "id": "par-funiculaire",
-       "text": "A two-minute funicular up the hill to Sacré-Cœur. It costs one Métro ticket, and you must validate a new one at the gate."
-      },
-      {
-       "id": "par-grenierapain",
-       "text": "A winner of the Paris best-baguette prize, just off Place des Abbesses. Grab a baguette tradition or a croissant. Closed Tuesday and Wednesday."
-      },
-      {
-       "id": "par-terrass",
-       "text": "A heated, covered rooftop bar with a view over Paris to the Eiffel Tower. No reservations, and cocktails start at 3:30 PM."
-      }
-     ],
-     "note": "The basilica stays open until 10:30 PM. The funicular takes one Métro ticket."
+     "text": "Skate, or just watch, on the giant rink under the restored glass dome.",
+     "note": "Book tickets online and check that it runs on Jan 3."
     },
     {
-     "time": "8 PM",
-     "title": "Dinner at Bouillon Pigalle",
-     "text": "A cheap, cheerful French canteen that opens every day of the year. Snails, duck confit, and profiteroles.",
-     "note": "No reservations. Expect a short queue.",
+     "time": "8:30 PM",
+     "title": "Dinner at Le Train Bleu",
      "stops": [
-      "par-bouillonpigalle"
+      "par-trainbleu"
      ],
-     "mode": "walking",
+     "mode": "transit",
+     "text": "A gilded 1900 dining room above Gare de Lyon, covered in painted ceilings. A grand last dinner in Paris.",
+     "note": "Reserve. Métro line 7 home needs one change, or take a short taxi.",
      "nearby": [
       {
-       "id": "par-chartier",
-       "text": "The original 1896 bouillon. Also open every day."
+       "id": "par-bouillonpigalle",
+       "text": "A cheap, cheerful French canteen that opens every day of the year."
       }
      ]
-    },
-    {
-     "time": "10 PM",
-     "title": "Nightcap on the Terrass'' rooftop",
-     "text": "Walk ten minutes uphill from Pigalle to a heated rooftop bar with a view across all of Paris. Watch the Eiffel Tower sparkle on the hour.",
-     "note": "Open to non-guests without a reservation. Check the Sunday closing time before you go.",
-     "stops": [
-      "par-terrass"
-     ],
-     "mode": "walking"
     }
    ]
   },
@@ -3676,9 +3494,13 @@
      "time": "Morning",
      "title": "Fly Paris → Florence",
      "text": "Direct flights from CDG or Orly to Florence take about 1 hour 50 minutes. Taxi from Florence airport to the center takes about 20 minutes.",
-     "note": "Book the flight. The Uffizi and Accademia close on Mondays, so today is for walking.",
+     "note": "Book the nonstop flight from the table at the end. The Uffizi and Accademia close on Mondays, so today is for walking.",
      "stops": [],
-     "mode": "none"
+     "mode": "none",
+     "link": {
+      "url": "https://www.google.com/travel/flights/search?tfs=GioSCjIwMjctMDEtMDQoAGoMCAMSCC9tLzA1cXRqcgwIAxIIL20vMDMxeTJAAUABSAGYAQI&hl=en&curr=USD",
+      "label": "See nonstop flights for 2 on Jan 4"
+     }
     },
     {
      "time": "1 PM",
@@ -3789,7 +3611,7 @@
    "date": "Jan 5",
    "year": "2027",
    "hotel": "flo-essence",
-   "tagline": "Bomboloni, the climb up Brunelleschi's dome, the market, a leather jacket, and dinner at Cibrèo.",
+   "tagline": "Bomboloni, the climb up Brunelleschi's dome, the market, a leather workshop, and dinner at Cibrèo.",
    "blocks": [
     {
      "time": "9:30 AM",
@@ -3798,8 +3620,7 @@
      "stops": [
       "flo-cucciolo"
      ],
-     "mode": "walking",
-     "nearby": []
+     "mode": "walking"
     },
     {
      "time": "10:30 AM",
@@ -3849,10 +3670,6 @@
       {
        "id": "flo-zaza",
        "text": "A big trattoria on the market square, open from 11 AM to 11 PM every day. Order the ribollita or the pappardelle with wild boar."
-      },
-      {
-       "id": "flo-giorgio1966",
-       "text": "A leather shop locals rate as fair, with jackets that can be altered or made to your measurements in a few days. Compare it with the San Lorenzo stalls next door before you buy anything there."
       },
       {
        "id": "flo-magichapel",
@@ -3913,7 +3730,7 @@
     },
     {
      "time": "5 PM",
-     "title": "Leather jacket at Scuola del Cuoio",
+     "title": "The Scuola del Cuoio leather school",
      "text": "A leather school founded after World War II in the old friars' rooms behind Santa Croce. You can watch artisans cut and stitch, and the jackets are made in-house. Prices are high, but the quality is real.",
      "note": "Closes around 6 PM, so go before the basilica if you want more time. Items it does not stock can be made to order and shipped. Florence's winter sales usually start in early January, so ask about discounts. Avoid jackets from San Lorenzo stalls: check for a vera pelle label, a stiff, thin hide, and pushy sellers.",
      "stops": [
@@ -3924,10 +3741,6 @@
       {
        "id": "flo-benheart",
        "text": "A young Florentine brand that makes all its leather jackets in Italy. It can make a jacket in another color or size in about a week and ship it home."
-      },
-      {
-       "id": "flo-themall",
-       "text": "A luxury outlet with Gucci, Prada, and Saint Laurent stores in the hills east of the city. The direct bus from near Santa Maria Novella takes under an hour each way, so it costs a half day."
       }
      ]
     },
@@ -4039,7 +3852,7 @@
      "nearby": [
       {
        "id": "flo-giannini",
-       "text": "A family bookbinder facing Palazzo Pitti since 1856, selling marbled paper, journals, and leather desk goods. Hours on the holiday may be short."
+       "text": "A family bookbinder facing Palazzo Pitti since 1856, selling marbled paper, journals, and desk goods. Hours on the holiday may be short."
       },
       {
        "id": "flo-sorbettiera",
@@ -4519,7 +4332,7 @@
       },
       {
        "id": "rom-pifebo",
-       "text": "A big vintage shop on Monti's main shopping street. It is strong on leather jackets, boots, and bags at secondhand prices."
+       "text": "A big vintage shop on Monti's main shopping street. It is strong on boots, bags, and coats at secondhand prices."
       },
       {
        "id": "rom-regoli",
@@ -4643,124 +4456,180 @@
  ],
  "reservations": [
   {
-   "name": "Hotels",
-   "when": "Paris Dec 30 – Jan 4, Florence Jan 4–7, Rome Jan 7–10",
-   "status": "Booked: Hôtel Lodge In Paris 13, Essence Hotel in Florence, and Bloom Hotel Rome.",
+   "name": "Hôtel Lodge In Paris 13",
+   "when": "Dec 30 – Jan 4",
+   "booked": true,
+   "cost": "",
+   "url": "https://www.booking.com/hotel/fr/lodge-in-mis.html"
+  },
+  {
+   "name": "Essence Hotel, Florence",
+   "when": "Jan 4 – 7",
+   "booked": true,
+   "cost": "",
+   "url": "https://www.booking.com/hotel/it/essence-firenze.html"
+  },
+  {
+   "name": "Bloom Hotel Rome",
+   "when": "Jan 7 – 10",
+   "booked": true,
+   "cost": "",
    "url": "https://www.booking.com/hotel/it/bloom-rome.html"
   },
   {
-   "name": "Notre-Dame free entry slot",
-   "when": "Wednesday Dec 30, 5:45 PM",
-   "status": "Optional, free.",
-   "url": "https://www.notredamedeparis.fr/en/"
+   "name": "Notre-Dame entry slot",
+   "when": "Wed Dec 30, 5 PM",
+   "booked": false,
+   "cost": "",
+   "url": "https://www.notredamedeparis.fr/en/",
+   "note": "Optional."
   },
   {
    "name": "Chez Janou",
-   "when": "Wednesday Dec 30, 8 PM",
-   "status": "Not booked.",
+   "when": "Wed Dec 30, 8 PM",
+   "booked": false,
+   "cost": "",
    "url": "https://www.chezjanou.com/"
   },
   {
+   "name": "Villa Marquise, New Year's Eve dinner",
+   "when": "Thu Dec 31, 7 PM",
+   "booked": true,
+   "cost": "",
+   "url": "https://villa-marquise-paris.com/",
+   "note": "111 Rue de Vaugirard."
+  },
+  {
+   "name": "Bateaux Parisiens champagne cruise",
+   "when": "Thu Dec 31, board 10:30 PM",
+   "booked": true,
+   "cost": "€190 for 2",
+   "url": "https://www.francetourisme.fr/en/new-years-eve-paris.html",
+   "note": "Departs 10:45 PM. Port de la Bourdonnais, pier 3."
+  },
+  {
    "name": "Louvre",
-   "when": "Thursday Dec 31, 9 AM",
-   "status": "Not booked.",
+   "when": "Sat Jan 2, 9 AM",
+   "booked": false,
+   "cost": "",
    "url": "https://www.louvre.fr/en"
   },
   {
-   "name": "Villa Marquise, New Year's Eve dinner",
-   "when": "Thursday Dec 31, 7 PM",
-   "status": "Booked. 111 Rue de Vaugirard.",
-   "url": "https://villa-marquise-paris.com/"
-  },
-  {
-   "name": "Bateaux Parisiens New Year's Eve champagne cruise",
-   "when": "Thursday Dec 31, board 10:30 PM, depart 10:45 PM",
-   "status": "Booked. €95 per person. Port de la Bourdonnais, pier 3.",
-   "url": "https://www.francetourisme.fr/en/new-years-eve-paris.html"
-  },
-  {
-   "name": "Sainte-Chapelle",
-   "when": "Saturday Jan 2, 9:30 AM",
-   "status": "Not booked.",
-   "url": "https://www.sainte-chapelle.fr/en"
+   "name": "Café Marly",
+   "when": "Sat Jan 2, 1:30 PM",
+   "booked": false,
+   "cost": "",
+   "url": "https://www.google.com/maps/search/?api=1&query=Le+Cafe+Marly+Paris"
   },
   {
    "name": "Versailles free first-Sunday slot",
-   "when": "Sunday Jan 3, 9 AM",
-   "status": "Not booked.",
+   "when": "Sun Jan 3, 9 AM",
+   "booked": false,
+   "cost": "",
    "url": "https://en.chateauversailles.fr/"
   },
   {
    "name": "Ore at Versailles",
-   "when": "Sunday Jan 3, 1 PM",
-   "status": "Not booked.",
+   "when": "Sun Jan 3, 1 PM",
+   "booked": false,
+   "cost": "",
    "url": "https://www.ducasse-chateauversailles.com/en"
   },
   {
-   "name": "Flight Paris → Florence",
-   "when": "Monday Jan 4, morning",
-   "status": "Not booked.",
-   "url": "https://www.google.com/travel/flights?q=Flights%20from%20Paris%20to%20Florence%20on%202027-01-05"
+   "name": "Grand Palais ice rink",
+   "when": "Sun Jan 3, 6:30 PM",
+   "booked": false,
+   "cost": "",
+   "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/56582-the-grand-palais-giant-ice-rink-returns-for-christmas-2026-ticket-sales-kick-off"
+  },
+  {
+   "name": "Le Train Bleu",
+   "when": "Sun Jan 3, 8:30 PM",
+   "booked": false,
+   "cost": "",
+   "url": "https://www.le-train-bleu.com/en/"
+  },
+  {
+   "name": "Nonstop flights, Paris to Florence",
+   "when": "Mon Jan 4",
+   "booked": false,
+   "cost": "",
+   "url": "https://www.google.com/travel/flights/search?tfs=GioSCjIwMjctMDEtMDQoAGoMCAMSCC9tLzA1cXRqcgwIAxIIL20vMDMxeTJAAUABSAGYAQI&hl=en&curr=USD",
+   "note": "Google Flights, one way for 2."
   },
   {
    "name": "Trattoria Sostanza",
-   "when": "Monday Jan 4, 8 PM",
-   "status": "Not booked. Reserve by phone.",
-   "url": "https://www.google.com/maps/search/?api=1&query=Trattoria+Sostanza+Firenze"
+   "when": "Mon Jan 4, 8 PM",
+   "booked": false,
+   "cost": "",
+   "url": "https://www.google.com/maps/search/?api=1&query=Trattoria+Sostanza+Firenze",
+   "note": "Reserve by phone."
   },
   {
    "name": "Brunelleschi Pass with dome slot",
-   "when": "Tuesday Jan 5, 10:30 AM",
-   "status": "Not booked. Sells out weeks ahead.",
-   "url": "https://duomo.firenze.it/en"
+   "when": "Tue Jan 5, 10:30 AM",
+   "booked": false,
+   "cost": "",
+   "url": "https://duomo.firenze.it/en",
+   "note": "Sells out weeks ahead."
   },
   {
    "name": "Uffizi",
-   "when": "Wednesday Jan 6, 8:15 AM",
-   "status": "Not booked.",
+   "when": "Wed Jan 6, 8:15 AM",
+   "booked": false,
+   "cost": "",
    "url": "https://www.uffizi.it/en"
   },
   {
    "name": "Buca Lapi",
-   "when": "Wednesday Jan 6, 8 PM",
-   "status": "Not booked.",
+   "when": "Wed Jan 6, 8 PM",
+   "booked": false,
+   "cost": "",
    "url": "https://www.bucalapi.com/"
   },
   {
-   "name": "Train Florence → Rome",
-   "when": "Thursday Jan 7, about 9:30 AM",
-   "status": "Not booked.",
+   "name": "Train, Florence to Rome",
+   "when": "Thu Jan 7, about 9:30 AM",
+   "booked": false,
+   "cost": "",
    "url": "https://www.trenitalia.com/en.html"
   },
   {
    "name": "Roscioli",
-   "when": "Thursday Jan 7, 12:30 PM",
-   "status": "Not booked.",
+   "when": "Thu Jan 7, 12:30 PM",
+   "booked": false,
+   "cost": "",
    "url": "https://www.salumeriaroscioli.com/"
   },
   {
    "name": "Armando al Pantheon",
-   "when": "Thursday Jan 7, 8 PM",
-   "status": "Not booked. Books up weeks ahead.",
-   "url": "https://www.armandoalpantheon.it/"
+   "when": "Thu Jan 7, 8 PM",
+   "booked": false,
+   "cost": "",
+   "url": "https://www.armandoalpantheon.it/",
+   "note": "Books up weeks ahead."
   },
   {
    "name": "Vatican Museums",
-   "when": "Friday Jan 8, 8 AM",
-   "status": "Not booked.",
+   "when": "Fri Jan 8, 8 AM",
+   "booked": false,
+   "cost": "",
    "url": "https://www.museivaticani.va/"
   },
   {
    "name": "Colosseum, Forum and Palatine",
-   "when": "Saturday Jan 9, 9 AM",
-   "status": "Not booked.",
+   "when": "Sat Jan 9, 9 AM",
+   "booked": false,
+   "cost": "",
    "url": "https://colosseo.it/en/"
   },
   {
    "name": "Flight home from Rome",
-   "when": "Sunday Jan 10, 10 AM",
-   "status": "Confirm the airport and time.",
-   "url": "https://www.adr.it/web/aeroporti-di-roma-en/"
+   "when": "Sun Jan 10, 10 AM",
+   "booked": false,
+   "cost": "",
+   "url": "https://www.adr.it/web/aeroporti-di-roma-en/",
+   "note": "Confirm the airport and time."
   }
  ],
  "practical": [
@@ -4780,5 +4649,6 @@
    "title": "Weather",
    "text": "Expect highs around 45°F in Paris and the low 50s°F in Florence and Rome. Bring a warm coat and good walking shoes."
   }
- ]
+ ],
+ "photosOnce": true
 }

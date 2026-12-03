@@ -51,6 +51,16 @@ def outline_nav(days, places, has_reservations):
     return f'<nav class="outline" aria-label="Trip outline"><ol>{"".join(items)}</ol></nav>'
 
 
+def booking_table(items):
+    rows = []
+    for item in items:
+        note = f'<small>{escaped(item["note"])}</small>' if item.get("note") else ''
+        booked = '<span class="booked" role="img" aria-label="Booked">✓</span>' if item["booked"] else '<span class="unbooked" role="img" aria-label="Not booked">–</span>'
+        rows.append(f'<tr><th scope="row"><a href="{escaped(item["url"])}" target="_blank" rel="noopener">{escaped(item["name"])}</a>{note}</th><td>{escaped(item["when"])}</td><td class="mark">{booked}</td><td>{escaped(item.get("cost") or "–")}</td></tr>')
+    head = '<thead><tr><th scope="col">What</th><th scope="col">When</th><th scope="col">Booked</th><th scope="col">Cost</th></tr></thead>'
+    return f'<div class="reservation-scroll"><table class="reservation-table booking-table">{head}<tbody>{"".join(rows)}</tbody></table></div>'
+
+
 def build(slug):
     data = json.loads((ROOT / f"{slug}.json").read_text(encoding="utf-8"))
     galleries = json.loads((ROOT / "images/gallery.json").read_text(encoding="utf-8"))
@@ -66,8 +76,15 @@ def build(slug):
     image_data = {}
     used = set()
 
-    def photo_strip(place_id):
+    stop_ids = {i for d in data["days"] for b in d["blocks"] for i in b["stops"]}
+    shown = set()
+
+    def photo_strip(place_id, nearby=False):
         used.add(place_id)
+        # Each place shows its photos once, at its first stop if it has one.
+        if data.get("photosOnce") and (place_id in shown or (nearby and place_id in stop_ids)):
+            return ''
+        shown.add(place_id)
         photos = galleries.get(place_id, {}).get("photos", [])[:3]
         if not photos:
             return ''
@@ -99,7 +116,7 @@ def build(slug):
 
     def alternative(item):
         place = places[item["id"]]
-        return f'<article class="opt"><h4 class="opt-name">{escaped(place["name"])}</h4><p class="opt-desc">{escaped(item["text"])}</p>{links(place)}{photo_strip(place["id"])}</article>'
+        return f'<article class="opt"><h4 class="opt-name">{escaped(place["name"])}</h4><p class="opt-desc">{escaped(item["text"])}</p>{links(place)}{photo_strip(place["id"], nearby=True)}</article>'
 
     route_data = {}
     day_html = []
@@ -119,6 +136,8 @@ def build(slug):
             if block.get("nearby"):
                 nearby = '<details class="nearby-panel"><summary>Nearby / alternatives</summary>' + ''.join(alternative(item) for item in block["nearby"]) + '</details>'
             directions = links(stops[0], origin, block.get("mode", "walking")) if stops else ''
+            if block.get("link"):
+                directions += f'<div class="stop-links"><a href="{escaped(block["link"]["url"])}" target="_blank" rel="noopener">{escaped(block["link"]["label"])}</a></div>'
             blocks.append(f'<article class="block" id="{block_id}"><p class="block-time">{escaped(block["time"])}</p><h3 class="block-title"><span class="num">{n:02}</span>{escaped(block["title"])}</h3><p class="block-desc">{escaped(block["text"])}</p>{note}{directions}{place_markup}{nearby}</article>')
             for place in stops:
                 route.append({"n": n, "id": place["id"], "name": place["name"], "lat": place["lat"], "lng": place["lng"], "anchor": block_id, "mode": block.get("mode", "walking"), "time": block["time"]})
@@ -130,9 +149,12 @@ def build(slug):
         day_html.append(f'<section class="day" data-pane="{day["id"]}" id="{day["id"]}" aria-label="{escaped(day["label"])}"><header class="compact-day-head"><span class="compact-day-number">{day_index+1:02}</span><div><h2>{escaped(day["label"])}</h2><p>{escaped(day["date"])} · {escaped(day.get("year", year))}</p>{tagline}</div></header><div class="day-map" id="day-map-{day["id"]}" aria-label="{escaped(day["label"])} route map"></div><p class="map-fallback" hidden>Map unavailable. Use the directions links below.</p><div class="schedule">{"".join(blocks)}</div></section>')
 
     outline = outline_nav(data["days"], places, bool(data["reservations"]))
-    reservation_items = ''.join(f'<li><a href="{escaped(item["url"])}" target="_blank" rel="noopener">{escaped(item["name"])}</a> · {escaped(item["when"])}. {escaped(item["status"])}</li>' for item in data['reservations'])
+    reservation_items = ''.join(f'<li><a href="{escaped(item["url"])}" target="_blank" rel="noopener">{escaped(item["name"])}</a> · {escaped(item["when"])}. {escaped(item["status"])}</li>' for item in data['reservations'] if "booked" not in item)
+    booking_list = f'<ul class="booking-list">{reservation_items}</ul>' if reservation_items else ""
+    if any("booked" in item for item in data["reservations"]):
+        booking_list = booking_table(data["reservations"])
     cocktails = f'<p>{escaped(data["cocktails"])}</p>' if data.get("cocktails") else ""
-    reservations = f'<section class="checklist" id="reservations"><h2>Things to book</h2><ul class="booking-list">{reservation_items}</ul>{cocktails}</section>' if reservation_items else ""
+    reservations = f'<section class="checklist" id="reservations"><h2>Things to book</h2>{booking_list}{cocktails}</section>' if data["reservations"] else ""
     intro = f'<p class="intro">{escaped(data["intro"])}</p>' if data.get("intro") else ""
     page_title = data.get("pageTitle", data["title"] + " · " + data["dates"])
     practical = ''.join(f'<p><strong>{escaped(item["title"])}.</strong> {escaped(item["text"])}</p>' for item in data['practical'])
