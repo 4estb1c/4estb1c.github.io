@@ -257,26 +257,6 @@
    ]
   },
   {
-   "id": "par-trainbleu",
-   "name": "Le Train Bleu",
-   "lat": 48.84463,
-   "lng": 2.37346,
-   "city": "Paris",
-   "source": "https://www.le-train-bleu.com/",
-   "mapQuery": "Le Train Bleu, Gare de Lyon",
-   "photoQuery": "Le Train Bleu restaurant Gare de Lyon"
-  },
-  {
-   "id": "par-julien",
-   "name": "Bouillon Julien",
-   "lat": 48.87114,
-   "lng": 2.35372,
-   "city": "Paris",
-   "source": "https://www.bouillon-julien.com/",
-   "mapQuery": "Bouillon Julien, 16 Rue du Faubourg Saint-Denis",
-   "photoQuery": "Bouillon Julien"
-  },
-  {
    "id": "par-arc",
    "name": "Arc de Triomphe & the Champs-Élysées",
    "lat": 48.8738,
@@ -1567,17 +1547,6 @@
    "photoFiles": []
   },
   {
-   "id": "par-loulou",
-   "name": "Chez Loulou",
-   "lat": 48.861678,
-   "lng": 2.351259,
-   "city": "Paris",
-   "mapQuery": "Chez Loulou, 63 Rue Rambuteau",
-   "photoQuery": "Rue Rambuteau Paris",
-   "source": "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/358306-new-year-s-eve-2027-at-loulou-in-paris-a-96-dinner-with-aperitif",
-   "photoFiles": []
-  },
-  {
    "id": "par-panoramas",
    "name": "Passage des Panoramas",
    "lat": 48.870954,
@@ -1630,6 +1599,16 @@
    "source": "https://www.timeout.com/paris/en/bars-pubs/harrys-new-york-bar"
   },
   {
+   "id": "par-villamarquise",
+   "name": "Villa Marquise",
+   "lat": 48.845224,
+   "lng": 2.320775,
+   "city": "Paris",
+   "source": "https://villa-marquise-paris.com/",
+   "mapQuery": "Villa Marquise, 111 Rue de Vaugirard, 75006",
+   "photoFiles": []
+  },
+  {
    "id": "par-printemps",
    "name": "Printemps Haussmann",
    "lat": 48.874154,
@@ -1653,21 +1632,6 @@
    "photoQuery": "Avenue de l'Opéra Paris",
    "source": "https://cedric-grolet.com/opera/en/edito/our-maison",
    "photoFiles": []
-  },
-  {
-   "id": "par-cafedelapaix",
-   "name": "Café de la Paix",
-   "lat": 48.870768,
-   "lng": 2.331696,
-   "city": "Paris",
-   "mapQuery": "Café de la Paix, 5 Place de l'Opéra",
-   "photoQuery": "Café de la Paix Paris",
-   "source": "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/78501-new-year-s-eve-2027-at-cafe-de-la-paix-a-dinner-in-the-spirit-of-1900-paris",
-   "photoQueries": [
-    "Café de la Paix Paris",
-    "Palais Garnier",
-    "Place de l'Opéra Paris"
-   ]
   },
   {
    "id": "par-stohrer",
@@ -3195,7 +3159,7 @@
    "label": "Thu · New Year's Eve",
    "date": "Dec 31",
    "hotel": "par-lodgein",
-   "tagline": "The Louvre, the Tuileries, and the Opéra by day. Then champagne, a grand dinner, and midnight facing the Eiffel Tower.",
+   "tagline": "The Louvre, the Tuileries, and Galeries Lafayette by day. Then dinner at Villa Marquise and midnight facing the Eiffel Tower.",
    "blocks": [
     {
      "time": "9 AM",
@@ -3285,6 +3249,10 @@
       {
        "id": "par-harrys",
        "text": "The 1911 bar where the Bloody Mary was born, between Galeries Lafayette and the passages."
+      },
+      {
+       "id": "par-danico",
+       "text": "A top-50 world cocktail bar behind an Italian restaurant by the Galerie Vivienne. It opens at 6 PM."
       }
      ]
     },
@@ -3308,48 +3276,14 @@
      ]
     },
     {
-     "time": "6:30 PM",
-     "title": "Champagne at Harry's Bar",
+     "time": "7 PM",
+     "title": "New Year's Eve dinner at Villa Marquise",
      "stops": [
-      "par-harrys"
+      "par-villamarquise"
      ],
-     "mode": "walking",
-     "text": "The 1911 American bar a few minutes from the Opéra, where the French 75 was named. Start the night with one before dinner.",
-     "note": "Usually open until 2 AM. No New Year's Eve ticketing has been announced, so arrive early for a seat.",
-     "nearby": [
-      {
-       "id": "par-danico",
-       "text": "A top-50 world cocktail bar behind an Italian restaurant by the Galerie Vivienne. It opens at 6 PM."
-      }
-     ]
-    },
-    {
-     "time": "8 PM",
-     "title": "New Year's Eve dinner at Café de la Paix",
-     "stops": [
-      "par-cafedelapaix"
-     ],
-     "mode": "walking",
-     "text": "The grand 1862 café facing the Opéra serves a Paris 1900 dinner on New Year's Eve. The terrace menu is the realistic pick.",
-     "note": "Published for Dec 31, 2026: €120 on the covered terrace, or €445 with champagne in the main hall. Book on TheFork now. Leave by 9:45 PM for the cruise boarding at the Eiffel Tower.",
-     "nearby": [
-      {
-       "id": "par-loulou",
-       "text": "A Marais bistro with a set menu of oysters or foie gras, then Charolais beef fillet or duck, then dessert. A champagne aperitif is included. Published for Dec 31, 2026: €96 per person. Book on OpenTable."
-      },
-      {
-       "id": "par-trainbleu",
-       "text": "The gilded 1900 dining room above Gare de Lyon. It serves a set New Year's Eve menu in a room that feels like a party. The 2026 menu is not announced yet. Book as soon as it opens, since it sells out."
-      },
-      {
-       "id": "par-chartier",
-       "text": "The cheap, historic bouillon on the Grands Boulevards keeps its normal menu on New Year's Eve. Expect about €25 a head without drinks. No special menu has been announced. It takes no reservations, so go early and expect a line."
-      },
-      {
-       "id": "par-julien",
-       "text": "A cheaper Art Nouveau bouillon with classic French dishes at low prices."
-      }
-     ]
+     "mode": "transit",
+     "text": "A flower-filled brasserie in Montparnasse with a covered, flowered terrace.",
+     "note": "Booked on the restaurant's form. Leave Galeries Lafayette by about 6:25 PM. Métro line 12 from Trinité to Falguière takes about 25 minutes with the walks. Leave dinner by 9:45 PM for the cruise. The restaurant's phone is +33 1 45 44 67 25."
     },
     {
      "time": "10:30 PM",
@@ -3359,7 +3293,7 @@
      ],
      "mode": "transit",
      "text": "Board the Bateaux Parisiens New Year's Eve cruise at the foot of the Eiffel Tower. It departs at 10:45 PM for a 1 hour 15 minute guided loop past the lit-up bridges and monuments out to the Statue of Liberty. At midnight the boat is on the Seine in front of the sparkling tower, with party favors. Each person gets a box with a 20 cl bottle of Pommery Pop champagne, a smoked salmon sesame bun, a duck foie gras roll with mango chutney, and macarons.",
-     "note": "Booked: €95 per person. Boarding opens at 10:30 PM at Port de la Bourdonnais (Paris 7th), pier 3, at the foot of the Eiffel Tower. Métro line 9 from the Opéra to Trocadéro takes about 15 minutes. From there, walk across the Pont d'Iéna in about 10 minutes. In 2025 Iéna station shut at 4 PM, so use Trocadéro station. Expect bag checks near the tower. Transport was free from 5 PM Dec 31 to noon Jan 1.",
+     "note": "Booked: €95 per person. Boarding opens at 10:30 PM at Port de la Bourdonnais (Paris 7th), pier 3, at the foot of the Eiffel Tower. From Villa Marquise, walk to Pasteur station and take Métro line 6 to Bir-Hakeim, then walk along the river. Allow about 30 minutes. Stations near the tower can shut on New Year's Eve, so check on the day. A taxi is the backup, but expect closed streets. Expect bag checks near the tower. Transport was free from 5 PM Dec 31 to noon Jan 1.",
      "nearby": [
       {
        "id": "par-trocadero",
@@ -4733,10 +4667,10 @@
    "url": "https://www.louvre.fr/en"
   },
   {
-   "name": "Café de la Paix, New Year's Eve",
-   "when": "Thursday Dec 31, 8 PM",
-   "status": "Not booked. Book first.",
-   "url": "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/78501-new-year-s-eve-2027-at-cafe-de-la-paix-a-dinner-in-the-spirit-of-1900-paris"
+   "name": "Villa Marquise, New Year's Eve dinner",
+   "when": "Thursday Dec 31, 7 PM",
+   "status": "Booked. 111 Rue de Vaugirard.",
+   "url": "https://villa-marquise-paris.com/"
   },
   {
    "name": "Bateaux Parisiens New Year's Eve champagne cruise",
