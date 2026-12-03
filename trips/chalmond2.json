@@ -3331,7 +3331,7 @@
      ],
      "mode": "walking",
      "text": "The grand 1862 café facing the Opéra serves a Paris 1900 dinner on New Year's Eve. The terrace menu is the realistic pick.",
-     "note": "Published for Dec 31, 2026: €120 on the covered terrace, or €445 with champagne in the main hall. Book on TheFork now. Leave by 10:30 PM for the Trocadéro.",
+     "note": "Published for Dec 31, 2026: €120 on the covered terrace, or €445 with champagne in the main hall. Book on TheFork now. Leave by 9:45 PM for the cruise boarding at the Eiffel Tower.",
      "nearby": [
       {
        "id": "par-loulou",
@@ -3352,15 +3352,19 @@
      ]
     },
     {
-     "time": "11 PM",
-     "title": "Midnight at the Trocadéro",
+     "time": "10:30 PM",
+     "title": "Midnight champagne cruise on the Seine",
      "stops": [
-      "par-trocadero"
+      "par-eiffel"
      ],
      "mode": "transit",
-     "text": "Stand on the Trocadéro terrace facing the Eiffel Tower across the river. At midnight the tower sparkles, and the Arc fireworks pop up behind you. It is crowded and happy, but not a Times Square crush.",
-     "note": "Métro line 9 from the Opéra to Trocadéro, about 15 minutes. In 2025 Iéna and Boissière stations shut at 4 PM and Passy at 9 PM, so use Trocadéro station and arrive by 11 PM. Bag checks, and no glass bottles. Transport was free from 5 PM Dec 31 to noon Jan 1.",
+     "text": "Board the Bateaux Parisiens New Year's Eve cruise at the foot of the Eiffel Tower. It departs at 10:45 PM for a 1 hour 15 minute guided loop past the lit-up bridges and monuments out to the Statue of Liberty. At midnight the boat is on the Seine in front of the sparkling tower, with party favors. Each person gets a box with a 20 cl bottle of Pommery Pop champagne, a smoked salmon sesame bun, a duck foie gras roll with mango chutney, and macarons.",
+     "note": "Booked: €95 per person. Boarding opens at 10:30 PM at Port de la Bourdonnais (Paris 7th), pier 3, at the foot of the Eiffel Tower. Métro line 9 from the Opéra to Trocadéro takes about 15 minutes. From there, walk across the Pont d'Iéna in about 10 minutes. In 2025 Iéna station shut at 4 PM, so use Trocadéro station. Expect bag checks near the tower. Transport was free from 5 PM Dec 31 to noon Jan 1.",
      "nearby": [
+      {
+       "id": "par-trocadero",
+       "text": "The free fallback if the boat is missed. Stand on the terrace facing the Eiffel Tower across the river. At midnight the tower sparkles, and the Arc fireworks pop up behind you. It gets crowded."
+      },
       {
        "id": "par-carette",
        "text": "A tearoom on the Place du Trocadéro itself. Get a hot chocolate or a glass of champagne before you take your spot. Usually open until about midnight. It gets very busy on Dec 31."
@@ -3391,7 +3395,7 @@
       "par-alexandre3"
      ],
      "mode": "walking",
-     "text": "Cross the Pont d'Iéna under the glowing tower, then walk the river east to the gilded Pont Alexandre III, about 30 minutes. The trains are packed until about 1 AM, so a late drink is the easy way to wait.",
+     "text": "The boat docks back at the Eiffel Tower around midnight. Step off under the glowing tower, then walk the river east to the gilded Pont Alexandre III, about 30 minutes. The trains are packed until about 1 AM, so a late drink is the easy way to wait.",
      "note": "Métro line 7 home runs from Palais Royal, a taxi or a short Métro ride from the bridge. Expect surge prices on ride apps until 2 AM.",
      "nearby": [
       {
@@ -4733,6 +4737,12 @@
    "when": "Thursday Dec 31, 8 PM",
    "status": "Not booked. Book first.",
    "url": "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/78501-new-year-s-eve-2027-at-cafe-de-la-paix-a-dinner-in-the-spirit-of-1900-paris"
+  },
+  {
+   "name": "Bateaux Parisiens New Year's Eve champagne cruise",
+   "when": "Thursday Dec 31, board 10:30 PM, depart 10:45 PM",
+   "status": "Booked. €95 per person. Port de la Bourdonnais, pier 3.",
+   "url": "https://www.francetourisme.fr/en/new-years-eve-paris.html"
   },
   {
    "name": "Sainte-Chapelle",
