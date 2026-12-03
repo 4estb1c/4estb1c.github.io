@@ -153,6 +153,8 @@ def build(slug):
     booking_list = f'<ul class="booking-list">{reservation_items}</ul>' if reservation_items else ""
     if any("booked" in item for item in data["reservations"]):
         booking_list = booking_table(data["reservations"])
+        if data.get("bookingNote"):
+            booking_list += f'<p>{escaped(data["bookingNote"])}</p>'
     cocktails = f'<p>{escaped(data["cocktails"])}</p>' if data.get("cocktails") else ""
     reservations = f'<section class="checklist" id="reservations"><h2>Things to book</h2>{booking_list}{cocktails}</section>' if data["reservations"] else ""
     intro = f'<p class="intro">{escaped(data["intro"])}</p>' if data.get("intro") else ""

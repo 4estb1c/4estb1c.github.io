@@ -3,7 +3,7 @@
  "title": "Paris, Florence & Rome",
  "dates": "December 30, 2026 – January 10, 2027",
  "pageTitle": "Paris, Florence & Rome · Dec 30 – Jan 10",
- "intro": "Five days in Paris over New Year's, three in Florence over Epiphany, and three in Rome. All three hotels are booked. The booking list at the end has every timed ticket and table to reserve.",
+ "intro": "Five days in Paris over New Year's, three in Florence over Epiphany, and three in Rome. All three places to stay are booked. The booking list at the end has every timed ticket and table to reserve.",
  "embedPhotos": false,
  "mapCity": "Paris",
  "year": "2026",
@@ -29,14 +29,14 @@
    "mapQuery": "Essence Hotel, Piazza della Indipendenza 19"
   },
   {
-   "id": "rom-bloom",
-   "name": "Bloom Hotel Rome",
-   "lat": 41.89515,
-   "lng": 12.45804,
+   "id": "rom-santivo",
+   "name": "Sant'Ivo Apartments",
+   "lat": 41.8974,
+   "lng": 12.475,
    "city": "Rome",
-   "label": "Booked hotel",
-   "source": "https://www.booking.com/hotel/it/bloom-rome.html",
-   "mapQuery": "Bloom Hotel Rome, Via Giuseppe Missori 19"
+   "label": "Booked apartment",
+   "source": "https://bedandbreakfast.eu/en/a/l9wik2hf6TSd/santivo-apartments",
+   "mapQuery": "Sant'Ivo Apartments, Via del Teatro Valle 51"
   }
  ],
  "places": [
@@ -2816,6 +2816,168 @@
    "city": "Paris",
    "mapQuery": "Tour Eiffel",
    "photoQuery": "The Eiffel Tower after midnight"
+  },
+  {
+   "id": "par-uneglace",
+   "name": "Une Glace à Paris",
+   "lat": 48.858122,
+   "lng": 2.356357,
+   "city": "Paris",
+   "mapQuery": "Une Glace à Paris, 15 Rue Sainte-Croix de la Bretonnerie, 75004 Paris",
+   "source": "https://parisbymouth.com/une-glace-a-paris/"
+  },
+  {
+   "id": "par-amorino",
+   "name": "Amorino Île Saint-Louis",
+   "lat": 48.852067,
+   "lng": 2.355784,
+   "city": "Paris",
+   "mapQuery": "Amorino Île Saint-Louis, 47 Rue Saint-Louis-en-l'Île, 75004 Paris",
+   "source": "https://parisjetaime.com/eng/restaurant/amorino-p451"
+  },
+  {
+   "id": "par-meert",
+   "name": "Méert Marais",
+   "lat": 48.858812,
+   "lng": 2.362195,
+   "city": "Paris",
+   "mapQuery": "Méert Marais, 16 Rue Elzévir, 75003 Paris",
+   "source": "https://parisjetaime.com/eng/shopping/meert-p2514"
+  },
+  {
+   "id": "par-breizh",
+   "name": "Breizh Café Le Marais",
+   "lat": 48.860617,
+   "lng": 2.361858,
+   "city": "Paris",
+   "mapQuery": "Breizh Café Le Marais, 109 Rue Vieille du Temple, 75003 Paris",
+   "source": "https://en.breizhcafe.com/le-marais"
+  },
+  {
+   "id": "par-popelini",
+   "name": "Popelini",
+   "lat": 48.862401,
+   "lng": 2.363845,
+   "city": "Paris",
+   "mapQuery": "Popelini, 29 Rue Debelleyme, 75003 Paris",
+   "source": "https://www.chocoparis.com/popelini/"
+  },
+  {
+   "id": "par-merveilleux",
+   "name": "Aux Merveilleux de Fred",
+   "lat": 48.85568,
+   "lng": 2.356325,
+   "city": "Paris",
+   "mapQuery": "Aux Merveilleux de Fred, 24 Rue du Pont Louis-Philippe, 75004 Paris",
+   "source": "https://parisjetaime.com/eng/shopping/aux-merveilleux-de-fred-p2572"
+  },
+  {
+   "id": "par-broceliande",
+   "name": "Crêperie Brocéliande",
+   "lat": 48.884367,
+   "lng": 2.341169,
+   "city": "Paris",
+   "mapQuery": "Crêperie Brocéliande, 15 Rue des Trois Frères, 75018 Paris",
+   "source": "https://wanderlog.com/place/details/116562/cr%C3%AAperie-broc%C3%A9liande"
+  },
+  {
+   "id": "par-merefamille",
+   "name": "À la Mère de Famille",
+   "lat": 48.87396,
+   "lng": 2.342341,
+   "city": "Paris",
+   "mapQuery": "À la Mère de Famille, 35 Rue du Faubourg Montmartre, 75009 Paris",
+   "source": "https://www.lameredefamille.com/en/pages/store/la-boutique-historique"
+  },
+  {
+   "id": "par-valentin",
+   "name": "Le Valentin",
+   "lat": 48.872339,
+   "lng": 2.342148,
+   "city": "Paris",
+   "mapQuery": "Le Valentin, 30 Passage Jouffroy, 75009 Paris",
+   "source": "https://www.chocoparis.com/le-valentin/"
+  },
+  {
+   "id": "par-grom",
+   "name": "Grom",
+   "lat": 48.853312,
+   "lng": 2.337058,
+   "city": "Paris",
+   "mapQuery": "Grom, 81 Rue de Seine, 75006 Paris",
+   "source": "https://parisbymouth.com/grom"
+  },
+  {
+   "id": "par-breizhodeon",
+   "name": "Breizh Café Odéon",
+   "lat": 48.85161,
+   "lng": 2.338773,
+   "city": "Paris",
+   "mapQuery": "Breizh Café Odéon, 1 Rue de l'Odéon, 75006 Paris",
+   "source": "https://www.timeout.com/paris/en/restaurants/breizh-cafe-odeon"
+  },
+  {
+   "id": "par-michalak",
+   "name": "Michalak Pâtisserie",
+   "lat": 48.851434,
+   "lng": 2.332222,
+   "city": "Paris",
+   "mapQuery": "Michalak Pâtisserie, 8 Rue du Vieux Colombier, 75006 Paris",
+   "source": "https://www.sortiraparis.com/en/lieux/57346-michalak-patisserie-saint-germain-des-pres"
+  },
+  {
+   "id": "par-mulot",
+   "name": "Maison Mulot",
+   "lat": 48.851941,
+   "lng": 2.336965,
+   "city": "Paris",
+   "mapQuery": "Maison Mulot, 76 Rue de Seine, 75006 Paris",
+   "source": "https://parisbymouth.com/our-guide-to-paris-gerard-mulot/"
+  },
+  {
+   "id": "par-patrickroger",
+   "name": "Patrick Roger",
+   "lat": 48.851836,
+   "lng": 2.341972,
+   "city": "Paris",
+   "mapQuery": "Patrick Roger, 108 Boulevard Saint-Germain, 75006 Paris",
+   "source": "https://www.chocoparis.com/patrick-roger"
+  },
+  {
+   "id": "par-aoki",
+   "name": "Pâtisserie Sadaharu Aoki",
+   "lat": 48.84795,
+   "lng": 2.330312,
+   "city": "Paris",
+   "mapQuery": "Pâtisserie Sadaharu Aoki, 35 Rue de Vaugirard, 75006 Paris",
+   "source": "https://www.timeout.com/paris/en/shopping/sadaharu-aoki"
+  },
+  {
+   "id": "par-angelinaversailles",
+   "name": "Angelina, Palace of Versailles",
+   "lat": 48.804425,
+   "lng": 2.120285,
+   "city": "Paris",
+   "mapQuery": "Angelina, Château de Versailles, Place d'Armes, 78000 Versailles",
+   "source": "https://en.chateauversailles.fr/plan-your-visit/facilities/restaurant-angelina"
+  },
+  {
+   "id": "par-marchenotredame",
+   "name": "Marché Notre-Dame",
+   "lat": 48.806603,
+   "lng": 2.132033,
+   "city": "Paris",
+   "mapQuery": "Marché Notre-Dame, Place du Marché Notre-Dame, 78000 Versailles",
+   "source": "https://en.versailles-tourisme.com/notre-dame-market.html"
+  },
+  {
+   "id": "par-ladureechamps",
+   "name": "Ladurée Champs-Élysées",
+   "lat": 48.870895,
+   "lng": 2.303003,
+   "city": "Paris",
+   "mapQuery": "Ladurée Champs-Élysées, 75 Avenue des Champs-Élysées, 75008 Paris",
+   "source": "https://laduree.com/en/pages/store/laduree-paris-champs-elysees"
   }
  ],
  "days": [
@@ -2880,6 +3042,18 @@
       {
        "id": "par-merci",
        "text": "A three-floor design and homeware store with a used-book café."
+      },
+      {
+       "id": "par-meert",
+       "text": "A Lille house famous for thin waffles filled with vanilla cream. Listings show it closed Mondays."
+      },
+      {
+       "id": "par-popelini",
+       "text": "Tiny cream puffs in flavors like pistachio, vanilla, and salted butter caramel. Listed Tuesday to Sunday."
+      },
+      {
+       "id": "par-breizh",
+       "text": "Sweet crêpes with salted butter caramel, plus buckwheat galettes and cider."
       }
      ]
     },
@@ -2888,11 +3062,14 @@
      "title": "A sweet walk to the islands",
      "stops": [
       "par-couvreur",
-      "par-berthillon"
+      "par-uneglace",
+      "par-merveilleux",
+      "par-berthillon",
+      "par-amorino"
      ],
      "mode": "walking",
-     "text": "Pick up a pastry at Yann Couvreur on Rue des Rosiers. Then cross to Île Saint-Louis for Berthillon ice cream.",
-     "note": "Berthillon is usually closed Monday and Tuesday, so Wednesday works.",
+     "text": "A dessert crawl down to the Seine. Start with Yann Couvreur's pastry, then get honey cake ice cream at Une Glace à Paris. Next try a merveilleux, a light meringue with whipped cream and chocolate, at Aux Merveilleux de Fred. Finish on Île Saint-Louis with Berthillon ice cream or a rose-shaped gelato at Amorino.",
+     "note": "Share small portions and skip any stop with a long line. Opening hours vary, so check them that day.",
      "nearby": [
       {
        "id": "par-genin",
@@ -3045,6 +3222,10 @@
       {
        "id": "par-museemontmartre",
        "text": "Renoir's old studio and gardens overlooking the last Montmartre vineyard."
+      },
+      {
+       "id": "par-broceliande",
+       "text": "A small crêperie below Sacré-Cœur. Have a sweet crêpe warm off the griddle."
       }
      ]
     },
@@ -3052,10 +3233,11 @@
      "time": "12:30 PM",
      "title": "Long lunch at Bouillon Chartier",
      "stops": [
-      "par-chartier"
+      "par-chartier",
+      "par-merefamille"
      ],
      "mode": "walking",
-     "text": "The original 1896 dining hall, all mirrors, brass racks, and waiters in long aprons. Classic French dishes at low prices.",
+     "text": "The original 1896 dining hall, all mirrors, brass racks, and waiters in long aprons. Classic French dishes at low prices. Then step down the street to À la Mère de Famille, a historic sweet shop, for pralines, marshmallows, and candied fruit.",
      "note": "Go a little early. Check holiday hours.",
      "nearby": [
       {
@@ -3067,11 +3249,12 @@
     {
      "time": "2 PM",
      "title": "The covered passages",
-     "text": "Walk through two glass-roofed 19th-century arcades. Passage des Panoramas has old engravers and stamp dealers. Passage Jouffroy has toy shops and the wax museum.",
+     "text": "Walk through two glass-roofed 19th-century arcades. Passage des Panoramas has old engravers and stamp dealers. Passage Jouffroy has toy shops and the wax museum. Stop at Le Valentin in Passage Jouffroy for a pastry or chocolate-dipped orange peel.",
      "note": "Panoramas is open 6 AM to midnight and Jouffroy 7 AM to 9:30 PM. Galeries Lafayette is a 10-minute walk.",
      "stops": [
       "par-panoramas",
-      "par-jouffroy"
+      "par-jouffroy",
+      "par-valentin"
      ],
      "mode": "walking",
      "nearby": [
@@ -3253,6 +3436,26 @@
      ]
     },
     {
+     "time": "2 PM",
+     "title": "Gelato and crêpes in Saint-Germain",
+     "text": "Walk back toward Rue de Seine for gelato at Grom. Try Sicilian lemon, pistachio, or an affogato.",
+     "note": "Opening on January 1 is not confirmed for any of these, so check that morning.",
+     "stops": [
+      "par-grom"
+     ],
+     "mode": "walking",
+     "nearby": [
+      {
+       "id": "par-michalak",
+       "text": "Showpiece pastries and rocher chocolates from Christophe Michalak."
+      },
+      {
+       "id": "par-breizhodeon",
+       "text": "Salted caramel crêpes, or a yuzu crêpe Suzette with matcha ice cream."
+      }
+     ]
+    },
+    {
      "time": "3:30 PM",
      "title": "The Eiffel Tower at sunset",
      "text": "Walk under the tower, then cross to the Trocadéro. It sparkles for five minutes at the top of every hour after dark.",
@@ -3328,12 +3531,13 @@
     },
     {
      "time": "3 PM",
-     "title": "Macarons in Saint-Germain",
+     "title": "A pastry crawl in Saint-Germain",
      "stops": [
-      "par-herme"
+      "par-herme",
+      "par-mulot"
      ],
      "mode": "walking",
-     "text": "Walk over the Pont des Arts to Pierre Hermé. Try the Ispahan with rose, lychee, and raspberry.",
+     "text": "Walk over the Pont des Arts to Pierre Hermé. Try the Ispahan with rose, lychee, and raspberry. Then walk to Maison Mulot for a strawberry tart or another fruit tart.",
      "nearby": [
       {
        "id": "par-saintechapelle",
@@ -3342,6 +3546,14 @@
       {
        "id": "par-pontdesarts",
        "text": "The footbridge from the Louvre to the Left Bank."
+      },
+      {
+       "id": "par-patrickroger",
+       "text": "A chocolatier with sculptures in the window. Buy a few filled chocolates, including the glossy green dome."
+      },
+      {
+       "id": "par-aoki",
+       "text": "French pastry with Japanese flavors. Try the matcha cream puff with azuki beans or the strawberry fraisier."
       }
      ]
     },
@@ -3433,7 +3645,17 @@
      "stops": [
       "par-versailles"
      ],
-     "mode": "transit"
+     "mode": "transit",
+     "nearby": [
+      {
+       "id": "par-marchenotredame",
+       "text": "Market halls and fruit stalls in Versailles town. Stop here first if you arrive early. The halls open 7 AM to 2 PM on Sundays."
+      },
+      {
+       "id": "par-angelinaversailles",
+       "text": "A tearoom inside the palace. Warm up with a Mont-Blanc chestnut pastry and thick hot chocolate."
+      }
+     ]
     },
     {
      "time": "1 PM",
@@ -3455,17 +3677,23 @@
      "mode": "walking"
     },
     {
-     "time": "6:30 PM",
+     "time": "5:30 PM",
      "title": "Ice skating under the Grand Palais glass roof",
      "stops": [
       "par-grandpalais"
      ],
      "mode": "transit",
      "text": "Skate, or just watch, on the giant rink under the restored glass dome.",
-     "note": "Book tickets online and check that it runs on Jan 3."
+     "note": "The afternoon session runs 2 to 7 PM and costs €32 per adult with skates. Leave Versailles by about 4:15 PM.",
+     "nearby": [
+      {
+       "id": "par-ladureechamps",
+       "text": "The famous macaron house on the Champs-Élysées. Take a box or sit down for a pastry."
+      }
+     ]
     },
     {
-     "time": "8:30 PM",
+     "time": "8 PM",
      "title": "Dinner at Le Train Bleu",
      "stops": [
       "par-trainbleu"
@@ -3954,24 +4182,24 @@
    "label": "Thu · Florence → Rome",
    "date": "Jan 7",
    "year": "2027",
-   "hotel": "rom-bloom",
+   "hotel": "rom-santivo",
    "tagline": "A fast train, then the historic center on foot: Roscioli, the Pantheon, Trevi, the Spanish Steps, Pincio at sunset, and Via dei Condotti.",
    "blocks": [
     {
      "time": "9:30 AM",
      "title": "Train Florence → Rome",
-     "text": "Frecciarossa or Italo from Santa Maria Novella to Roma Termini, about 1 hour 35 minutes. Then a 20-minute taxi to the hotel.",
+     "text": "Frecciarossa or Italo from Santa Maria Novella to Roma Termini, about 1 hour 35 minutes. Then a taxi to the apartment, about 15 minutes.",
      "note": "Book ahead for the lowest fares.",
      "stops": [],
      "mode": "none"
     },
     {
      "time": "11:30 AM",
-     "title": "Bloom Hotel Rome",
-     "text": "Taxi from Termini, about 20 minutes. Leave bags, then taxi back to the center for lunch.",
-     "note": "Booked: Jan 7 to 10. Has a 24-hour front desk and a buffet breakfast. In the Aurelio area, a 13-minute walk from St. Peter's Square and about 15 minutes by taxi from the Pantheon.",
+     "title": "Drop bags at Sant'Ivo Apartments",
+     "text": "Taxi from Termini to Via del Teatro Valle 51, about 15 minutes. Check-in starts at 3 PM, so ask the host ahead about leaving bags.",
+     "note": "Booked: Jan 7 to 10. Between the Pantheon and Piazza Navona. Listings show no breakfast and no front desk, so confirm how to get the keys. Bring photo ID and a card. One listing also asks for a €200 cash deposit on arrival.",
      "stops": [
-      "rom-bloom"
+      "rom-santivo"
      ],
      "mode": "driving"
     },
@@ -3983,7 +4211,7 @@
      "stops": [
       "rom-roscioli"
      ],
-     "mode": "driving",
+     "mode": "walking",
      "nearby": [
       {
        "id": "rom-fornoroscioli",
@@ -4041,6 +4269,16 @@
     },
     {
      "time": "3 PM",
+     "title": "Check in at Sant'Ivo",
+     "text": "A 3-minute walk from the Pantheon. Drop in, get the keys, and head back out.",
+     "note": "One listing gives a check-in window of 3 to 7 PM.",
+     "stops": [
+      "rom-santivo"
+     ],
+     "mode": "walking"
+    },
+    {
+     "time": "3:30 PM",
      "title": "Trevi Fountain and the Spanish Steps",
      "text": "Toss a coin at Trevi, then walk ten minutes to the Spanish Steps as the light fades.",
      "note": "Access to the fountain basin is now managed and can queue. Go early or late.",
@@ -4064,7 +4302,7 @@
      ]
     },
     {
-     "time": "4:15 PM",
+     "time": "4:20 PM",
      "title": "Sunset from the Pincio",
      "text": "Climb from the top of the Spanish Steps along the Viale Trinità dei Monti to the Pincio terrace. The sun sets over St. Peter's dome around 4:55 PM.",
      "stops": [
@@ -4161,18 +4399,18 @@
    "label": "Fri · The Vatican & Prati",
    "date": "Jan 8",
    "year": "2027",
-   "hotel": "rom-bloom",
+   "hotel": "rom-santivo",
    "tagline": "A whole day around the Vatican: the Sistine Chapel at opening, St. Peter's and its dome, Prati shopping, and sunset at Castel Sant'Angelo.",
    "blocks": [
     {
      "time": "8 AM",
      "title": "Vatican Museums and the Sistine Chapel",
-     "text": "The Raphael Rooms, the map gallery, and Michelangelo's ceiling. Plan on three hours.",
+     "text": "The Raphael Rooms, the map gallery, and Michelangelo's ceiling. Plan on three hours. Leave the apartment by 7:30 for the 15-minute taxi.",
      "note": "Book the first timed entry on the official Vatican Museums site as soon as dates open. Resellers sell an earlier 7:30 AM entry with breakfast for about €119, which gets you in before the crowds. Shoulders and knees must be covered in the museums, the Sistine Chapel, and St. Peter's, or you can be turned away. Bring photo ID. No photos or talking in the Sistine Chapel. Tickets are single entry, so you cannot leave and come back.",
      "stops": [
       "rom-vatican"
      ],
-     "mode": "walking",
+     "mode": "driving",
      "nearby": [
       {
        "id": "rom-sciascia",
@@ -4291,7 +4529,7 @@
    "label": "Sat · Ancient Rome & Trastevere",
    "date": "Jan 9",
    "year": "2027",
-   "hotel": "rom-bloom",
+   "hotel": "rom-santivo",
    "tagline": "The Colosseum and the Forum, lunch in Monti, the Aventine keyhole at sunset, and a last night in Trastevere.",
    "blocks": [
     {
@@ -4441,13 +4679,13 @@
    "label": "Sun · Depart Rome",
    "date": "Jan 10",
    "year": "2027",
-   "hotel": "rom-bloom",
-   "tagline": "Breakfast at the hotel, then the airport for the 10 AM departure.",
+   "hotel": "rom-santivo",
+   "tagline": "An early taxi to the airport for the 10 AM departure.",
    "blocks": [
     {
      "time": "7:30 AM",
      "title": "Taxi to Fiumicino",
-     "text": "Taxi from the hotel to Fiumicino, about 30 minutes. The €55 fixed fare covers only the area inside the old city walls, so the meter may run. Be at the airport two hours before a 10 AM international flight.",
+     "text": "Taxi from the apartment to Fiumicino, about 40 minutes. The apartment is inside the old city walls, so the €55 fixed fare should apply. Check-out is by 11 AM, so leaving early is fine. Be at the airport two hours before a 10 AM international flight.",
      "stops": [],
      "mode": "none"
     }
@@ -4459,28 +4697,28 @@
    "name": "Hôtel Lodge In Paris 13",
    "when": "Dec 30 – Jan 4",
    "booked": true,
-   "cost": "",
+   "cost": "See booking",
    "url": "https://www.booking.com/hotel/fr/lodge-in-mis.html"
   },
   {
    "name": "Essence Hotel, Florence",
    "when": "Jan 4 – 7",
    "booked": true,
-   "cost": "",
+   "cost": "See booking",
    "url": "https://www.booking.com/hotel/it/essence-firenze.html"
   },
   {
-   "name": "Bloom Hotel Rome",
+   "name": "Sant'Ivo Apartments, Rome",
    "when": "Jan 7 – 10",
    "booked": true,
-   "cost": "",
-   "url": "https://www.booking.com/hotel/it/bloom-rome.html"
+   "cost": "See booking",
+   "url": "https://bedandbreakfast.eu/en/a/l9wik2hf6TSd/santivo-apartments"
   },
   {
    "name": "Notre-Dame entry slot",
    "when": "Wed Dec 30, 5 PM",
    "booked": false,
-   "cost": "",
+   "cost": "Free",
    "url": "https://www.notredamedeparis.fr/en/",
    "note": "Optional."
   },
@@ -4488,14 +4726,14 @@
    "name": "Chez Janou",
    "when": "Wed Dec 30, 8 PM",
    "booked": false,
-   "cost": "",
+   "cost": "About €95",
    "url": "https://www.chezjanou.com/"
   },
   {
    "name": "Villa Marquise, New Year's Eve dinner",
    "when": "Thu Dec 31, 7 PM",
    "booked": true,
-   "cost": "",
+   "cost": "See booking",
    "url": "https://villa-marquise-paris.com/",
    "note": "111 Rue de Vaugirard."
   },
@@ -4503,7 +4741,7 @@
    "name": "Bateaux Parisiens champagne cruise",
    "when": "Thu Dec 31, board 10:30 PM",
    "booked": true,
-   "cost": "€190 for 2",
+   "cost": "See booking",
    "url": "https://www.francetourisme.fr/en/new-years-eve-paris.html",
    "note": "Departs 10:45 PM. Port de la Bourdonnais, pier 3."
   },
@@ -4511,57 +4749,58 @@
    "name": "Louvre",
    "when": "Sat Jan 2, 9 AM",
    "booked": false,
-   "cost": "",
+   "cost": "€64",
    "url": "https://www.louvre.fr/en"
   },
   {
    "name": "Café Marly",
    "when": "Sat Jan 2, 1:30 PM",
    "booked": false,
-   "cost": "",
+   "cost": "About €90–110",
    "url": "https://www.google.com/maps/search/?api=1&query=Le+Cafe+Marly+Paris"
   },
   {
    "name": "Versailles free first-Sunday slot",
    "when": "Sun Jan 3, 9 AM",
    "booked": false,
-   "cost": "",
+   "cost": "Free",
    "url": "https://en.chateauversailles.fr/"
   },
   {
    "name": "Ore at Versailles",
    "when": "Sun Jan 3, 1 PM",
    "booked": false,
-   "cost": "",
+   "cost": "About €100–120",
    "url": "https://www.ducasse-chateauversailles.com/en"
   },
   {
    "name": "Grand Palais ice rink",
-   "when": "Sun Jan 3, 6:30 PM",
+   "when": "Sun Jan 3, 5:30 PM",
    "booked": false,
-   "cost": "",
-   "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/56582-the-grand-palais-giant-ice-rink-returns-for-christmas-2026-ticket-sales-kick-off"
+   "cost": "€64",
+   "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/56582-the-grand-palais-giant-ice-rink-returns-for-christmas-2026-ticket-sales-kick-off",
+   "note": "The 2–7 PM session, skates included."
   },
   {
    "name": "Le Train Bleu",
-   "when": "Sun Jan 3, 8:30 PM",
+   "when": "Sun Jan 3, 8 PM",
    "booked": false,
-   "cost": "",
+   "cost": "About €155–190",
    "url": "https://www.le-train-bleu.com/en/"
   },
   {
    "name": "Nonstop flights, Paris to Florence",
    "when": "Mon Jan 4",
    "booked": false,
-   "cost": "",
+   "cost": "$202–297",
    "url": "https://www.google.com/travel/flights/search?tfs=GioSCjIwMjctMDEtMDQoAGoMCAMSCC9tLzA1cXRqcgwIAxIIL20vMDMxeTJAAUABSAGYAQI&hl=en&curr=USD",
-   "note": "Google Flights, one way for 2."
+   "note": "Google Flights, one way for 2. Fares seen Dec 3."
   },
   {
    "name": "Trattoria Sostanza",
    "when": "Mon Jan 4, 8 PM",
    "booked": false,
-   "cost": "",
+   "cost": "About €80–110",
    "url": "https://www.google.com/maps/search/?api=1&query=Trattoria+Sostanza+Firenze",
    "note": "Reserve by phone."
   },
@@ -4569,7 +4808,7 @@
    "name": "Brunelleschi Pass with dome slot",
    "when": "Tue Jan 5, 10:30 AM",
    "booked": false,
-   "cost": "",
+   "cost": "€60",
    "url": "https://duomo.firenze.it/en",
    "note": "Sells out weeks ahead."
   },
@@ -4577,35 +4816,35 @@
    "name": "Uffizi",
    "when": "Wed Jan 6, 8:15 AM",
    "booked": false,
-   "cost": "",
+   "cost": "€58",
    "url": "https://www.uffizi.it/en"
   },
   {
    "name": "Buca Lapi",
    "when": "Wed Jan 6, 8 PM",
    "booked": false,
-   "cost": "",
+   "cost": "About €140–180",
    "url": "https://www.bucalapi.com/"
   },
   {
    "name": "Train, Florence to Rome",
    "when": "Thu Jan 7, about 9:30 AM",
    "booked": false,
-   "cost": "",
+   "cost": "From about €30–40",
    "url": "https://www.trenitalia.com/en.html"
   },
   {
    "name": "Roscioli",
    "when": "Thu Jan 7, 12:30 PM",
    "booked": false,
-   "cost": "",
+   "cost": "About €70–90",
    "url": "https://www.salumeriaroscioli.com/"
   },
   {
    "name": "Armando al Pantheon",
    "when": "Thu Jan 7, 8 PM",
    "booked": false,
-   "cost": "",
+   "cost": "About €90",
    "url": "https://www.armandoalpantheon.it/",
    "note": "Books up weeks ahead."
   },
@@ -4613,14 +4852,14 @@
    "name": "Vatican Museums",
    "when": "Fri Jan 8, 8 AM",
    "booked": false,
-   "cost": "",
+   "cost": "€54",
    "url": "https://www.museivaticani.va/"
   },
   {
    "name": "Colosseum, Forum and Palatine",
    "when": "Sat Jan 9, 9 AM",
    "booked": false,
-   "cost": "",
+   "cost": "€36",
    "url": "https://colosseo.it/en/"
   },
   {
@@ -4643,12 +4882,13 @@
   },
   {
    "title": "Rome",
-   "text": "The hotel is a 13-minute walk from St. Peter's. Take taxis to the center, the Colosseum, the Borghese, and Testaccio. Leave the hotel by 7:30 AM on Jan 10 for a 10 AM flight."
+   "text": "The apartment is a few minutes' walk from the Pantheon and Piazza Navona. Walk around the center. Take taxis to the Vatican, the Colosseum, the Borghese, and Testaccio. Leave by 7:30 AM on Jan 10 for a 10 AM flight."
   },
   {
    "title": "Weather",
    "text": "Expect highs around 45°F in Paris and the low 50s°F in Florence and Rome. Bring a warm coat and good walking shoes."
   }
  ],
- "photosOnce": true
+ "photosOnce": true,
+ "bookingNote": "Costs are for 2 people. Figures marked \"About\" are estimates without drinks. Prices were checked Dec 3."
 }
