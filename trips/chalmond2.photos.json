@@ -1114,25 +1114,25 @@
   "flo-mercato": {
     "photos": [
       {
-        "src": "images/galleries/flo-mercato/v1.jpg",
-        "alt": "A deli stall laden with hams and cheeses at the Mercato Centrale",
-        "source": "https://www.flickr.com/photos/33997420@N00/14416299752",
-        "image_source": "https://live.staticflickr.com/3873/14416299752_4c2250f8de_b.jpg",
-        "credit": "alchen_x · CC BY-SA 2.0"
+        "src": "images/galleries/flo-mercato/m1.jpg",
+        "alt": "A margherita pizza at the Mercato Centrale",
+        "source": "https://www.flickr.com/photos/36749444@N06/48558731681",
+        "image_source": "https://live.staticflickr.com/65535/48558731681_b05b42bf8c_b.jpg",
+        "credit": "Kanesue · CC BY 2.0"
       },
       {
-        "src": "images/galleries/flo-mercato/v2.jpg",
-        "alt": "Zucchini flowers stacked on a stall at the Mercato Centrale",
-        "source": "https://www.flickr.com/photos/22083482@N03/48180228082",
-        "image_source": "https://live.staticflickr.com/65535/48180228082_1a6914b078_b.jpg",
-        "credit": "George M. Groutas · CC BY 2.0"
+        "src": "images/galleries/flo-mercato/m2.jpg",
+        "alt": "Representative photo: fresh tagliatelle with shaved truffle",
+        "source": "https://commons.wikimedia.org/wiki/File:Tagliatelle_al_tartufo.jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Tagliatelle_al_tartufo.jpg/960px-Tagliatelle_al_tartufo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "GastRomagna · CC0"
       },
       {
-        "src": "images/galleries/flo-mercato/v3.jpg",
-        "alt": "Fresh porcini mushrooms at the Mercato Centrale",
-        "source": "https://www.flickr.com/photos/22118036@N00/2289157756",
-        "image_source": "https://live.staticflickr.com/2149/2289157756_cd0545f853.jpg",
-        "credit": "Monica Arellano-Ongpin · CC BY 2.0"
+        "src": "images/galleries/flo-mercato/m3.jpg",
+        "alt": "Lunch under the iron roof of the Mercato Centrale food hall",
+        "source": "https://www.flickr.com/photos/36749444@N06/48558723071",
+        "image_source": "https://live.staticflickr.com/65535/48558723071_b204c725fa_b.jpg",
+        "credit": "Kanesue · CC BY 2.0"
       }
     ]
   },
