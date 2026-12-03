@@ -78,6 +78,38 @@
   }));
   Object.keys(routes.days).forEach(initMap);
 
+  // Outline: mark the section being read, and open or close the list on narrow screens.
+  const rail = document.querySelector('.trip-rail');
+  const outlineToggle = document.getElementById('outline-toggle');
+  const outlineLinks = [...rail.querySelectorAll('.outline-day, .outline-extra')];
+  const sections = outlineLinks.map(link=>document.querySelector(link.hash));
+  let currentLink;
+  function markCurrent() {
+    // The last section whose top has passed the upper third; the page end always selects the last one.
+    const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+    let index = atEnd ? sections.length - 1 : 0;
+    if (!atEnd) sections.forEach((section,i)=>{if(section.getBoundingClientRect().top <= window.innerHeight/3)index=i;});
+    const link = outlineLinks[index];
+    if (link === currentLink) return;
+    currentLink?.removeAttribute('aria-current');
+    currentLink = link;
+    link.setAttribute('aria-current','location');
+    const city = link.closest('ol').parentElement.querySelector(':scope > .outline-city')?.textContent;
+    const label = link.querySelector('span')?.textContent ?? link.textContent;
+    document.getElementById('outline-current').textContent = city ? `${city} · ${label}` : label;
+  }
+  function setOutline(open) {
+    rail.classList.toggle('open',open);
+    outlineToggle.setAttribute('aria-expanded',String(open));
+  }
+  outlineToggle.addEventListener('click',()=>setOutline(!rail.classList.contains('open')));
+  rail.querySelectorAll('.outline a').forEach(link=>link.addEventListener('click',()=>setOutline(false)));
+  document.addEventListener('click',event=>{if(!rail.contains(event.target))setOutline(false);});
+  document.addEventListener('keydown',event=>{if(event.key==='Escape')setOutline(false);});
+  window.addEventListener('scroll',markCurrent,{passive:true});
+  window.addEventListener('resize',markCurrent);
+  markCurrent();
+
   const alternatives = [...document.querySelectorAll('.nearby-panel')];
   const toggleAlternatives = document.getElementById('toggle-alternatives');
   function updateAlternativesButton() {

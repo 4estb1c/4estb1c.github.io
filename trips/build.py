@@ -10,6 +10,7 @@ import base64
 import html
 import json
 import sys
+from itertools import groupby
 from pathlib import Path
 from urllib.parse import urlencode
 
@@ -24,6 +25,30 @@ def escaped(value):
 
 def json_script(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+
+
+def outline_nav(days, places, has_reservations):
+    """Sidebar outline: days nested under the city of that night's hotel.
+
+    A trip whose hotels name no city gets a flat list of days.
+    """
+    def day_link(day):
+        return f'<li><a class="outline-day" href="#{day["id"]}"><span>{escaped(day["label"])}</span><span class="outline-date">{escaped(day["date"])}</span></a></li>'
+
+    def city_of(day):
+        return places.get(day.get("hotel"), {}).get("city")
+
+    items = []
+    for city, group in groupby(days, key=city_of):
+        group = list(group)
+        links = "".join(day_link(day) for day in group)
+        if city:
+            items.append(f'<li><a class="outline-city" href="#{group[0]["id"]}">{escaped(city)}</a><ol>{links}</ol></li>')
+        else:
+            items.append(links)
+    if has_reservations:
+        items.append('<li><a class="outline-city outline-extra" href="#reservations">Things to book</a></li>')
+    return f'<nav class="outline" aria-label="Trip outline"><ol>{"".join(items)}</ol></nav>'
 
 
 def build(slug):
@@ -104,11 +129,10 @@ def build(slug):
         tagline = f'<p class="day-tagline">{escaped(day["tagline"])}</p>' if day.get("tagline") else ""
         day_html.append(f'<section class="day" data-pane="{day["id"]}" id="{day["id"]}" aria-label="{escaped(day["label"])}"><header class="compact-day-head"><span class="compact-day-number">{day_index+1:02}</span><div><h2>{escaped(day["label"])}</h2><p>{escaped(day["date"])} · {escaped(day.get("year", year))}</p>{tagline}</div></header><div class="day-map" id="day-map-{day["id"]}" aria-label="{escaped(day["label"])} route map"></div><p class="map-fallback" hidden>Map unavailable. Use the directions links below.</p><div class="schedule">{"".join(blocks)}</div></section>')
 
-    tabs = ''.join(f'<a class="city-tab" data-day="{day["id"]}" href="#{day["id"]}">{escaped(day["label"])}<span class="nav-date"> · {escaped(day["date"])}</span></a>' for day in data["days"])
+    outline = outline_nav(data["days"], places, bool(data["reservations"]))
     reservation_items = ''.join(f'<li><a href="{escaped(item["url"])}" target="_blank" rel="noopener">{escaped(item["name"])}</a> · {escaped(item["when"])}. {escaped(item["status"])}</li>' for item in data['reservations'])
     cocktails = f'<p>{escaped(data["cocktails"])}</p>' if data.get("cocktails") else ""
     reservations = f'<section class="checklist" id="reservations"><h2>Things to book</h2><ul class="booking-list">{reservation_items}</ul>{cocktails}</section>' if reservation_items else ""
-    book_link = '<a href="#reservations">Things to book</a>' if reservation_items else ""
     intro = f'<p class="intro">{escaped(data["intro"])}</p>' if data.get("intro") else ""
     page_title = data.get("pageTitle", data["title"] + " · " + data["dates"])
     practical = ''.join(f'<p><strong>{escaped(item["title"])}.</strong> {escaped(item["text"])}</p>' for item in data['practical'])
@@ -120,7 +144,7 @@ def build(slug):
     output = f'''<!DOCTYPE html>
 <!-- Leaflet license: {license_text} -->
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{escaped(data["title"])} itinerary · {escaped(data["dates"])}."><title>{escaped(page_title)}</title><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><style>{style}</style></head><body>
-<main class="page"><header class="masthead"><h1>{escaped(data["title"])}</h1><div class="header-meta"><p>{escaped(data["dates"])}</p>{book_link}</div>{intro}</header><div class="trip-nav"><nav class="city-tabs" aria-label="Jump to day">{tabs}</nav><button type="button" id="toggle-alternatives" aria-expanded="false">Expand all alternatives</button></div>{''.join(day_html)}{reservations}<section class="getting-around">{practical}</section></main>
+<div class="trip-layout"><aside class="trip-rail"><button type="button" id="outline-toggle" aria-expanded="false" aria-controls="outline-panel"><span id="outline-current">Outline</span></button><div class="outline-panel" id="outline-panel">{outline}<button type="button" id="toggle-alternatives" aria-expanded="false">Expand all alternatives</button></div></aside><main class="page"><header class="masthead"><h1>{escaped(data["title"])}</h1><div class="header-meta"><p>{escaped(data["dates"])}</p></div>{intro}</header>{''.join(day_html)}{reservations}<section class="getting-around">{practical}</section></main></div>
 <dialog class="photo-viewer" id="photo-viewer" aria-label="Enlarged venue photo"><div class="viewer-controls"><button type="button" id="photo-prev">Previous</button><span id="photo-count"></span><button type="button" id="photo-next">Next</button><button type="button" id="photo-close">Close</button></div><img id="viewer-image" alt=""><p class="viewer-caption" id="viewer-caption"></p><p class="viewer-credit" id="viewer-credit"></p></dialog>
 <script type="application/json" id="photos-data">{json_script(image_data)}</script><script type="application/json" id="routes-data">{json_script({"days": route_data, "hotel": default_hotel})}</script><script>{vendor}</script><script id="trip-app">{client}</script><noscript>Enable JavaScript to show the embedded photos and use maps. The complete itinerary text is in this file.</noscript></body></html>'''
     if slug == 'montreal':
