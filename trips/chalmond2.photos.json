@@ -5911,5 +5911,30 @@
         "credit": "Mark Mitchell · CC BY 2.0"
       }
     ]
+  },
+  "par-bercyvillage": {
+    "photos": [
+      {
+        "src": "images/galleries/par-bercyvillage/1.jpg",
+        "alt": "Colorful balloons strung over the street at Bercy Village",
+        "source": "https://commons.wikimedia.org/wiki/File:Balloons_along_a_Street_in_Bercy_Village.jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Balloons_along_a_Street_in_Bercy_Village.jpg/960px-Balloons_along_a_Street_in_Bercy_Village.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "DiscoA340 · CC BY-SA 4.0"
+      },
+      {
+        "src": "images/galleries/par-bercyvillage/2.jpg",
+        "alt": "A café terrace at 36 Cour Saint-Émilion",
+        "source": "https://commons.wikimedia.org/wiki/File:Paris_-_36_Cour_Saint-%C3%89milion_-_20111107_(1).jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Paris_-_36_Cour_Saint-%C3%89milion_-_20111107_%281%29.jpg/960px-Paris_-_36_Cour_Saint-%C3%89milion_-_20111107_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Anicius Olybrius · CC BY-SA 2.0"
+      },
+      {
+        "src": "images/galleries/par-bercyvillage/3.jpg",
+        "alt": "Restaurant terraces along the cobbled Cour Saint-Émilion",
+        "source": "https://commons.wikimedia.org/wiki/File:Cour_Saint-%C3%89milion,_Paris_7_August_2009_02.jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Cour_Saint-%C3%89milion%2C_Paris_7_August_2009_02.jpg/960px-Cour_Saint-%C3%89milion%2C_Paris_7_August_2009_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "jean-louis Zimmermann from Moulins, FRANCE · CC BY 2.0"
+      }
+    ]
   }
 }

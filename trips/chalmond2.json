@@ -2964,6 +2964,16 @@
    "city": "Paris",
    "mapQuery": "Ladurée Champs-Élysées, 75 Avenue des Champs-Élysées, 75008 Paris",
    "source": "https://laduree.com/en/pages/store/laduree-paris-champs-elysees"
+  },
+  {
+   "id": "par-bercyvillage",
+   "name": "Bercy Village",
+   "lat": 48.8333,
+   "lng": 2.3866,
+   "city": "Paris",
+   "mapQuery": "Bercy Village, Cour Saint-Émilion",
+   "source": "https://www.bercyvillage.com/",
+   "photoFiles": []
   }
  ],
  "days": [
@@ -2984,6 +2994,10 @@
      ],
      "mode": "driving",
      "nearby": [
+      {
+       "id": "par-bercyvillage",
+       "text": "Open-air shops and restaurants in old stone wine warehouses, next to the carousel museum."
+      },
       {
        "id": "par-artsforains",
        "text": "Ride 1900s carousels at a festival running Dec 26 to Jan 3, about €23."
