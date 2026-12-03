@@ -548,3 +548,4 @@ html{scroll-padding-top:12px}
   .outline-day{font-size:15px;padding:9px 10px}
 }
 @media print{.trip-rail{display:none}}
+.booking-table th[scope=row]{font-weight:500}.booking-table th:first-child{min-width:0}.booking-table td:nth-child(2){min-width:0}.booking-table small{display:block;font-weight:400;opacity:.7;margin-top:2px}.booking-table .mark{text-align:center}.booking-table .booked{color:#2f7d4f;font-size:18px;font-weight:700}.booking-table .unbooked{opacity:.45}
