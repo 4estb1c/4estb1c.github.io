@@ -3,7 +3,7 @@
  "title": "Paris, Florence & Rome",
  "dates": "December 30, 2026 – January 10, 2027",
  "pageTitle": "Paris, Florence & Rome · Dec 30 – Jan 10",
- "intro": "Five days in Paris over New Year's, three in Florence over Epiphany, and three in Rome. All three places to stay are booked. The booking list at the end has every timed ticket and table to reserve.",
+ "intro": "Five days in Paris over New Year's, three in Florence over Epiphany, and three in Rome. The booking list is at the end.",
  "embedPhotos": false,
  "mapCity": "Paris",
  "year": "2026",
@@ -2972,13 +2972,13 @@
    "label": "Wed · Arrive in Paris",
    "date": "Dec 30",
    "hotel": "par-lodgein",
-   "tagline": "A slow, sweet first afternoon: the Place des Vosges, pastries, ice cream, Notre-Dame at dusk, and dinner in the Marais.",
+   "tagline": "A slow, sweet first afternoon, Notre-Dame at dusk, and dinner in the Marais.",
    "blocks": [
     {
      "time": "2 PM",
      "title": "Hôtel Lodge In Paris 13",
-     "text": "Land at CDG at 1 PM. Taxi at the fixed airport fare to the Left Bank, about €65 and 50 minutes. Drop bags and go.",
-     "note": "Booked: twin room, Dec 30 to Jan 4, check-in from 3 PM. A 3-star by Porte d'Ivry in the 13th, a 10-minute walk from Métro line 7. Line 7 runs to the Marais and the Louvre in about 25 minutes.",
+     "text": "Land at CDG at 1 PM. Fixed-fare taxi to the Left Bank, about €65 and 50 minutes.",
+     "note": "Booked: Dec 30 to Jan 4, check-in from 3 PM. Métro line 7 reaches the center in about 25 minutes.",
      "stops": [
       "par-lodgein"
      ],
@@ -2986,19 +2986,19 @@
      "nearby": [
       {
        "id": "par-artsforains",
-       "text": "The Festival du Merveilleux runs Dec 26 to Jan 3 in a hall full of 1900s carousels you can actually ride. It is across the river from the hotel, open 10 AM to 6 PM, and tickets are about €23 with two rides included."
+       "text": "Ride 1900s carousels at a festival running Dec 26 to Jan 3, about €23."
       },
       {
        "id": "par-imperialclub",
-       "text": "A real Paris gaming club ten minutes from the hotel, in Chinatown. Blackjack, poker, and Sic Bo, open 2 PM to 6 AM, 18+ with a passport."
+       "text": "Blackjack and poker ten minutes from the hotel, 18+ with passport."
       },
       {
        "id": "par-merlemoqueur",
-       "text": "A cheap rum bar on the Butte-aux-Cailles, a hilltop village of cobbled lanes in the 13th. Try the house-infused rums, then wander the lit streets."
+       "text": "Cheap house-infused rums on the cobbled Butte-aux-Cailles."
       },
       {
        "id": "par-cablec1",
-       "text": "Paris's first urban cable car opened in December 2025. Take Métro 8 to Pointe du Lac and ride 4.5 km over the suburbs for a normal bus ticket."
+       "text": "Paris's new cable car, for the price of a bus ticket."
       }
      ]
     },
@@ -3009,8 +3009,7 @@
       "par-carettevosges"
      ],
      "mode": "transit",
-     "text": "Start in a tearoom under the arcades of the oldest square in Paris. Have a late lunch, a thick hot chocolate, and a pastry.",
-     "note": "Check holiday hours. Expect a short wait for a table."
+     "text": "A late lunch, thick hot chocolate, and pastry under the arcades of Paris's oldest square."
     },
     {
      "time": "3:45 PM",
@@ -3019,19 +3018,19 @@
       "par-sully"
      ],
      "mode": "walking",
-     "text": "Walk the red-brick arcades around the square. Then cut through the garden door into the carved stone courtyard of the Hôtel de Sully.",
+     "text": "Stroll the red-brick arcades and the carved stone courtyard next door.",
      "nearby": [
       {
        "id": "par-carnavalet",
-       "text": "If you want a museum, the free Paris history museum is two blocks away. Last entry around 5:15 PM."
+       "text": "Free Paris history museum two blocks away. Last entry about 5:15 PM."
       },
       {
        "id": "par-merci",
-       "text": "A three-floor design and homeware store with a used-book café."
+       "text": "A design and homeware store with a used-book café."
       },
       {
        "id": "par-meert",
-       "text": "A Lille house famous for thin waffles filled with vanilla cream. Listings show it closed Mondays."
+       "text": "Thin waffles filled with vanilla cream. Listed closed Mondays."
       },
       {
        "id": "par-popelini",
@@ -3054,24 +3053,23 @@
       "par-amorino"
      ],
      "mode": "walking",
-     "text": "A dessert crawl down to the Seine. Start with Yann Couvreur's pastry, then get honey cake ice cream at Une Glace à Paris. Next try a merveilleux, a light meringue with whipped cream and chocolate, at Aux Merveilleux de Fred. Finish on Île Saint-Louis with Berthillon ice cream or a rose-shaped gelato at Amorino.",
-     "note": "Share small portions and skip any stop with a long line. Opening hours vary, so check them that day.",
+     "text": "A dessert crawl down to the Seine.",
      "nearby": [
       {
        "id": "par-genin",
-       "text": "Jacques Genin makes the best caramels in Paris. Go upstairs for a millefeuille assembled to order and a thick hot chocolate."
+       "text": "Superb caramels and made-to-order millefeuille."
       },
       {
        "id": "par-eclairdegenie",
-       "text": "Christophe Adam's éclair shop on Rue Pavée. Glossy, inventive flavors like salted caramel and passion fruit."
+       "text": "Glossy éclairs in flavors like salted caramel and passion fruit."
       }
      ]
     },
     {
      "time": "5 PM",
      "title": "Notre-Dame at dusk",
-     "text": "Walk across to the islands and into the restored cathedral as the light fades. Entry is free.",
-     "note": "Reserve a free timed slot on the cathedral's site to skip most of the line. It closes around 7 PM on weekdays.",
+     "text": "Into the restored cathedral as the light fades.",
+     "note": "Free. Reserve a timed slot on the cathedral's site to skip most of the line. Closes around 7 PM.",
      "stops": [
       "par-notredame"
      ],
@@ -3085,23 +3083,23 @@
       "par-hoteldeville"
      ],
      "mode": "walking",
-     "text": "Browse the bookshop facing Notre-Dame and buy a book to get its stamp. Then walk back over the river to the Hôtel de Ville, lit up for the holidays.",
+     "text": "A famous bookshop, then the Hôtel de Ville lit up for the holidays.",
      "nearby": [
       {
        "id": "par-odette",
-       "text": "A tiny shop selling choux cream puffs in flavors like pistachio and salted caramel. A box of six is about €10."
+       "text": "Tiny choux puffs, about €10 for six."
       },
       {
        "id": "par-vertgalant",
-       "text": "The leafy tip of the Île de la Cité, right by the cruise dock. It is lovely after dark."
+       "text": "The leafy tip of the island, lovely after dark."
       }
      ]
     },
     {
      "time": "8 PM",
      "title": "Dinner at Chez Janou",
-     "text": "A busy Provençal bistro near the Place des Vosges. Order the duck, and the chocolate mousse served from a giant bowl.",
-     "note": "Reserve. Métro line 7 runs home from Pont Marie, a 10-minute walk away.",
+     "text": "A busy Provençal bistro known for duck and chocolate mousse from a giant bowl.",
+     "note": "Reserve. Home on Métro line 7 from Pont Marie, a 10-minute walk.",
      "stops": [
       "par-chezjanou"
      ],
@@ -3109,35 +3107,35 @@
      "nearby": [
       {
        "id": "par-robertlouise",
-       "text": "Steak and lamb grilled over a wood fire in a rustic Marais room."
+       "text": "Wood-fire steak and lamb in a rustic room."
       },
       {
        "id": "par-cafedesmusees",
-       "text": "A neighborhood bistro near Chez Janou with a well-loved grilled steak and frites. A good backup if Janou is full."
+       "text": "Good steak frites if Janou is full."
       },
       {
        "id": "par-maryceleste",
-       "text": "A buzzy oyster and cocktail bar on a Marais corner, five minutes from Chez Janou. Order oysters and the Rain Dog."
+       "text": "Oysters and cocktails on a Marais corner."
       },
       {
        "id": "par-paulbert",
-       "text": "The archetypal Paris bistro. Steak au poivre, frites, and a Paris-Brest."
+       "text": "Classic bistro steak au poivre and Paris-Brest."
       },
       {
        "id": "par-servan",
-       "text": "A modern bistro with Asian touches from two sisters, nearby."
+       "text": "A modern bistro with Asian touches."
       },
       {
        "id": "par-provinces",
-       "text": "A butcher shop that cooks your steak at a few counter seats. Pick an entrecôte or côte de bœuf from the case. No reservations."
+       "text": "A butcher that cooks your steak at the counter. No reservations."
       }
      ]
     },
     {
      "time": "10 PM",
      "title": "Rooftop cocktails at Bonnie",
-     "text": "Ride up the SO/ Paris tower for cocktails with a wide view over the Seine and the Marais. It is a 15-minute walk from Chez Janou.",
-     "note": "The bar is open daily 4 PM to 2 AM. The club opens Wednesday to Saturday at 11 PM, so it runs on Dec 30 if you want to dance.",
+     "text": "Cocktails high over the Seine, a 15-minute walk from dinner.",
+     "note": "Bar open 4 PM to 2 AM. The club opens at 11 PM if you want to dance.",
      "stops": [
       "par-bonnie"
      ],
@@ -3145,7 +3143,7 @@
      "nearby": [
       {
        "id": "par-maryceleste",
-       "text": "Oysters and cocktails on a Marais street corner."
+       "text": "Oysters and cocktails on a Marais corner."
       },
       {
        "id": "par-moonshiner",
@@ -3157,11 +3155,11 @@
       },
       {
        "id": "par-syndicat",
-       "text": "A loud, graffiti-covered bar that uses only French spirits. The cocktails are clever and fairly cheap for Paris."
+       "text": "Loud, clever, fairly cheap cocktails using French spirits."
       },
       {
        "id": "par-littlereddoor",
-       "text": "One of the world's top cocktail bars, behind a small red door in the upper Marais."
+       "text": "A world-ranked cocktail bar behind a small red door."
       }
      ]
     }
@@ -3172,7 +3170,7 @@
    "label": "Thu · New Year's Eve",
    "date": "Dec 31",
    "hotel": "par-lodgein",
-   "tagline": "Montmartre pastries, a grand old lunch hall, Christmas lights, and dinner. Then midnight on the Seine by the Eiffel Tower.",
+   "tagline": "Montmartre pastries, a grand lunch hall, Christmas lights, and midnight on the Seine.",
    "blocks": [
     {
      "time": "10 AM",
@@ -3182,8 +3180,7 @@
       "par-grenierapain"
      ],
      "mode": "transit",
-     "text": "Start the last day of the year in Montmartre. Get madeleines and a pastry at Gilles Marchal, and a warm croissant at Le Grenier à Pain.",
-     "note": "Check holiday hours.",
+     "text": "Madeleines and warm croissants in Montmartre.",
      "nearby": [
       {
        "id": "par-jetaime",
@@ -3198,20 +3195,20 @@
       "par-sacrecoeur"
      ],
      "mode": "walking",
-     "text": "Wander up to the basilica for the view over the whole city. Then come down past the Place du Tertre and the Rue de l'Abreuvoir.",
+     "text": "Up to the basilica for the city view, then down through the old lanes.",
      "note": "The funicular takes one Métro ticket.",
      "nearby": [
       {
        "id": "par-funiculaire",
-       "text": "A two-minute funicular up the hill to Sacré-Cœur. It costs one Métro ticket, and you must validate a new one at the gate."
+       "text": "Two minutes up the hill for one Métro ticket."
       },
       {
        "id": "par-museemontmartre",
-       "text": "Renoir's old studio and gardens overlooking the last Montmartre vineyard."
+       "text": "Renoir's old studio and gardens above a vineyard."
       },
       {
        "id": "par-broceliande",
-       "text": "A small crêperie below Sacré-Cœur. Have a sweet crêpe warm off the griddle."
+       "text": "Warm sweet crêpes below Sacré-Cœur."
       }
      ]
     },
@@ -3223,20 +3220,20 @@
       "par-merefamille"
      ],
      "mode": "walking",
-     "text": "The original 1896 dining hall, all mirrors, brass racks, and waiters in long aprons. Classic French dishes at low prices. Then step down the street to À la Mère de Famille, a historic sweet shop, for pralines, marshmallows, and candied fruit.",
-     "note": "Go a little early. Check holiday hours.",
+     "text": "Classic French dishes at low prices in an 1896 mirrored hall, then sweets down the street.",
+     "note": "Go a little early.",
      "nearby": [
       {
        "id": "par-victoires",
-       "text": "An old-school bistro by the Place des Victoires with a cheap entrecôte under a sprig of thyme. Mains are cheap for Paris."
+       "text": "A cheap, old-school entrecôte bistro."
       }
      ]
     },
     {
      "time": "2 PM",
      "title": "The covered passages",
-     "text": "Walk through two glass-roofed 19th-century arcades. Passage des Panoramas has old engravers and stamp dealers. Passage Jouffroy has toy shops and the wax museum. Stop at Le Valentin in Passage Jouffroy for a pastry or chocolate-dipped orange peel.",
-     "note": "Panoramas is open 6 AM to midnight and Jouffroy 7 AM to 9:30 PM. Galeries Lafayette is a 10-minute walk.",
+     "text": "Glass-roofed 19th-century arcades full of old shops.",
+     "note": "Galeries Lafayette is a 10-minute walk.",
      "stops": [
       "par-panoramas",
       "par-jouffroy",
@@ -3246,22 +3243,22 @@
      "nearby": [
       {
        "id": "par-vivienne",
-       "text": "A mosaic-floored 1820s covered arcade with old bookshops, behind the Palais-Royal."
+       "text": "A mosaic-floored arcade with old bookshops."
       },
       {
        "id": "par-stohrer",
-       "text": "The oldest pâtisserie in Paris, open since 1730 on Rue Montorgueil. Get the baba au rhum, which they invented."
+       "text": "The oldest pâtisserie in Paris, home of the baba au rhum."
       },
       {
        "id": "par-grevin",
-       "text": "The wax museum at the mouth of Passage Jouffroy. Check its Dec 31 hours."
+       "text": "The wax museum at the end of the arcade."
       }
      ]
     },
     {
      "time": "3 PM",
      "title": "The giant Christmas tree at Galeries Lafayette",
-     "text": "See the giant tree under the stained-glass dome and the holiday windows. Then go up to the free rooftop terrace.",
+     "text": "The giant tree under the stained-glass dome, then the free rooftop terrace.",
      "stops": [
       "par-lafayette"
      ],
@@ -3269,14 +3266,13 @@
      "nearby": [
       {
        "id": "par-grolet",
-       "text": "Cédric Grolet's bakery sells famous trompe-l'œil fruit pastries and croissants. Open Wednesday to Sunday, 9 AM to 6 PM, with a line."
+       "text": "Famous fruit-shaped pastries. Wednesday to Sunday, with a line."
       },
       {
        "id": "par-printemps",
-       "text": "The other great department store, next door to Galeries Lafayette. Its Art Nouveau glass dome and big men's store are worth a look."
+       "text": "An Art Nouveau dome and big men's store next door."
       }
-     ],
-     "note": "Check holiday hours."
+     ]
     },
     {
      "time": "4:15 PM",
@@ -3285,16 +3281,15 @@
       "par-angelina"
      ],
      "mode": "transit",
-     "text": "Thick African hot chocolate and the Mont-Blanc chestnut pastry in a Belle Époque tearoom on the Rue de Rivoli.",
-     "note": "Expect a line. Check holiday hours.",
+     "text": "Thick hot chocolate and chestnut pastry in a Belle Époque tearoom.",
      "nearby": [
       {
        "id": "par-gaudard",
-       "text": "A pretty pastry tearoom facing the Tuileries, a block from Angelina. Quieter, with excellent Paris-Brest and hot chocolate."
+       "text": "A quieter tearoom with excellent Paris-Brest."
       },
       {
        "id": "par-laduree",
-       "text": "The original 1862 Ladurée tearoom on Rue Royale, five minutes from the Orangerie. Buy a box of macarons or sit for a Saint-Honoré."
+       "text": "Macarons in the original 1862 tearoom."
       }
      ]
     },
@@ -3305,8 +3300,8 @@
       "par-tuileriesxmas"
      ],
      "mode": "walking",
-     "text": "Cross the street into the gardens for the chalets, mulled wine, waffles, and rides as the lights come on.",
-     "note": "Listed as running through Jan 3. It may close early, around 7:30 PM, on Dec 31.",
+     "text": "Chalets, mulled wine, waffles, and rides as the lights come on.",
+     "note": "May close early, around 7:30 PM.",
      "nearby": [
       {
        "id": "par-palaisroyal",
@@ -3314,7 +3309,7 @@
       },
       {
        "id": "par-harrys",
-       "text": "The 1911 bar where the Bloody Mary was born, between Galeries Lafayette and the passages."
+       "text": "The 1911 bar where the Bloody Mary was born."
       }
      ]
     },
@@ -3325,8 +3320,8 @@
       "par-villamarquise"
      ],
      "mode": "transit",
-     "text": "A flower-filled brasserie in Montparnasse with a covered, flowered terrace.",
-     "note": "Booked on the restaurant's form. Leave the Tuileries by 6:15 PM. Walk across the river to Rue du Bac and take Métro line 12 to Falguière, about 30 minutes in all. Concorde station shut early on New Year's Eve in 2025. Leave dinner by 9:45 PM for the cruise. The restaurant's phone is +33 1 45 44 67 25."
+     "text": "A flower-filled brasserie in Montparnasse.",
+     "note": "Booked. Leave the Tuileries by 6:15 PM: Métro 12 from Rue du Bac to Falguière, about 30 minutes. Leave dinner by 9:45 PM. Phone: +33 1 45 44 67 25."
     },
     {
      "time": "10:30 PM",
@@ -3335,24 +3330,24 @@
       "par-bateaux"
      ],
      "mode": "transit",
-     "text": "Board the Bateaux Parisiens New Year's Eve cruise at the foot of the Eiffel Tower. It departs at 10:45 PM for a 1 hour 15 minute guided loop past the lit-up bridges and monuments out to the Statue of Liberty. At midnight the boat is on the Seine in front of the sparkling tower, with party favors. Each person gets a box with a 20 cl bottle of Pommery Pop champagne, a smoked salmon sesame bun, a duck foie gras roll with mango chutney, and macarons.",
-     "note": "Booked: €95 per person. Boarding opens at 10:30 PM at Port de la Bourdonnais (Paris 7th), pier 3, at the foot of the Eiffel Tower. From Villa Marquise, walk to Pasteur station and take Métro line 6 to Bir-Hakeim, then walk along the river. Allow about 30 minutes. Stations near the tower can shut on New Year's Eve, so check on the day. A taxi is the backup, but expect closed streets. Expect bag checks near the tower. Transport was free from 5 PM Dec 31 to noon Jan 1.",
+     "text": "A 1 hour 15 minute cruise with midnight in front of the sparkling Eiffel Tower. Each person gets a small bottle of champagne and a snack box.",
+     "note": "Booked: €95 per person. Board 10:30 PM, departs 10:45 PM, pier 3 at Port de la Bourdonnais. About 30 minutes from dinner: Métro 6 from Pasteur to Bir-Hakeim, then walk the river. Nearby stations may close, and expect bag checks.",
      "nearby": [
       {
        "id": "par-trocadero",
-       "text": "The free fallback if the boat is missed. Stand on the terrace facing the Eiffel Tower across the river. At midnight the tower sparkles, and the Arc fireworks pop up behind you. It gets crowded."
+       "text": "The classic view of the tower from across the river."
       },
       {
        "id": "par-carette",
-       "text": "A tearoom on the Place du Trocadéro itself. Get a hot chocolate or a glass of champagne before you take your spot. Usually open until about midnight. It gets very busy on Dec 31."
+       "text": "Hot chocolate in a silver pot on the Trocadéro."
       },
       {
        "id": "par-botaniste",
-       "text": "The Shangri-La's botanical cocktail bar is a few steps from the Trocadéro. Cocktails cost about €30. Usually open daily 6 PM to 2 AM. Ask ahead about a New Year's Eve booking or cover charge."
+       "text": "Botanical cocktails near Trocadéro, about €30. Book ahead for New Year's Eve."
       },
       {
        "id": "par-arc",
-       "text": "Skip unless you want the big crowd. The official show is on the Champs-Élysées. At 11:50 PM a light show is projected on the Arc de Triomphe, then fireworks start at midnight. This is the Times Square of Paris: a fenced avenue packed with hundreds of thousands of people from 7 PM, with bag checks. Étoile station closed at 2 PM in 2025. Go only if you want the big crowd."
+       "text": "The official midnight show, with huge crowds from 7 PM."
       }
      ]
     },
@@ -3364,20 +3359,20 @@
       "par-alexandre3"
      ],
      "mode": "walking",
-     "text": "The boat docks back at the Eiffel Tower around midnight. Step off under the glowing tower, then walk the river east to the gilded Pont Alexandre III, about 30 minutes. The trains are packed until about 1 AM, so a late drink is the easy way to wait.",
-     "note": "Métro line 7 home runs from Palais Royal, a taxi or a short Métro ride from the bridge. Expect surge prices on ride apps until 2 AM.",
+     "text": "Walk the river from the glowing tower to the gilded Pont Alexandre III, about 30 minutes.",
+     "note": "Trains are packed until about 1 AM. Métro 7 home runs from Palais Royal. Ride apps surge until 2 AM.",
      "nearby": [
       {
        "id": "par-ecc",
-       "text": "The famous speakeasy near Les Halles runs late on weekend and holiday nights. Usually open until 4 AM on Fridays and Saturdays. New Year's Eve may need a ticket or reservation."
+       "text": "A late speakeasy. New Year's Eve may need a reservation."
       },
       {
        "id": "par-pontdesarts",
-       "text": "Walk along the Seine to the Pont des Arts after midnight. In 2025 public transport was free from 5 PM on Dec 31 to noon on Jan 1. Expect packed trains near the Champs-Élysées until about 1 AM, when its stations reopen."
+       "text": "A footbridge with the Louvre lit up on one side."
       },
       {
        "id": "par-clubbarriere",
-       "text": "A smart gaming club on the Champs-Élysées with blackjack, poker, and punto banco. Usually open 1 PM to 6 AM, 18+ with a passport."
+       "text": "Blackjack and poker until about 6 AM, 18+ with passport."
       }
      ]
     }
@@ -3389,12 +3384,12 @@
    "date": "Jan 1",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "A slow holiday on the Left Bank: Saint-Germain and the Luxembourg, then the Eiffel Tower at sunset and steak frites.",
+   "tagline": "A slow holiday on the Left Bank, the Eiffel Tower at sunset, and steak frites.",
    "blocks": [
     {
      "time": "11 AM",
      "title": "Late breakfast at Café de Flore",
-     "text": "Omelettes and hot chocolate at the Saint-Germain café that stays open every day of the year.",
+     "text": "Omelettes and hot chocolate in Saint-Germain, open every day of the year.",
      "stops": [
       "par-flore"
      ],
@@ -3402,14 +3397,14 @@
      "nearby": [
       {
        "id": "par-deuxmagots",
-       "text": "Its neighbor and rival, with the same view of the church and the boulevard."
+       "text": "The rival café next door."
       }
      ]
     },
     {
      "time": "12:30 PM",
      "title": "Jardin du Luxembourg",
-     "text": "A winter walk past the palace, the Medici Fountain, and the bare chestnut alleys.",
+     "text": "A winter walk past the palace and the Medici Fountain.",
      "stops": [
       "par-luxembourg"
      ],
@@ -3417,15 +3412,15 @@
      "nearby": [
       {
        "id": "par-saintsulpice",
-       "text": "Delacroix's murals of Jacob wrestling the angel, in the first chapel on the right."
+       "text": "Delacroix's murals in the first chapel on the right."
       }
      ]
     },
     {
      "time": "2 PM",
      "title": "Gelato and crêpes in Saint-Germain",
-     "text": "Walk back toward Rue de Seine for gelato at Grom. Try Sicilian lemon, pistachio, or an affogato.",
-     "note": "Opening on January 1 is not confirmed for any of these, so check that morning.",
+     "text": "Lemon, pistachio, or an affogato at Grom.",
+     "note": "Jan 1 opening is unconfirmed, so check that morning.",
      "stops": [
       "par-grom"
      ],
@@ -3433,19 +3428,19 @@
      "nearby": [
       {
        "id": "par-michalak",
-       "text": "Showpiece pastries and rocher chocolates from Christophe Michalak."
+       "text": "Showpiece pastries and rocher chocolates."
       },
       {
        "id": "par-breizhodeon",
-       "text": "Salted caramel crêpes, or a yuzu crêpe Suzette with matcha ice cream."
+       "text": "Salted caramel or yuzu crêpes."
       }
      ]
     },
     {
      "time": "3:30 PM",
      "title": "The Eiffel Tower at sunset",
-     "text": "Walk under the tower, then cross to the Trocadéro. It sparkles for five minutes at the top of every hour after dark.",
-     "note": "Going up is optional. If you want the summit, book online.",
+     "text": "It sparkles for five minutes at the top of every hour after dark.",
+     "note": "Going up is optional. Book the summit online.",
      "stops": [
       "par-eiffel"
      ],
@@ -3453,23 +3448,23 @@
      "nearby": [
       {
        "id": "par-trocadero",
-       "text": "The classic full view of the tower from across the river."
+       "text": "The classic view of the tower from across the river."
       },
       {
        "id": "par-birhakeim",
-       "text": "A two-level iron bridge with a framed view of the tower."
+       "text": "A two-level iron bridge framing the tower."
       },
       {
        "id": "par-carette",
-       "text": "A 1927 tearoom on the Place du Trocadéro, open every day. Order the hot chocolate in a silver pot with a dish of whipped cream."
+       "text": "Hot chocolate in a silver pot on the Trocadéro."
       }
      ]
     },
     {
      "time": "7:30 PM",
      "title": "Dinner at Le Relais de l'Entrecôte",
-     "text": "One dish only: steak with a secret green sauce and endless frites. It opens every day, but check holiday hours.",
-     "note": "No reservations. Get there early.",
+     "text": "One dish only: steak with a secret green sauce and endless frites.",
+     "note": "No reservations, so get there early.",
      "stops": [
       "par-entrecote"
      ],
@@ -3477,11 +3472,11 @@
      "nearby": [
       {
        "id": "par-procope",
-       "text": "Paris's oldest café, open since 1686, with coq au vin and Napoleon's hat."
+       "text": "Paris's oldest café, open since 1686."
       },
       {
        "id": "par-prescription",
-       "text": "A dark, theatrical cocktail bar two streets from the Entrecôte. Usually open 8 PM to 2 AM."
+       "text": "A dark, theatrical cocktail bar, open until about 2 AM."
       }
      ]
     }
@@ -3493,13 +3488,13 @@
    "date": "Jan 2",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "The Louvre at opening, lunch facing the pyramid, Saint-Germain sweets and food halls, then cards on the Champs-Élysées, a bouillon, and a jazz cellar.",
+   "tagline": "The Louvre at opening, Saint-Germain sweets, cards, dinner, and a jazz cellar.",
    "blocks": [
     {
      "time": "9 AM",
      "title": "A long morning at the Louvre",
-     "text": "Give it the time it deserves. See the Mona Lisa, the Winged Victory, and the Venus de Milo first. Then take the Napoleon III apartments and the French paintings slowly.",
-     "note": "Timed ticket required, about €32 for non-EU visitors. Closed Tuesdays and Jan 1.",
+     "text": "Mona Lisa, Winged Victory, and Venus de Milo first, then the Napoleon III apartments.",
+     "note": "Timed ticket required, about €32.",
      "stops": [
       "par-louvre"
      ],
@@ -3512,8 +3507,8 @@
       "par-marly"
      ],
      "mode": "walking",
-     "text": "Sit on the covered terrace looking straight at the glass pyramid.",
-     "note": "Reserve, and ask for the terrace."
+     "text": "A covered terrace facing the glass pyramid.",
+     "note": "Reserve and ask for the terrace."
     },
     {
      "time": "3 PM",
@@ -3523,27 +3518,27 @@
       "par-mulot"
      ],
      "mode": "walking",
-     "text": "Walk over the Pont des Arts to Pierre Hermé. Try the Ispahan with rose, lychee, and raspberry. Then walk to Maison Mulot for a strawberry tart or another fruit tart.",
+     "text": "Over the footbridge for macarons and fruit tarts.",
      "nearby": [
       {
        "id": "par-saintechapelle",
-       "text": "Fifteen walls of 13th-century stained glass. Morning light is best. Book an afternoon slot."
+       "text": "Soaring 13th-century stained glass. Book an afternoon slot."
       },
       {
        "id": "par-pontdesarts",
-       "text": "The footbridge from the Louvre to the Left Bank."
+       "text": "A footbridge with the Louvre lit up on one side."
       },
       {
        "id": "par-patrickroger",
-       "text": "A chocolatier with sculptures in the window. Buy a few filled chocolates, including the glossy green dome."
+       "text": "Filled chocolates, including a glossy green dome."
       },
       {
        "id": "par-aoki",
-       "text": "French pastry with Japanese flavors. Try the matcha cream puff with azuki beans or the strawberry fraisier."
+       "text": "French pastry with matcha and other Japanese flavors."
       },
       {
        "id": "par-samaritaine",
-       "text": "The restored Art Nouveau department store by the Pont Neuf, just off the walk over. Look up at the glass roof and peacock fresco."
+       "text": "A restored Art Nouveau department store with a glass roof."
       }
      ]
     },
@@ -3555,24 +3550,23 @@
       "par-epicerie"
      ],
      "mode": "walking",
-     "text": "Browse the first department store in Paris. Then graze the food hall next door for cheese, chocolate, and pastries to take home.",
-     "note": "Check Saturday closing times.",
+     "text": "The first department store in Paris and its food hall.",
      "nearby": [
       {
        "id": "par-deyrolle",
-       "text": "A taxidermy shop open since 1831, on Rue du Bac on the way."
+       "text": "A curious taxidermy shop open since 1831."
       },
       {
        "id": "par-orsay",
-       "text": "Impressionists in a Beaux-Arts train station, ten minutes north. Go only if you want a museum today. Book a slot."
+       "text": "Impressionists in an old train station. Book a slot."
       }
      ]
     },
     {
      "time": "5:45 PM",
      "title": "Cards at Club Barrière",
-     "text": "A smart gaming club on the Champs-Élysées with blackjack, poker, and punto banco. It is about 20 minutes by taxi from Le Bon Marché.",
-     "note": "Usually open 1 PM to 6 AM. 18+ with a passport. Leave by 7:25 PM for dinner.",
+     "text": "Blackjack, poker, and punto banco, about 20 minutes by taxi.",
+     "note": "18+ with passport. Leave by 7:25 PM for dinner.",
      "stops": [
       "par-clubbarriere"
      ],
@@ -3585,14 +3579,14 @@
       "par-bouillonracine"
      ],
      "mode": "transit",
-     "text": "A 1906 Art Nouveau dining room of mirrors and carved wood. Order the beef cheek or the duck confit, then the crème brûlée.",
-     "note": "Reserve online. A 10-minute walk to the jazz cellar after."
+     "text": "Beef cheek or duck confit in a 1906 Art Nouveau dining room.",
+     "note": "Reserve online."
     },
     {
      "time": "10 PM",
      "title": "Swing jazz at Le Caveau de la Huchette",
-     "text": "A medieval cellar where locals swing-dance to live jazz every night. It appeared in La La Land, and anyone can join the dance floor.",
-     "note": "Open nightly from about 9 PM, until about 4 AM on Saturdays. There is a cover charge at the door.",
+     "text": "Live swing jazz and dancing in a medieval cellar, a 10-minute walk.",
+     "note": "Open until about 4 AM. Cover charge at the door.",
      "stops": [
       "par-caveau"
      ],
@@ -3600,11 +3594,11 @@
      "nearby": [
       {
        "id": "par-prescription",
-       "text": "A dark, theatrical cocktail bar near the Entrecôte."
+       "text": "A dark, theatrical cocktail bar, open until about 2 AM."
       },
       {
        "id": "par-pontdesarts",
-       "text": "Walk the footbridge on the way, with the Louvre lit up on one side."
+       "text": "A footbridge with the Louvre lit up on one side."
       }
      ]
     }
@@ -3616,13 +3610,13 @@
    "date": "Jan 3",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Versailles on its free first Sunday, then skating under the Grand Palais roof and a gilded last dinner.",
+   "tagline": "Versailles on its free Sunday, skating under glass, and a gilded last dinner.",
    "blocks": [
     {
      "time": "9 AM",
      "title": "Palace of Versailles",
-     "text": "RER C to Versailles Château Rive Gauche, about 40 minutes. See the Hall of Mirrors and the King's apartments first.",
-     "note": "The palace is free on the first Sunday from November to March, and Jan 3 qualifies. You still must reserve a free timed slot. Arrive early.",
+     "text": "About 40 minutes on RER C. Hall of Mirrors and the King's apartments first.",
+     "note": "Free today, but you must reserve a timed slot.",
      "stops": [
       "par-versailles"
      ],
@@ -3630,18 +3624,18 @@
      "nearby": [
       {
        "id": "par-marchenotredame",
-       "text": "Market halls and fruit stalls in Versailles town. Stop here first if you arrive early. The halls open 7 AM to 2 PM on Sundays."
+       "text": "Market halls in town, open until 2 PM Sundays."
       },
       {
        "id": "par-angelinaversailles",
-       "text": "A tearoom inside the palace. Warm up with a Mont-Blanc chestnut pastry and thick hot chocolate."
+       "text": "Chestnut pastry and hot chocolate inside the palace."
       }
      ]
     },
     {
      "time": "1 PM",
      "title": "Lunch at Ore",
-     "text": "Alain Ducasse's café inside the palace. A nice lunch without leaving the grounds.",
+     "text": "Alain Ducasse's café inside the palace.",
      "note": "Reserve.",
      "stops": [
       "par-ore"
@@ -3651,7 +3645,7 @@
     {
      "time": "2:30 PM",
      "title": "The Trianon and the Queen's Hamlet",
-     "text": "Walk through the gardens to the Grand Trianon and Marie Antoinette's mock village. The fountains are off in winter.",
+     "text": "A garden walk to the Grand Trianon and Marie Antoinette's mock village.",
      "stops": [
       "par-trianon"
      ],
@@ -3664,12 +3658,12 @@
       "par-grandpalais"
      ],
      "mode": "transit",
-     "text": "Skate, or just watch, on the giant rink under the restored glass dome.",
-     "note": "The afternoon session runs 2 to 7 PM and costs €32 per adult with skates. Leave Versailles by about 4:15 PM.",
+     "text": "Skate or watch under the restored glass dome.",
+     "note": "2 to 7 PM session, €32 each with skates. Leave Versailles by 4:15 PM.",
      "nearby": [
       {
        "id": "par-ladureechamps",
-       "text": "The famous macaron house on the Champs-Élysées. Take a box or sit down for a pastry."
+       "text": "Macarons to take away or a pastry to sit with."
       }
      ]
     },
@@ -3680,12 +3674,12 @@
       "par-trainbleu"
      ],
      "mode": "transit",
-     "text": "A gilded 1900 dining room above Gare de Lyon, covered in painted ceilings. A grand last dinner in Paris.",
-     "note": "Reserve. Métro line 7 home needs one change, or take a short taxi.",
+     "text": "A gilded 1900 dining room above Gare de Lyon.",
+     "note": "Reserve. Home is a short taxi.",
      "nearby": [
       {
        "id": "par-bouillonpigalle",
-       "text": "A cheap, cheerful French canteen that opens every day of the year."
+       "text": "A cheap, cheerful canteen open every day."
       }
      ]
     }
@@ -3697,13 +3691,13 @@
    "date": "Jan 4",
    "year": "2027",
    "hotel": "flo-essence",
-   "tagline": "Fly to Florence, then cross the Ponte Vecchio and climb to the city's best sunset.",
+   "tagline": "Fly to Florence, cross the Ponte Vecchio, and catch the best sunset.",
    "blocks": [
     {
      "time": "Morning",
      "title": "Fly Paris → Florence",
-     "text": "Direct flights from CDG or Orly to Florence take about 1 hour 50 minutes. Taxi from Florence airport to the center takes about 20 minutes.",
-     "note": "Book the nonstop flight from the table at the end. The Uffizi and Accademia close on Mondays, so today is for walking.",
+     "text": "About 1 hour 50 minutes from Paris, then 20 minutes by taxi into town.",
+     "note": "Book the nonstop flight from the table at the end.",
      "stops": [],
      "mode": "none",
      "link": {
@@ -3714,8 +3708,8 @@
     {
      "time": "1 PM",
      "title": "Essence Hotel",
-     "text": "A 15-minute taxi from the airport. Leave bags and go.",
-     "note": "Booked: double or twin room with a view, Jan 4 to 7, check-in 2 to 7:30 PM. A remodeled guesthouse on one floor of a building on Piazza della Indipendenza. Reception closes in the evening, so get the door code at check-in. A 15-minute walk to the Duomo.",
+     "text": "Drop bags, about 15 minutes from the airport.",
+     "note": "Booked: Jan 4 to 7, check-in 2 to 7:30 PM. Get the door code. 15 minutes' walk to the Duomo.",
      "stops": [
       "flo-essence"
      ],
@@ -3724,7 +3718,7 @@
     {
      "time": "2:30 PM",
      "title": "Piazza della Signoria and the Ponte Vecchio",
-     "text": "Walk past the Palazzo Vecchio and its statues, then cross the jewelers' bridge into the Oltrarno.",
+     "text": "Palace statues, then the jewelers' bridge into the Oltrarno.",
      "stops": [
       "flo-signoria",
       "flo-pontevecchio"
@@ -3733,34 +3727,34 @@
      "nearby": [
       {
        "id": "flo-fratellini",
-       "text": "A hole-in-the-wall since 1875 selling small panini and glasses of wine for a few euros. Eat standing on the street, since there are no tables. Closed Sundays and cash only."
+       "text": "Small panini and wine, eaten on the street. Cash only, closed Sundays."
       },
       {
        "id": "flo-anticotrippaio",
-       "text": "A street cart on Piazza dei Cimatori selling lampredotto, slow-cooked cow stomach in a roll. Ask for it bagnato, with the bun dipped in broth, and green sauce on top."
+       "text": "A cart selling lampredotto, a tripe sandwich."
       },
       {
        "id": "flo-vinattieri",
-       "text": "A tiny lampredotto and tripe window near Dante's house, popular with locals. The lampredotto is stewed with tomato and onion, so it stays soft."
+       "text": "A tripe sandwich window popular with locals."
       },
       {
        "id": "flo-secretpassages",
-       "text": "A guided tour of the hidden staircases inside Palazzo Vecchio, including Francesco I's secret study. Groups are about 12 people, so book a slot ahead."
+       "text": "Hidden staircases inside Palazzo Vecchio. Book ahead."
       },
       {
        "id": "flo-madova",
-       "text": "A glove maker at the south end of the Ponte Vecchio since 1919. Every pair is made in its own workshop, lined in silk, cashmere, or wool. Closed Sundays."
+       "text": "Gloves made in their own workshop. Closed Sundays."
       },
       {
        "id": "flo-percheno",
-       "text": "An old gelateria a minute from the Signoria, open since 1939. Get the pistachio or the fior di latte."
+       "text": "Pistachio gelato from a shop open since 1939."
       }
      ]
     },
     {
      "time": "4:15 PM",
      "title": "Sunset at Piazzale Michelangelo",
-     "text": "A 20-minute uphill walk to the view over the whole city. Sunset is about 5 PM in early January.",
+     "text": "A 20-minute uphill walk to the view over the whole city.",
      "stops": [
       "flo-michelangelo"
      ],
@@ -3768,19 +3762,20 @@
      "nearby": [
       {
        "id": "flo-sanminiato",
-       "text": "A Romanesque church just above, where monks sing Gregorian vespers in the early evening."
+       "text": "A Romanesque church above, with early evening Gregorian chant."
       },
       {
        "id": "flo-rosegarden",
-       "text": "A free terraced garden just below Piazzale Michelangelo, with a small Japanese garden and bronze sculptures by Folon. It closes around 5 PM in winter, so go up through it."
+       "text": "A free terraced garden just below. Closes about 5 PM."
       }
-     ]
+     ],
+     "note": "Sunset is about 5 PM."
     },
     {
      "time": "8 PM",
      "title": "Dinner at Trattoria Sostanza",
-     "text": "A narrow 1869 trattoria famous for its butter chicken and artichoke tortino.",
-     "note": "Reserve by phone. Long cash-only, so bring euros.",
+     "text": "An 1869 trattoria famous for butter chicken and artichoke tortino.",
+     "note": "Reserve by phone and bring cash.",
      "stops": [
       "flo-sostanza"
      ],
@@ -3788,15 +3783,15 @@
      "nearby": [
       {
        "id": "flo-bucamario",
-       "text": "A cellar trattoria serving bistecca alla fiorentina since 1886."
+       "text": "Bistecca in a cellar trattoria since 1886."
       }
      ]
     },
     {
      "time": "10 PM",
      "title": "Negroni nightcap on the Signoria",
-     "text": "Walk 12 minutes from Sostanza to Gucci Giardino 25, a small cocktail bar facing Palazzo Vecchio. Order a Negroni, the drink Florence invented in 1919. Then walk home past the lit Duomo.",
-     "note": "Book a table online. Open until about 1 AM.",
+     "text": "The drink Florence invented, in a small bar facing Palazzo Vecchio.",
+     "note": "Book online. Open until about 1 AM.",
      "stops": [
       "flo-giardino25"
      ],
@@ -3804,11 +3799,11 @@
      "nearby": [
       {
        "id": "flo-gilli",
-       "text": "Florence's oldest café, on Piazza della Repubblica and open until about midnight. A good spot for a late Negroni or a hot chocolate."
+       "text": "Florence's oldest café, open until about midnight."
       },
       {
        "id": "flo-carousel",
-       "text": "An antique carousel with gilded horses, run by the same family for over 100 years. It runs from about November to May, and adults can ride."
+       "text": "An antique carousel that adults can ride."
       }
      ]
     }
@@ -3820,12 +3815,12 @@
    "date": "Jan 5",
    "year": "2027",
    "hotel": "flo-essence",
-   "tagline": "Bomboloni, the climb up Brunelleschi's dome, the market, a leather workshop, and dinner at Cibrèo.",
+   "tagline": "Bomboloni, the dome climb, the market, a leather school, and dinner at Cibrèo.",
    "blocks": [
     {
      "time": "9:30 AM",
      "title": "Bomboloni and cappuccino at Cucciolo",
-     "text": "A slow start. A narrow bar known for bomboloni, Tuscan doughnuts filled to order with custard, chocolate, or jam. Grab one warm with a cappuccino.",
+     "text": "Warm filled doughnuts and cappuccino.",
      "stops": [
       "flo-cucciolo"
      ],
@@ -3834,8 +3829,8 @@
     {
      "time": "10:30 AM",
      "title": "Climb Brunelleschi's dome",
-     "text": "463 steps between the two shells of the dome, past the Last Judgment frescoes, to the lantern.",
-     "note": "Book the Brunelleschi Pass with a timed dome slot weeks ahead. It also covers the baptistery, bell tower, and museum.",
+     "text": "463 steps past the Last Judgment frescoes to the top.",
+     "note": "Book the Brunelleschi Pass with a dome slot weeks ahead.",
      "stops": [
       "flo-duomo"
      ],
@@ -3843,11 +3838,11 @@
      "nearby": [
       {
        "id": "flo-accademia",
-       "text": "Michelangelo's David is five minutes north. Skip it unless you want a museum today, since the Uffizi is tomorrow. About an hour, book a slot."
+       "text": "Michelangelo's David, five minutes north. Book a slot."
       },
       {
        "id": "flo-campanile",
-       "text": "Giotto's bell tower: 414 steps, and the best view of the dome itself."
+       "text": "414 steps for the best view of the dome."
       },
       {
        "id": "flo-operaduomo",
@@ -3855,18 +3850,18 @@
       },
       {
        "id": "flo-scudieri",
-       "text": "A historic café on the corner facing the Baptistery. Try the budino di riso, a small rice-pudding tart in buttery pastry."
+       "text": "Little rice-pudding tarts facing the Baptistery."
       },
       {
        "id": "flo-edoardo",
-       "text": "An organic gelateria right on the Duomo square that makes its own cones. A good stop after the dome climb."
+       "text": "Organic gelato with house-made cones."
       }
      ]
     },
     {
      "time": "1 PM",
      "title": "Lunch at Mercato Centrale",
-     "text": "Downstairs, a lampredotto sandwich at Da Nerbone. Upstairs, fresh pasta and pizza counters.",
+     "text": "Fresh pasta and pizza upstairs, or a lampredotto sandwich at Da Nerbone downstairs.",
      "stops": [
       "flo-mercato"
      ],
@@ -3874,26 +3869,26 @@
      "nearby": [
       {
        "id": "flo-mario",
-       "text": "A family trattoria behind the market, open at lunch only since 1953. Shared tables, no bookings, and a bistecca priced by weight. Closed Sundays and cash only."
+       "text": "Shared-table family lunch. No bookings, cash only, closed Sundays."
       },
       {
        "id": "flo-zaza",
-       "text": "A big trattoria on the market square, open from 11 AM to 11 PM every day. Order the ribollita or the pappardelle with wild boar."
+       "text": "Ribollita or wild boar pappardelle on the market square."
       },
       {
        "id": "flo-magichapel",
-       "text": "A tiny chapel covered in Gozzoli's frescoes of the Three Kings riding through Tuscany. It fits the Epiphany theme. Closed Wednesdays, so go today. Only a few visitors fit at a time."
+       "text": "A tiny chapel covered in frescoes of the Three Kings. Closed Wednesdays."
       },
       {
        "id": "flo-regina",
-       "text": "A modern steakhouse on the Accademia's street, with a big list of Tuscan reds. Open for lunch and dinner every day. Book ahead."
+       "text": "A modern steakhouse. Book ahead."
       }
      ]
     },
     {
      "time": "2:30 PM",
      "title": "Santa Maria Novella pharmacy",
-     "text": "A 400-year-old apothecary of frescoed rooms selling perfumes and soaps made by monks' recipes.",
+     "text": "A 400-year-old frescoed apothecary selling perfumes and soaps.",
      "stops": [
       "flo-smnpharmacy"
      ],
@@ -3908,7 +3903,7 @@
     {
      "time": "4 PM",
      "title": "Santa Croce",
-     "text": "The tombs of Michelangelo, Galileo, and Machiavelli, and Giotto's chapel frescoes.",
+     "text": "The tombs of Michelangelo and Galileo, plus Giotto's frescoes.",
      "note": "Last entry around 5 PM.",
      "stops": [
       "flo-santacroce"
@@ -3917,31 +3912,31 @@
      "nearby": [
       {
        "id": "flo-vivoli",
-       "text": "One of Florence's oldest gelato shops, a block away."
+       "text": "One of Florence's oldest gelato shops."
       },
       {
        "id": "flo-aquaflor",
-       "text": "A perfume workshop in a palazzo by Santa Croce, making scents by hand from raw essences. Ask to smell the Florentine iris."
+       "text": "Handmade perfumes in a palazzo."
       },
       {
        "id": "flo-vestri",
-       "text": "A chocolate shop with a machine that keeps hot chocolate turning all day. Choose 65 or 75 percent, plain or with chili. Closed Sundays."
+       "text": "Thick hot chocolate, plain or with chili. Closed Sundays."
       },
       {
        "id": "flo-cosi",
-       "text": "A pastry shop famous for bomboloni and cream-filled cornetti, with a constant line of locals. Closed Sundays."
+       "text": "Bomboloni and cream cornetti. Closed Sundays."
       },
       {
        "id": "flo-nencioni",
-       "text": "An old pastry shop near the Sant'Ambrogio market. Budino di riso and sfogliatine come out of the oven around 4 PM."
+       "text": "Rice tarts and sfogliatine, fresh around 4 PM."
       }
      ]
     },
     {
      "time": "5 PM",
      "title": "The Scuola del Cuoio leather school",
-     "text": "A leather school founded after World War II in the old friars' rooms behind Santa Croce. You can watch artisans cut and stitch, and the jackets are made in-house. Prices are high, but the quality is real.",
-     "note": "Closes around 6 PM, so go before the basilica if you want more time. Items it does not stock can be made to order and shipped. Florence's winter sales usually start in early January, so ask about discounts. Avoid jackets from San Lorenzo stalls: check for a vera pelle label, a stiff, thin hide, and pushy sellers.",
+     "text": "Watch artisans cut and stitch behind Santa Croce.",
+     "note": "Closes around 6 PM. Ask about January sales and shipping.",
      "stops": [
       "flo-scuolacuoio"
      ],
@@ -3949,15 +3944,15 @@
      "nearby": [
       {
        "id": "flo-benheart",
-       "text": "A young Florentine brand that makes all its leather jackets in Italy. It can make a jacket in another color or size in about a week and ship it home."
+       "text": "Italian leather jackets, made to order in about a week."
       }
      ]
     },
     {
      "time": "7:30 PM",
      "title": "Dinner at Cibrèo Trattoria",
-     "text": "Fabio Picchi's Tuscan trattoria by the Sant'Ambrogio market. No pasta, but excellent soups and stews.",
-     "note": "No reservations. Arrive at opening.",
+     "text": "A Tuscan trattoria with excellent soups and stews, and no pasta.",
+     "note": "No reservations, so arrive at opening.",
      "stops": [
       "flo-cibreo"
      ],
@@ -3965,15 +3960,15 @@
      "nearby": [
       {
        "id": "flo-santobevitore",
-       "text": "Candlelit Oltrarno wine bar and restaurant with modern Tuscan food."
+       "text": "Candlelit modern Tuscan food and wine."
       }
      ]
     },
     {
      "time": "10 PM",
      "title": "Cocktails at Locale",
-     "text": "A world-ranked cocktail bar in a 13th-century palazzo, five minutes from Cibrèo. Drinks use house-made infusions and are served in rooms with vaulted ceilings and old stone.",
-     "note": "Open about 7:30 PM to 2 AM daily. Reserve a table for a weekday night.",
+     "text": "World-ranked cocktails under old vaulted ceilings, five minutes away.",
+     "note": "Reserve. Open until about 2 AM.",
      "stops": [
       "flo-locale"
      ],
@@ -3981,7 +3976,7 @@
      "nearby": [
       {
        "id": "flo-nuvoli",
-       "text": "An old standing wine bar behind the Duomo, on the walk home. Glasses of Chianti cost a few euros. Closed Mondays."
+       "text": "Cheap Chianti at a standing wine bar. Closed Mondays."
       }
      ]
     }
@@ -3993,13 +3988,13 @@
    "date": "Jan 6",
    "year": "2027",
    "hotel": "flo-essence",
-   "tagline": "The Uffizi at opening, schiacciata for lunch, the Epiphany parade, and bistecca for dinner.",
+   "tagline": "The Uffizi at opening, the Epiphany parade, and bistecca for dinner.",
    "blocks": [
     {
      "time": "8:15 AM",
      "title": "Uffizi Galleries",
-     "text": "Botticelli's Birth of Venus and Primavera, Leonardo, and Caravaggio. Plan on three hours.",
-     "note": "Book the first entry slot. It is a national holiday, so it will be busy later.",
+     "text": "Botticelli, Leonardo, and Caravaggio. About three hours.",
+     "note": "Book the first entry slot. It is a holiday and gets busy.",
      "stops": [
       "flo-uffizi"
      ],
@@ -4007,22 +4002,22 @@
      "nearby": [
       {
        "id": "flo-vasari",
-       "text": "The raised passage the Medici used to walk from the Uffizi over the Ponte Vecchio to Palazzo Pitti. It needs a special Uffizi ticket with a timed slot, and it ends near the parade's start."
+       "text": "The Medici's raised passage over the bridge. Needs a special timed ticket."
       },
       {
        "id": "flo-rivoire",
-       "text": "A café on the Signoria since 1872, known for thick winter hot chocolate. Sit inside, since the terrace prices are high."
+       "text": "Thick hot chocolate on the Signoria. Sitting inside is cheaper."
       },
       {
        "id": "flo-gelateriadeineri",
-       "text": "A small gelateria behind the Uffizi. Try the chocolate with chili or the ricotta and fig."
+       "text": "Chili chocolate or ricotta and fig gelato."
       }
      ]
     },
     {
      "time": "12 PM",
      "title": "Schiacciata at All'Antico Vinaio",
-     "text": "Giant focaccia sandwiches with mortadella, pistachio cream, and stracciatella.",
+     "text": "Giant filled focaccia sandwiches.",
      "stops": [
       "flo-anticovinaio"
      ],
@@ -4030,15 +4025,15 @@
      "nearby": [
       {
        "id": "flo-mercato",
-       "text": "The upstairs food hall of the central market, with pasta, pizza, and wine counters."
+       "text": "Pasta, pizza, and wine counters upstairs."
       }
      ]
     },
     {
      "time": "2 PM",
      "title": "Cavalcata dei Magi",
-     "text": "The Epiphany parade. Hundreds in Renaissance costume ride from Palazzo Pitti across the river to the Duomo.",
-     "note": "It usually starts around 2 PM. Confirm the time and route the week before.",
+     "text": "The Epiphany parade in Renaissance costume, from Palazzo Pitti to the Duomo.",
+     "note": "Usually about 2 PM. Confirm the week before.",
      "stops": [
       "flo-pitti"
      ],
@@ -4046,14 +4041,14 @@
      "nearby": [
       {
        "id": "flo-boboli",
-       "text": "The Medici's terraced gardens behind the palace, with grottoes and city views."
+       "text": "Terraced Medici gardens with grottoes and views."
       }
      ]
     },
     {
      "time": "4 PM",
      "title": "Santo Spirito and the Oltrarno",
-     "text": "Wander the artisan workshops of the south bank and see Brunelleschi's last church.",
+     "text": "Artisan workshops on the south bank and Brunelleschi's last church.",
      "stops": [
       "flo-santospirito"
      ],
@@ -4061,18 +4056,18 @@
      "nearby": [
       {
        "id": "flo-giannini",
-       "text": "A family bookbinder facing Palazzo Pitti since 1856, selling marbled paper, journals, and desk goods. Hours on the holiday may be short."
+       "text": "Marbled paper and journals from a family bookbinder since 1856."
       },
       {
        "id": "flo-sorbettiera",
-       "text": "A family gelateria on Piazza Tasso, at the far end of San Frediano. The flavors change with the season."
+       "text": "A family gelateria with seasonal flavors."
       }
      ]
     },
     {
      "time": "6 PM",
      "title": "Aperitivo at Le Volpi e l'Uva",
-     "text": "A tiny wine bar by the Ponte Vecchio, pouring small Tuscan producers by the glass.",
+     "text": "Small Tuscan producers by the glass near the Ponte Vecchio.",
      "stops": [
       "flo-volpi"
      ],
@@ -4081,8 +4076,8 @@
     {
      "time": "7 PM",
      "title": "Via de' Tornabuoni and a Negroni at Giacosa",
-     "text": "Walk up Florence's luxury street on the way to dinner, past the Ferragamo, Gucci, and Pucci flagships. Stop at Giacosa, the café where Count Negroni first asked for his drink in 1919.",
-     "note": "Shops in the center usually open on Epiphany, but many close by 7:30 PM. Order the Negroni Giacosa.",
+     "text": "Florence's luxury street, then a Negroni where the count first ordered it.",
+     "note": "Many shops close by 7:30 PM.",
      "stops": [
       "flo-tornabuoni",
       "flo-giacosa"
@@ -4091,18 +4086,18 @@
      "nearby": [
       {
        "id": "flo-ferragamo",
-       "text": "Ferragamo's flagship fills a medieval palazzo at the river end of the street. The shoes are the reason to go."
+       "text": "Shoes in a medieval palazzo."
       },
       {
        "id": "flo-manifattura",
-       "text": "A small cocktail bar near Buca Lapi that uses only Italian spirits and vermouths. A good spot for a pre-dinner drink."
+       "text": "Cocktails made with Italian spirits, near dinner."
       }
      ]
     },
     {
      "time": "8 PM",
      "title": "Bistecca at Buca Lapi",
-     "text": "A cellar under Palazzo Antinori since 1880. Share a bistecca alla fiorentina, served rare.",
+     "text": "Share a rare bistecca alla fiorentina in an 1880 cellar.",
      "note": "Reserve.",
      "stops": [
       "flo-bucalapi"
@@ -4111,19 +4106,19 @@
      "nearby": [
       {
        "id": "flo-4leoni",
-       "text": "An Oltrarno trattoria known for pear and pecorino ravioli."
+       "text": "Known for pear and pecorino ravioli."
       },
       {
        "id": "flo-latini",
-       "text": "A loud, old trattoria with hams hanging from the ceiling and shared tables. It serves a big bistecca and closes on Mondays, so tonight works."
+       "text": "Bistecca at loud shared tables. Closed Mondays."
       }
      ]
     },
     {
      "time": "10:30 PM",
      "title": "Over the river to Santo Spirito",
-     "text": "Walk off the steak across Ponte Santa Trinita, which has the best night view of the Ponte Vecchio. Then head to Piazza Santo Spirito, the Oltrarno's main nightlife square. Volume is a bar inside an old hat-form workshop, with the old tools still on the walls.",
-     "note": "Volume is open until about 2 AM. The walk back to the hotel takes about 25 minutes.",
+     "text": "The best night view of the Ponte Vecchio, then drinks around Piazza Santo Spirito.",
+     "note": "Volume is open until about 2 AM. About 25 minutes' walk home.",
      "stops": [
       "flo-pontesantatrinita",
       "flo-volume"
@@ -4132,27 +4127,27 @@
      "nearby": [
       {
        "id": "flo-rasputin",
-       "text": "A hidden speakeasy behind an unmarked door, and Florence's first. Book ahead, since entry is by reservation only and you ring a bell to get in."
+       "text": "A hidden speakeasy. Reservation required."
       },
       {
        "id": "flo-madsouls",
-       "text": "A small, well-loved cocktail bar in San Frediano with a short, changing menu. Tell the bartender what you like and let them choose."
+       "text": "Tell the bartender what you like."
       },
       {
        "id": "flo-santino",
-       "text": "A tiny wine bar with a few tables and a great list by the glass. Ask for a natural Tuscan red."
+       "text": "A tiny wine bar with a great list by the glass."
       },
       {
        "id": "flo-babae",
-       "text": "A bistro that reopened its old wine window. Knock on the little wooden hatch and get a glass handed out to the street. It pours in the evening only."
+       "text": "Wine passed through a little hatch to the street, evenings only."
       },
       {
        "id": "flo-santatrinitagelato",
-       "text": "A gelateria at the foot of Ponte Santa Trinita, open late. Try the black sesame."
+       "text": "Late gelato by the bridge. Try black sesame."
       },
       {
        "id": "flo-carraia",
-       "text": "A gelateria by Ponte alla Carraia with big portions and low prices. Open late every night."
+       "text": "Big, cheap gelato, open late."
       }
      ]
     }
@@ -4164,12 +4159,12 @@
    "date": "Jan 7",
    "year": "2027",
    "hotel": "rom-santivo",
-   "tagline": "A fast train, then the historic center on foot: Roscioli, the Pantheon, Trevi, the Spanish Steps, Pincio at sunset, and Via dei Condotti.",
+   "tagline": "A fast train to Rome, then the historic center on foot.",
    "blocks": [
     {
      "time": "9:30 AM",
      "title": "Train Florence → Rome",
-     "text": "Frecciarossa or Italo from Santa Maria Novella to Roma Termini, about 1 hour 35 minutes. Then a taxi to the apartment, about 15 minutes.",
+     "text": "About 1 hour 35 minutes to Roma Termini.",
      "note": "Book ahead for the lowest fares.",
      "stops": [],
      "mode": "none"
@@ -4177,8 +4172,8 @@
     {
      "time": "11:30 AM",
      "title": "Drop bags at Sant'Ivo Apartments",
-     "text": "Taxi from Termini to Via del Teatro Valle 51, about 15 minutes. Check-in starts at 3 PM, so ask the host ahead about leaving bags.",
-     "note": "Booked: Jan 7 to 10. Between the Pantheon and Piazza Navona. Listings show no breakfast and no front desk, so confirm how to get the keys. Bring photo ID and a card. One listing also asks for a €200 cash deposit on arrival.",
+     "text": "About 15 minutes by taxi from Termini.",
+     "note": "Booked: Jan 7 to 10. Check-in is 3 to 7 PM, so ask about bags and keys. Bring ID and a card. A €200 cash deposit may be required.",
      "stops": [
       "rom-santivo"
      ],
@@ -4187,7 +4182,7 @@
     {
      "time": "12:30 PM",
      "title": "Lunch at Roscioli",
-     "text": "A deli and restaurant with some of Rome's best carbonara and cacio e pepe, and a deep wine list.",
+     "text": "Famous carbonara and cacio e pepe, with a deep wine list.",
      "note": "Reserve.",
      "stops": [
       "rom-roscioli"
@@ -4196,35 +4191,35 @@
      "nearby": [
       {
        "id": "rom-fornoroscioli",
-       "text": "The family bakery around the corner. Pizza bianca and pizza rossa by the slice."
+       "text": "Pizza by the slice from the family bakery."
       },
       {
        "id": "rom-rosciolicaffe",
-       "text": "Roscioli's own pastry bar, two minutes away. Get a maritozzo, a soft bun split and packed with whipped cream."
+       "text": "Maritozzi, soft buns packed with whipped cream."
       },
       {
        "id": "rom-boccione",
-       "text": "A tiny, unsigned Jewish bakery in the Ghetto, a 3-minute walk. Order the ricotta and sour cherry tart. Cash only, and it often sells out by afternoon. Closed Saturdays."
+       "text": "Ricotta and sour cherry tart. Cash only, closed Saturdays."
       },
       {
        "id": "rom-nonnabetta",
-       "text": "A Roman Jewish trattoria on the Ghetto's main street. January is artichoke season, so try the carciofi alla giudia, fried whole until the leaves crunch like chips. Closed Tuesdays."
+       "text": "Fried artichokes in the Jewish Ghetto. Closed Tuesdays."
       },
       {
        "id": "rom-nonnavincenza",
-       "text": "A Sicilian pastry shop around the corner from Roscioli. They fill the cannoli to order with sheep's-milk ricotta."
+       "text": "Sicilian cannoli filled to order."
       },
       {
        "id": "rom-tartarughe",
-       "text": "A small Renaissance fountain in Piazza Mattei, with bronze boys pushing turtles into the basin. It takes two minutes and sits on the way to the Ghetto."
+       "text": "A little turtle fountain on the way to the Ghetto."
       }
      ]
     },
     {
      "time": "2:15 PM",
      "title": "The Pantheon",
-     "text": "A 1,900-year-old temple with a concrete dome and an open oculus. About 30 minutes.",
-     "note": "Book the small entry ticket online.",
+     "text": "A 1,900-year-old temple with an open dome. About 30 minutes.",
+     "note": "Book the entry ticket online.",
      "stops": [
       "rom-pantheon"
      ],
@@ -4232,27 +4227,26 @@
      "nearby": [
       {
        "id": "rom-santignazio",
-       "text": "A painted ceiling with a fake dome. Stand on the marble disc."
+       "text": "A painted fake dome. Stand on the marble disc."
       },
       {
        "id": "rom-tazzadoro",
-       "text": "Espresso, or granita di caffè with whipped cream, at the bar."
+       "text": "Coffee granita with whipped cream."
       },
       {
        "id": "rom-santeustachio",
-       "text": "A coffee bar from 1938, steps from the Pantheon. Order the gran caffè, a foamy, pre-sweetened espresso. Pay at the register first."
+       "text": "Foamy, sweet espresso. Pay at the register first."
       },
       {
        "id": "rom-galleriasordi",
-       "text": "A 1920s glass-roofed arcade on Via del Corso, a 5-minute walk. It reopened in 2024 with about 15 shops under a stained-glass ceiling."
+       "text": "A glass-roofed shopping arcade."
       }
      ]
     },
     {
      "time": "3 PM",
      "title": "Check in at Sant'Ivo",
-     "text": "A 3-minute walk from the Pantheon. Drop in, get the keys, and head back out.",
-     "note": "One listing gives a check-in window of 3 to 7 PM.",
+     "text": "Get the keys, a 3-minute walk away.",
      "stops": [
       "rom-santivo"
      ],
@@ -4261,8 +4255,8 @@
     {
      "time": "3:30 PM",
      "title": "Trevi Fountain and the Spanish Steps",
-     "text": "Toss a coin at Trevi, then walk ten minutes to the Spanish Steps as the light fades.",
-     "note": "Access to the fountain basin is now managed and can queue. Go early or late.",
+     "text": "Toss a coin, then walk ten minutes to the Steps.",
+     "note": "The fountain basin can have a line.",
      "stops": [
       "rom-trevi"
      ],
@@ -4274,18 +4268,18 @@
       },
       {
        "id": "rom-rinascente",
-       "text": "A department store between Trevi and the Corso. The basement shows a stretch of the ancient Aqua Virgo aqueduct, and the top floor has a terrace over the rooftops."
+       "text": "Ancient aqueduct in the basement and a rooftop terrace."
       },
       {
        "id": "rom-capuchin",
-       "text": "Chapels decorated with the bones of about 3,700 friars, arranged into chandeliers and arches. It is 10 minutes up from Trevi on Via Veneto and takes about 40 minutes."
+       "text": "Chapels decorated with friars' bones, about 40 minutes."
       }
      ]
     },
     {
      "time": "4:20 PM",
      "title": "Sunset from the Pincio",
-     "text": "Climb from the top of the Spanish Steps along the Viale Trinità dei Monti to the Pincio terrace. The sun sets over St. Peter's dome around 4:55 PM.",
+     "text": "The sun sets over St. Peter's dome around 4:55 PM.",
      "stops": [
       "rom-pincio"
      ],
@@ -4293,19 +4287,19 @@
      "nearby": [
       {
        "id": "rom-borghese",
-       "text": "Bernini's marble sculptures and Caravaggios in a villa at the far end of the park. Entry is by 2-hour timed slot only, so book a 2 PM slot to fit it in. Reservation required. Book the 3 PM slot."
+       "text": "Bernini and Caravaggio. Reserve the 2 PM slot."
       },
       {
        "id": "rom-coppede",
-       "text": "A small 1920s neighborhood of fairy-tale towers, frescoes, and a frog fountain, a 10-minute taxi from the Borghese. It is best in daylight, so go first if you have time."
+       "text": "Fairy-tale 1920s architecture, a short taxi from the Borghese."
       }
      ]
     },
     {
      "time": "5:15 PM",
      "title": "Shopping from Via Margutta to Via dei Condotti",
-     "text": "Walk down from the Pincio to Via Margutta, a quiet lane of art studios where Roman Holiday was filmed. Then cut over to Via dei Condotti, Rome's luxury street, with Gucci, Prada, Bulgari, and Valentino. It ends at the Spanish Steps.",
-     "note": "Most shops stay open until 7:30 or 8 PM. Piazza Navona is a 15-minute walk from the Spanish Steps.",
+     "text": "A quiet lane of art studios, then Rome's luxury shopping street.",
+     "note": "Shops close around 7:30 to 8 PM.",
      "stops": [
       "rom-margutta",
       "rom-condotti"
@@ -4314,18 +4308,18 @@
      "nearby": [
       {
        "id": "rom-pompi",
-       "text": "Rome's best-known tiramisù, sold in single boxes to eat on the street. Try the classic and the strawberry one."
+       "text": "Boxed tiramisù, classic or strawberry."
       },
       {
        "id": "rom-sermoneta",
-       "text": "A glove maker since 1960 with a tiny shop on Piazza di Spagna. Hundreds of colors of Italian leather gloves, fitted to your hand."
+       "text": "Fitted leather gloves in hundreds of colors."
       }
      ]
     },
     {
      "time": "7 PM",
      "title": "Piazza Navona at night",
-     "text": "Bernini's Fountain of the Four Rivers, lit up, a 15-minute walk from the Spanish Steps.",
+     "text": "Bernini's fountain lit up, a 15-minute walk.",
      "stops": [
       "rom-navona"
      ],
@@ -4333,15 +4327,15 @@
      "nearby": [
       {
        "id": "rom-barscalini",
-       "text": "The café that invented the tartufo, a ball of chocolate gelato with a cherry inside and a dark chocolate shell. Eat it at the bar for less than at a table."
+       "text": "The tartufo, cheaper eaten at the bar."
       }
      ]
     },
     {
      "time": "8 PM",
      "title": "Dinner at Armando al Pantheon",
-     "text": "A family trattoria since 1961 serving Roman classics: gricia, oxtail, and artichokes.",
-     "note": "Reserve weeks ahead. Closed Sundays.",
+     "text": "Roman classics at a family trattoria since 1961.",
+     "note": "Reserve weeks ahead.",
      "stops": [
       "rom-armando"
      ],
@@ -4349,15 +4343,15 @@
      "nearby": [
       {
        "id": "rom-culdesac",
-       "text": "One of Rome's first wine bars, with a long list and cheese and salumi plates."
+       "text": "A long wine list with cheese and salumi."
       }
      ]
     },
     {
      "time": "10:15 PM",
      "title": "Cocktails at Jerry Thomas Speakeasy",
-     "text": "A 10-minute walk from dinner to an unmarked door on a dark lane. Inside is a tiny 1920s-style bar that started Rome's cocktail revival. Ask the bartender for something built on Italian amari.",
-     "note": "Book a table on the website, which also gives you the door password. It opens at 9 PM. Bring cash for the small membership fee and the drinks.",
+     "text": "A tiny 1920s-style bar behind an unmarked door, 10 minutes' walk.",
+     "note": "Book online to get the password. Bring cash.",
      "stops": [
       "rom-jerrythomas"
      ],
@@ -4365,11 +4359,11 @@
      "nearby": [
       {
        "id": "rom-salotto42",
-       "text": "A sleek cocktail lounge facing the 2,000-year-old columns of the Temple of Hadrian, lit up at night. Easier to walk into than Jerry Thomas."
+       "text": "Cocktails facing ancient columns, easier to walk into."
       },
       {
        "id": "rom-frigidarium",
-       "text": "A late-night gelateria near Navona. Get it dipped in chocolate and rolled in nuts."
+       "text": "Gelato dipped in chocolate and nuts."
       }
      ]
     }
@@ -4381,13 +4375,13 @@
    "date": "Jan 8",
    "year": "2027",
    "hotel": "rom-santivo",
-   "tagline": "A whole day around the Vatican: the Sistine Chapel at opening, St. Peter's and its dome, Prati shopping, and sunset at Castel Sant'Angelo.",
+   "tagline": "The Sistine Chapel at opening, St. Peter's, Prati shopping, and a castle sunset.",
    "blocks": [
     {
      "time": "8 AM",
      "title": "Vatican Museums and the Sistine Chapel",
-     "text": "The Raphael Rooms, the map gallery, and Michelangelo's ceiling. Plan on three hours. Leave the apartment by 7:30 for the 15-minute taxi.",
-     "note": "Book the first timed entry on the official Vatican Museums site as soon as dates open. Resellers sell an earlier 7:30 AM entry with breakfast for about €119, which gets you in before the crowds. Shoulders and knees must be covered in the museums, the Sistine Chapel, and St. Peter's, or you can be turned away. Bring photo ID. No photos or talking in the Sistine Chapel. Tickets are single entry, so you cannot leave and come back.",
+     "text": "Raphael Rooms, map gallery, and Michelangelo's ceiling. About three hours.",
+     "note": "Book as soon as dates open. Leave by 7:30 AM, 15 minutes by taxi. Cover shoulders and knees, and bring ID.",
      "stops": [
       "rom-vatican"
      ],
@@ -4395,19 +4389,19 @@
      "nearby": [
       {
        "id": "rom-sciascia",
-       "text": "A 1919 coffee roaster in Prati, a 10-minute walk from the museum entrance. Order the caffè al cioccolato, an espresso in a cup lined with melted dark chocolate. Opens at 7 AM."
+       "text": "Espresso in a chocolate-lined cup."
       },
       {
        "id": "rom-sabotino",
-       "text": "A Prati pastry shop since the 1960s, long known as Antonini. Locals come for the cornetti at breakfast and the small cakes in the window."
+       "text": "Cornetti and small cakes since the 1960s."
       }
      ]
     },
     {
      "time": "11:30 AM",
      "title": "St. Peter's Basilica and the dome climb",
-     "text": "Michelangelo's Pietà and Bernini's canopy. Entry is free. Climb the dome for a view over the square.",
-     "note": "A side door from the Sistine Chapel straight into St. Peter's is often limited to guided groups. If it is closed to you, walk back out and around to St. Peter's Square, about 15 minutes, and use the basilica's own security line. Climb the dome: 551 steps, or take the lift for the first 231 and climb the last 320. It costs about €10 to €15, opens around 7:30 or 8 AM, and closes at 5 PM in winter. The last stretch is a narrow, leaning spiral. St. Peter's can close at short notice for ceremonies. Check the day before.",
+     "text": "The Pietà, Bernini's canopy, and the view from the dome.",
+     "note": "Entry free. Dome about €10 to €15, closes 5 PM. The walk from the Sistine Chapel can take 15 minutes.",
      "stops": [
       "rom-stpeters"
      ],
@@ -4415,22 +4409,22 @@
      "nearby": [
       {
        "id": "rom-borgopio",
-       "text": "A pedestrian lane of old houses, cafés, and religious-goods shops between St. Peter's and Castel Sant'Angelo. It runs beside the Passetto, the walled escape corridor the popes used."
+       "text": "A pretty pedestrian lane between St. Peter's and the castle."
       },
       {
        "id": "rom-pastasciutta",
-       "text": "A tiny counter near St. Peter's where they roll fresh pasta in front of you and serve it in minutes. A plate costs under €10. Try the cacio e pepe or the amatriciana."
+       "text": "Fresh pasta in minutes, under €10."
       },
       {
        "id": "rom-gianicolo",
-       "text": "The cannon on the Gianicolo fires a blank at exactly noon every day. The terrace is a 20-minute walk south of St. Peter's and has one of the widest views of the city."
+       "text": "A noon cannon and a wide city view, 20 minutes' walk."
       }
      ]
     },
     {
      "time": "1:30 PM",
      "title": "Lunch at Bonci Pizzarium",
-     "text": "Gabriele Bonci's pizza by the slice, sold by weight with toppings that change hourly. Standing room only.",
+     "text": "Rome's famous pizza by the slice, sold by weight.",
      "stops": [
       "rom-pizzarium"
      ],
@@ -4438,15 +4432,16 @@
      "nearby": [
       {
        "id": "rom-trionfale",
-       "text": "Rome's largest covered market, open Monday to Saturday mornings."
+       "text": "Rome's largest covered market, mornings Monday to Saturday."
       }
-     ]
+     ],
+     "note": "Standing room only."
     },
     {
      "time": "2:45 PM",
      "title": "Shopping on Via Cola di Rienzo",
-     "text": "Prati's main shopping street, a 10-minute walk from Pizzarium. It is a long, wide avenue of Italian chains, shoe shops, and food stores where Romans actually shop. It ends near the Tiber, close to Castel Sant'Angelo.",
-     "note": "Shops reopen after lunch by about 3:30 PM and stay open until 7:30 or 8 PM.",
+     "text": "Prati's main shopping street, a 10-minute walk.",
+     "note": "Shops reopen by about 3:30 PM.",
      "stops": [
       "rom-colarienzo"
      ],
@@ -4454,18 +4449,18 @@
      "nearby": [
       {
        "id": "rom-castroni",
-       "text": "A food hall and coffee roaster on the street since the 1930s. Good for Italian coffee, chocolate, and gifts to take home."
+       "text": "Coffee, chocolate, and gifts since the 1930s."
       },
       {
        "id": "rom-gracchi",
-       "text": "A small gelateria a block off Cola di Rienzo. Fruit flavors are made with fresh fruit, and the pistachio is excellent."
+       "text": "Fresh fruit and pistachio gelato."
       }
      ]
     },
     {
      "time": "4 PM",
      "title": "Castel Sant'Angelo at sunset",
-     "text": "Hadrian's tomb turned papal fortress. Go up to the terrace for sunset over St. Peter's, about 5 PM.",
+     "text": "Terrace views over St. Peter's, with sunset about 5 PM.",
      "stops": [
       "rom-castel"
      ],
@@ -4474,8 +4469,8 @@
     {
      "time": "5:45 PM",
      "title": "Via dei Coronari",
-     "text": "Cross the angel bridge from Castel Sant'Angelo and walk Via dei Coronari, a quiet lane of antique shops and old palazzi. It ends near Piazza Navona.",
-     "note": "Shops close around 7:30 PM. Walk back over the angel bridge to Prati for dinner, about 15 minutes.",
+     "text": "A quiet lane of antique shops across the angel bridge.",
+     "note": "Dinner is about 15 minutes' walk back.",
      "stops": [
       "rom-coronari"
      ],
@@ -4483,7 +4478,7 @@
      "nearby": [
       {
        "id": "rom-gelateriateatro",
-       "text": "Gelato made in the window, with flavors like white peach and lavender or ricotta and fig. It sits halfway down the street."
+       "text": "Flavors like white peach and lavender."
       }
      ]
     },
@@ -4494,12 +4489,12 @@
       "rom-sorpasso"
      ],
      "mode": "walking",
-     "text": "A buzzy Prati wine bar and kitchen with cured meats hanging over the counter. Order a plate of salumi and the Roman pastas.",
-     "note": "Book ahead for Friday night. Emerald's cocktail bar is around the corner for after.",
+     "text": "Salumi and Roman pasta at a buzzy Prati wine bar.",
+     "note": "Book ahead.",
      "nearby": [
       {
        "id": "rom-emeralds",
-       "text": "A small, salon-style cocktail bar 10 minutes from Castel Sant'Angelo. The Sazerac and the dirty martini get the most praise. Good for a drink after sunset."
+       "text": "A salon-style bar for Sazeracs and martinis."
       }
      ]
     }
@@ -4511,13 +4506,13 @@
    "date": "Jan 9",
    "year": "2027",
    "hotel": "rom-santivo",
-   "tagline": "The Colosseum and the Forum, lunch in Monti, the Aventine keyhole at sunset, and a last night in Trastevere.",
+   "tagline": "Ancient Rome, lunch in Monti, the Aventine keyhole, and a night in Trastevere.",
    "blocks": [
     {
      "time": "9 AM",
      "title": "Colosseum",
-     "text": "Go at opening. The arena-floor ticket lets you stand where the gladiators did.",
-     "note": "Book on the official Parco archeologico site. The ticket includes the Forum and Palatine.",
+     "text": "The arena-floor ticket lets you stand where gladiators did.",
+     "note": "Book on the official site. Includes the Forum and Palatine.",
      "stops": [
       "rom-colosseum"
      ],
@@ -4526,7 +4521,7 @@
     {
      "time": "10:45 AM",
      "title": "Roman Forum and Palatine Hill",
-     "text": "Walk the Via Sacra past the Senate house and temples, then climb the Palatine for the view over the Forum.",
+     "text": "Walk the Via Sacra, then climb the Palatine for the view.",
      "stops": [
       "rom-forum"
      ],
@@ -4535,7 +4530,7 @@
     {
      "time": "1:30 PM",
      "title": "Lunch at Ai Tre Scalini",
-     "text": "An ivy-covered wine bar in Monti with plates of cheese, salumi, and meatballs.",
+     "text": "An ivy-covered wine bar with cheese, salumi, and meatballs.",
      "stops": [
       "rom-trescalini"
      ],
@@ -4543,19 +4538,19 @@
      "nearby": [
       {
        "id": "rom-mercatomonti",
-       "text": "A weekend market of vintage clothes and local designers."
+       "text": "Weekend vintage and local designers."
       },
       {
        "id": "rom-fatamorgana",
-       "text": "Gelato with odd, good flavors like basil, honey and walnut, or chocolate with tobacco. It opens around 1:30 PM, two minutes from lunch."
+       "text": "Inventive gelato, open from about 1:30 PM."
       },
       {
        "id": "rom-pifebo",
-       "text": "A big vintage shop on Monti's main shopping street. It is strong on boots, bags, and coats at secondhand prices."
+       "text": "Vintage boots, bags, and coats."
       },
       {
        "id": "rom-regoli",
-       "text": "A pastry shop from 1916 that many Romans say makes the city's best maritozzo. It is a 10-minute walk east of Monti. Closed Tuesdays."
+       "text": "A top maritozzo, 10 minutes east. Closed Tuesdays."
       }
      ]
     },
@@ -4567,19 +4562,19 @@
       "rom-aventinekey"
      ],
      "mode": "driving",
-     "text": "Put a hand in the Mouth of Truth, then climb the Aventine. Peek through the Knights of Malta keyhole at St. Peter's dome, and watch the sunset from the Orange Garden next door.",
-     "note": "A 10-minute taxi from Monti. The Orange Garden closes at dusk, about 5 PM. Then walk 20 minutes down and over the river to Trastevere.",
+     "text": "Peek at St. Peter's through the keyhole, then sunset in the Orange Garden.",
+     "note": "10 minutes by taxi. The garden closes about 5 PM. Trastevere is a 20-minute walk.",
      "nearby": [
       {
        "id": "rom-trapizzino",
-       "text": "The original trapizzino shop in Testaccio, a 15-minute walk down from the Aventine. A pocket of pizza dough stuffed with Roman stews like chicken cacciatore or oxtail."
+       "text": "Pizza pockets stuffed with Roman stews."
       }
      ]
     },
     {
      "time": "5:45 PM",
      "title": "Trastevere",
-     "text": "Walk the ivy-covered lanes to the golden mosaics of Santa Maria in Trastevere.",
+     "text": "Ivy-covered lanes and golden mosaics.",
      "stops": [
       "rom-santamaria"
      ],
@@ -4587,23 +4582,23 @@
      "nearby": [
       {
        "id": "rom-fiordiluna",
-       "text": "A small Trastevere gelateria that makes everything from scratch. The pistachio and dark chocolate are the ones to get."
+       "text": "Small-batch pistachio and dark chocolate gelato."
       },
       {
        "id": "rom-suppliroma",
-       "text": "A Trastevere fry shop for supplì, fried rice balls with a string of molten mozzarella inside. Try the classic and the cacio e pepe one. Closed Sundays."
+       "text": "Fried rice balls with molten mozzarella. Closed Sundays."
       },
       {
        "id": "rom-innocenti",
-       "text": "A family biscuit bakery with a huge old oven. Buy a bag of brutti ma buoni, crunchy hazelnut meringue cookies, for later. Closed Sundays."
+       "text": "Hazelnut meringue cookies from a huge old oven. Closed Sundays."
       }
      ]
     },
     {
      "time": "8 PM",
      "title": "Dinner at Da Enzo al 29",
-     "text": "A tiny trattoria with some of the best carbonara and fried artichokes in Rome.",
-     "note": "No reservations at dinner. Put your name down and wait with a drink.",
+     "text": "Carbonara and fried artichokes at a tiny trattoria.",
+     "note": "No dinner reservations, so put your name down.",
      "stops": [
       "rom-daenzo"
      ],
@@ -4611,23 +4606,23 @@
      "nearby": [
       {
        "id": "rom-seu",
-       "text": "Creative Neapolitan-style pizza, ranked among Italy's best."
+       "text": "Creative, highly ranked pizza."
       },
       {
        "id": "rom-freni",
-       "text": "A Trastevere aperitivo bar in a former garage, busy with locals."
+       "text": "A busy aperitivo bar."
       },
       {
        "id": "rom-felice",
-       "text": "Cacio e pepe tossed at the table, and Roman lamb. A local favorite since 1936. Reserve."
+       "text": "Cacio e pepe tossed at the table. Reserve."
       }
      ]
     },
     {
      "time": "10:15 PM",
      "title": "Trastevere bars and the Tiber at night",
-     "text": "Start at Bar San Calisto, a scruffy local favorite where a big Peroni is about €2.50. Then walk five minutes to Ma Che Siete Venuti a Fà, a tiny pub with 16 Italian craft beers on tap. Finish on Ponte Sisto, a footbridge with St. Peter's dome lit up down the river.",
-     "note": "At San Calisto, pay at the register first, then hand your receipt to the bartender. Ma Che Siete is open until 2 AM.",
+     "text": "Cheap beers, craft taps, and St. Peter's lit up from Ponte Sisto.",
+     "note": "At Bar San Calisto, pay at the register first.",
      "stops": [
       "rom-sancalisto",
       "rom-machesiete",
@@ -4637,19 +4632,19 @@
      "nearby": [
       {
        "id": "rom-bigmama",
-       "text": "A small basement blues and jazz club in Trastevere since 1984. Shows usually start around 10:30 PM, so check the night's lineup."
+       "text": "Basement blues and jazz, usually from 10:30 PM."
       },
       {
        "id": "rom-maritozzaro",
-       "text": "A late-night pastry bar, a 10-minute taxi south, serving maritozzi until about midnight. A classic Roman end to a night out."
+       "text": "Late maritozzi, a 10-minute taxi south."
       },
       {
        "id": "rom-drinkkong",
-       "text": "Worth a 15-minute taxi to Monti. Drink Kong is a dark, neon-lit bar with retro arcade games, and it ranks among the World's 50 Best Bars. Pick a drink with a high Kong Factor for the house style."
+       "text": "A neon-lit, world-ranked bar, 15 minutes by taxi."
       },
       {
        "id": "rom-thecourt",
-       "text": "A hotel terrace bar looking straight at the lit-up Colosseum. Pricey, at about €25 a cocktail, but the view is hard to beat. Reserve ahead."
+       "text": "Colosseum views, about €25 a cocktail. Reserve."
       }
      ]
     }
@@ -4661,14 +4656,15 @@
    "date": "Jan 10",
    "year": "2027",
    "hotel": "rom-santivo",
-   "tagline": "An early taxi to the airport for the 10 AM departure.",
+   "tagline": "An early taxi for the 10 AM flight.",
    "blocks": [
     {
      "time": "7:30 AM",
      "title": "Taxi to Fiumicino",
-     "text": "Taxi from the apartment to Fiumicino, about 40 minutes. The apartment is inside the old city walls, so the €55 fixed fare should apply. Check-out is by 11 AM, so leaving early is fine. Be at the airport two hours before a 10 AM international flight.",
+     "text": "About 40 minutes, with a fixed €55 fare.",
      "stops": [],
-     "mode": "none"
+     "mode": "none",
+     "note": "Aim to arrive two hours early."
     }
    ]
   }
@@ -4855,19 +4851,19 @@
  "practical": [
   {
    "title": "Paris",
-   "text": "The hotel is at Porte d'Ivry in the 13th. Métro line 7 reaches the Marais and the Louvre in about 25 minutes. A Navigo Easy card or a phone wallet works on every line. Many shops and restaurants close on Jan 1."
+   "text": "The hotel is at Porte d'Ivry. Métro line 7 reaches the center in about 25 minutes. Many places close Jan 1."
   },
   {
    "title": "Florence",
-   "text": "Everything is walkable from the hotel on Piazza della Indipendenza: 15 minutes to the Duomo and 12 to the station. Jan 6 is a national holiday: museums open, some shops close."
+   "text": "Everything is walkable: 15 minutes to the Duomo. Some shops close Jan 6."
   },
   {
    "title": "Rome",
-   "text": "The apartment is a few minutes' walk from the Pantheon and Piazza Navona. Walk around the center. Take taxis to the Vatican, the Colosseum, the Borghese, and Testaccio. Leave by 7:30 AM on Jan 10 for a 10 AM flight."
+   "text": "The center is walkable. Taxi to the Vatican, Colosseum, Borghese, and Testaccio."
   },
   {
    "title": "Weather",
-   "text": "Expect highs around 45°F in Paris and the low 50s°F in Florence and Rome. Bring a warm coat and good walking shoes."
+   "text": "Highs around 45°F in Paris and low 50s in Italy. Bring a warm coat and good shoes."
   }
  ],
  "photosOnce": true,
