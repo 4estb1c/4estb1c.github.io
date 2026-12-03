@@ -160,6 +160,14 @@ def build(slug):
     intro = f'<p class="intro">{escaped(data["intro"])}</p>' if data.get("intro") else ""
     page_title = data.get("pageTitle", data["title"] + " · " + data["dates"])
     practical = ''.join(f'<p><strong>{escaped(item["title"])}.</strong> {escaped(item["text"])}</p>' for item in data['practical'])
+    credits = ""
+    if data.get("photoCredits"):
+        rows = {}
+        for photo in image_data.values():
+            entry = f'<a href="{escaped(photo["source"])}" target="_blank" rel="noopener">{escaped(photo.get("credit") or "Photo source")}</a>'
+            rows.setdefault(places[photo["group"]]["name"], []).append(entry)
+        items = "".join(f'<li>{escaped(name)}: {", ".join(dict.fromkeys(links))}</li>' for name, links in rows.items())
+        credits = f'<details class="photo-credits"><summary>Photo credits and sources</summary><ul>{items}</ul></details>'
     style = (ROOT / 'vendor/leaflet.css').read_text(encoding='utf-8') + '\n' + (ROOT / 'style.css').read_text(encoding='utf-8')
     vendor = (ROOT / 'vendor/leaflet.js').read_text(encoding='utf-8').replace('//# sourceMappingURL=leaflet.js.map', '')
     style = '\n'.join(line for line in style.splitlines() if 'Chalmond' not in line)
@@ -168,7 +176,7 @@ def build(slug):
     output = f'''<!DOCTYPE html>
 <!-- Leaflet license: {license_text} -->
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{escaped(data["title"])} itinerary · {escaped(data["dates"])}."><title>{escaped(page_title)}</title><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><style>{style}</style></head><body>
-<div class="trip-layout"><aside class="trip-rail"><button type="button" id="outline-toggle" aria-expanded="false" aria-controls="outline-panel"><span id="outline-current">Outline</span></button><div class="outline-panel" id="outline-panel">{outline}<button type="button" id="toggle-alternatives" aria-expanded="false">Expand all alternatives</button></div></aside><main class="page"><header class="masthead"><h1>{escaped(data["title"])}</h1><div class="header-meta"><p>{escaped(data["dates"])}</p></div>{intro}</header>{''.join(day_html)}{reservations}<section class="getting-around">{practical}</section></main></div>
+<div class="trip-layout"><aside class="trip-rail"><button type="button" id="outline-toggle" aria-expanded="false" aria-controls="outline-panel"><span id="outline-current">Outline</span></button><div class="outline-panel" id="outline-panel">{outline}<button type="button" id="toggle-alternatives" aria-expanded="false">Expand all alternatives</button></div></aside><main class="page"><header class="masthead"><h1>{escaped(data["title"])}</h1><div class="header-meta"><p>{escaped(data["dates"])}</p></div>{intro}</header>{''.join(day_html)}{reservations}<section class="getting-around">{practical}</section>{credits}</main></div>
 <dialog class="photo-viewer" id="photo-viewer" aria-label="Enlarged venue photo"><div class="viewer-controls"><button type="button" id="photo-prev">Previous</button><span id="photo-count"></span><button type="button" id="photo-next">Next</button><button type="button" id="photo-close">Close</button></div><img id="viewer-image" alt=""><p class="viewer-caption" id="viewer-caption"></p><p class="viewer-credit" id="viewer-credit"></p></dialog>
 <script type="application/json" id="photos-data">{json_script(image_data)}</script><script type="application/json" id="routes-data">{json_script({"days": route_data, "hotel": default_hotel})}</script><script>{vendor}</script><script id="trip-app">{client}</script><noscript>Enable JavaScript to show the embedded photos and use maps. The complete itinerary text is in this file.</noscript></body></html>'''
     if slug == 'montreal':
