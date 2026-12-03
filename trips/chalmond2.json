@@ -2974,6 +2974,26 @@
    "mapQuery": "Bercy Village, Cour Saint-Émilion",
    "source": "https://www.bercyvillage.com/",
    "photoFiles": []
+  },
+  {
+   "id": "par-mouffetard",
+   "name": "Rue Mouffetard",
+   "lat": 48.8427,
+   "lng": 2.3498,
+   "city": "Paris",
+   "mapQuery": "Rue Mouffetard",
+   "source": "https://www.google.com/maps/search/?api=1&query=Rue+Mouffetard+Paris",
+   "photoFiles": []
+  },
+  {
+   "id": "par-butteauxcailles",
+   "name": "Butte-aux-Cailles",
+   "lat": 48.8275,
+   "lng": 2.3505,
+   "city": "Paris",
+   "mapQuery": "Rue de la Butte aux Cailles",
+   "source": "https://www.google.com/maps/search/?api=1&query=Rue+de+la+Butte+aux+Cailles+Paris",
+   "photoFiles": []
   }
  ],
  "days": [
@@ -3398,7 +3418,7 @@
    "date": "Jan 1",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "A slow holiday on the Left Bank, the Eiffel Tower at sunset, and steak frites.",
+   "tagline": "A slow holiday: the Left Bank, the Eiffel Tower at sunset, village lanes, and steak frites.",
    "blocks": [
     {
      "time": "11 AM",
@@ -3431,7 +3451,17 @@
      ]
     },
     {
-     "time": "2 PM",
+     "time": "1:30 PM",
+     "title": "Rue Mouffetard",
+     "text": "A sloping old market street with cheese shops and crêpe stands, about 15 minutes' walk.",
+     "note": "Many shops may be closed on Jan 1.",
+     "stops": [
+      "par-mouffetard"
+     ],
+     "mode": "walking"
+    },
+    {
+     "time": "2:45 PM",
      "title": "Gelato and crêpes in Saint-Germain",
      "text": "Lemon, pistachio, or an affogato at Grom.",
      "note": "Jan 1 opening is unconfirmed, so check that morning.",
@@ -3451,7 +3481,7 @@
      ]
     },
     {
-     "time": "3:30 PM",
+     "time": "3:45 PM",
      "title": "The Eiffel Tower at sunset",
      "text": "It sparkles for five minutes at the top of every hour after dark.",
      "note": "Going up is optional. Book the summit online.",
@@ -3473,6 +3503,16 @@
        "text": "Hot chocolate in a silver pot on the Trocadéro."
       }
      ]
+    },
+    {
+     "time": "5:30 PM",
+     "title": "Butte-aux-Cailles",
+     "text": "Village-like cobbled lanes and small bars.",
+     "note": "Métro line 6 from Bir-Hakeim to Corvisart, about 25 minutes. Leave by 6:50 PM for dinner.",
+     "stops": [
+      "par-butteauxcailles"
+     ],
+     "mode": "transit"
     },
     {
      "time": "7:30 PM",
