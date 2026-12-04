@@ -5986,5 +5986,30 @@
         "credit": "Ordifana75 · CC BY-SA 3.0"
       }
     ]
+  },
+  "par-avantcomptoir": {
+    "photos": [
+      {
+        "src": "images/galleries/par-avantcomptoir/1.jpg",
+        "alt": "Representative photo: a board of cured meats and cheese with bread and wine",
+        "source": "https://commons.wikimedia.org/wiki/File:Planche_de_fromages_affin%C3%A9s_et_charcuterie,_Le_Bistrot_du_Fromager,_Vieux-Nice.jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Planche_de_fromages_affin%C3%A9s_et_charcuterie%2C_Le_Bistrot_du_Fromager%2C_Vieux-Nice.jpg/960px-Planche_de_fromages_affin%C3%A9s_et_charcuterie%2C_Le_Bistrot_du_Fromager%2C_Vieux-Nice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Mathieu Bloch · CC BY-SA 4.0"
+      },
+      {
+        "src": "images/galleries/par-avantcomptoir/2.jpg",
+        "alt": "Representative photo: a French board of cured meats, cheeses, and walnuts",
+        "source": "https://commons.wikimedia.org/wiki/File:Planche_charcuterie-fromage_Caf%C3%A9_de_la_Cr%C3%A8che_(Lyon)_juin_2023.JPG",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Planche_charcuterie-fromage_Caf%C3%A9_de_la_Cr%C3%A8che_%28Lyon%29_juin_2023.JPG/960px-Planche_charcuterie-fromage_Caf%C3%A9_de_la_Cr%C3%A8che_%28Lyon%29_juin_2023.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Benoît Prieur · CC0"
+      },
+      {
+        "src": "images/galleries/par-avantcomptoir/3.jpg",
+        "alt": "Representative photo: red wine poured at a Paris bar counter",
+        "source": "https://www.flickr.com/photos/62752875@N00/72456281",
+        "image_source": "https://live.staticflickr.com/34/72456281_308ddd886a_b.jpg",
+        "credit": "malias · CC BY 2.0"
+      }
+    ]
   }
 }

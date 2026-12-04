@@ -2994,6 +2994,16 @@
    "mapQuery": "Rue de la Butte aux Cailles",
    "source": "https://www.google.com/maps/search/?api=1&query=Rue+de+la+Butte+aux+Cailles+Paris",
    "photoFiles": []
+  },
+  {
+   "id": "par-avantcomptoir",
+   "name": "L'Avant Comptoir de la Terre",
+   "lat": 48.8519,
+   "lng": 2.3388,
+   "city": "Paris",
+   "mapQuery": "L'Avant Comptoir de la Terre, 3 Carrefour de l'Odeon",
+   "source": "https://parisbymouth.com/our-guide-to-paris-lavant-comptoir/",
+   "photoFiles": []
   }
  ],
  "days": [
@@ -3461,11 +3471,12 @@
      "mode": "walking"
     },
     {
-     "time": "2:45 PM",
-     "title": "Gelato and crêpes in Saint-Germain",
-     "text": "Lemon, pistachio, or an affogato at Grom.",
-     "note": "Jan 1 opening is unconfirmed, so check that morning.",
+     "time": "2:30 PM",
+     "title": "Charcuterie and gelato in Saint-Germain",
+     "text": "Share cured ham, sausage, and cheese with wine at the tiny standing counter of L'Avant Comptoir, then get gelato at Grom.",
+     "note": "No reservations. L'Avant Comptoir is listed open every day, but check on Jan 1. Grom's opening is unconfirmed.",
      "stops": [
+      "par-avantcomptoir",
       "par-grom"
      ],
      "mode": "walking",
@@ -3481,7 +3492,7 @@
      ]
     },
     {
-     "time": "3:45 PM",
+     "time": "4 PM",
      "title": "The Eiffel Tower at sunset",
      "text": "It sparkles for five minutes at the top of every hour after dark.",
      "note": "Going up is optional. Book the summit online.",
