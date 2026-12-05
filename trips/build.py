@@ -105,10 +105,12 @@ def build(slug):
         query = urlencode({"api": 1, "query": address(place)})
         return "https://www.google.com/maps/search/?" + query
 
+    show_directions = data.get("directions", True)
+
     def links(place, origin=None, mode="walking"):
         site = f'<a href="{escaped(place["source"])}" target="_blank" rel="noopener">Website</a>' if place.get("source") else ''
         result = site + f'<a href="{escaped(maps_link(place))}" target="_blank" rel="noopener">Map</a>'
-        if origin and origin["id"] != place["id"] and mode != "none":
+        if show_directions and origin and origin["id"] != place["id"] and mode != "none":
             params = {"api": 1, "origin": address(origin), "destination": address(place), "travelmode": mode}
             label = {"driving": "Taxi", "transit": "Transit", "walking": "Walking"}.get(mode, "Walking")
             result = f'<a href="{escaped("https://www.google.com/maps/dir/?" + urlencode(params))}" target="_blank" rel="noopener">{label} directions</a>' + result
@@ -130,12 +132,15 @@ def build(slug):
         for n, block in enumerate(day["blocks"], 1):
             stops = [places[place_id] for place_id in block["stops"]]
             block_id = f'{day["id"]}-stop-{n}'
-            place_markup = ''.join((f'<h4 class="photo-subtitle">{escaped(place["name"])}</h4>' if len(stops)>1 else '') + photo_strip(place["id"]) for place in stops)
+            # A block with several places gives each its own name, buttons, and photos.
+            place_markup = ''.join((f'<h4 class="photo-subtitle">{escaped(place["name"])}</h4>' + (links(place) if not show_directions else '') if len(stops)>1 else '') + photo_strip(place["id"]) for place in stops)
+            # A block with no stop, such as a flight or train, can still name its end points.
+            place_markup += ''.join(f'<h4 class="photo-subtitle">{escaped(places[i]["name"])}</h4>' + links(places[i]) for i in block.get("places", []))
             note = f'<p class="block-tip">{escaped(block["note"])}</p>' if block.get("note") else ''
             nearby = ''
             if block.get("nearby"):
                 nearby = '<details class="nearby-panel"><summary>Nearby / alternatives</summary>' + ''.join(alternative(item) for item in block["nearby"]) + '</details>'
-            directions = links(stops[0], origin, block.get("mode", "walking")) if stops else ''
+            directions = links(stops[0], origin, block.get("mode", "walking")) if len(stops) == 1 or (stops and show_directions) else ''
             if block.get("link"):
                 directions += f'<div class="stop-links"><a href="{escaped(block["link"]["url"])}" target="_blank" rel="noopener">{escaped(block["link"]["label"])}</a></div>'
             blocks.append(f'<article class="block" id="{block_id}"><p class="block-time">{escaped(block["time"])}</p><h3 class="block-title"><span class="num">{n:02}</span>{escaped(block["title"])}</h3><p class="block-desc">{escaped(block["text"])}</p>{note}{directions}{place_markup}{nearby}</article>')
@@ -146,7 +151,7 @@ def build(slug):
                 origin = stops[-1]
         route_data[day["id"]] = {"stops": route, "color": color, "hotel": hotel}
         tagline = f'<p class="day-tagline">{escaped(day["tagline"])}</p>' if day.get("tagline") else ""
-        day_html.append(f'<section class="day" data-pane="{day["id"]}" id="{day["id"]}" aria-label="{escaped(day["label"])}"><header class="compact-day-head"><span class="compact-day-number">{day_index+1:02}</span><div><h2>{escaped(day["label"])}</h2><p>{escaped(day["date"])} · {escaped(day.get("year", year))}</p>{tagline}</div></header><div class="day-map" id="day-map-{day["id"]}" aria-label="{escaped(day["label"])} route map"></div><p class="map-fallback" hidden>Map unavailable. Use the directions links below.</p><div class="schedule">{"".join(blocks)}</div></section>')
+        day_html.append(f'<section class="day" data-pane="{day["id"]}" id="{day["id"]}" aria-label="{escaped(day["label"])}"><header class="compact-day-head"><span class="compact-day-number">{day_index+1:02}</span><div><h2>{escaped(day["label"])}</h2><p>{escaped(day["date"])} · {escaped(day.get("year", year))}</p>{tagline}</div></header><div class="day-map" id="day-map-{day["id"]}" aria-label="{escaped(day["label"])} route map"></div><p class="map-fallback" hidden>Map unavailable. Use the {"directions" if show_directions else "map"} links below.</p><div class="schedule">{"".join(blocks)}</div></section>')
 
     outline = outline_nav(data["days"], places, bool(data["reservations"]))
     reservation_items = ''.join(f'<li><a href="{escaped(item["url"])}" target="_blank" rel="noopener">{escaped(item["name"])}</a> · {escaped(item["when"])}. {escaped(item["status"])}</li>' for item in data['reservations'] if "booked" not in item)

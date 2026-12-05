@@ -516,7 +516,7 @@
   },
   {
    "id": "par-trianon",
-   "name": "Trianon & the Queen's Hamlet",
+   "name": "The Queen's Hamlet",
    "lat": 48.81585,
    "lng": 2.1101,
    "city": "Versailles",
@@ -985,7 +985,7 @@
   },
   {
    "id": "rom-trevi",
-   "name": "Trevi Fountain & Spanish Steps",
+   "name": "Trevi Fountain",
    "lat": 41.90093,
    "lng": 12.48331,
    "city": "Rome",
@@ -1226,7 +1226,8 @@
     "Goethe",
     "Rome (Italy), Piazza Navona -- 2013 -- 4418.jpg"
    ],
-   "photoFiles": []
+   "photoFiles": [],
+   "source": "https://www.aitrescalini.org/"
   },
   {
    "id": "rom-mercatomonti",
@@ -1504,8 +1505,7 @@
    "lng": 2.340328,
    "city": "Paris",
    "mapQuery": "Square du Vert-Galant, Place du Pont-Neuf",
-   "photoQuery": "Square du Vert-Galant",
-   "source": "https://en.wikipedia.org/wiki/Square_du_Vert-Galant"
+   "photoQuery": "Square du Vert-Galant"
   },
   {
    "id": "par-laduree",
@@ -1535,7 +1535,6 @@
    "city": "Paris",
    "mapQuery": "Pont Alexandre III, Port des Champs-Élysées",
    "photoQuery": "Pont Alexandre III night",
-   "source": "https://en.wikipedia.org/wiki/Pont_Alexandre_III",
    "photoQueries": [
     "Pont Alexandre III",
     "Pont Alexandre III lamps",
@@ -1664,7 +1663,6 @@
    "city": "Paris",
    "mapQuery": "Pont des Arts, Quai de Conti",
    "photoQuery": "Pont des Arts night",
-   "source": "https://en.wikipedia.org/wiki/Pont_des_Arts",
    "photoFiles": [
     "File:Pont des Arts, 6e Arrondissement, Paris (HDR) 20140320 1.jpg",
     "File:Pont des Arts by night (5346742705).jpg"
@@ -1891,8 +1889,7 @@
    "lng": 11.2502,
    "city": "Florence",
    "mapQuery": "Ponte Santa Trinita",
-   "photoQuery": "Ponte Santa Trinita night",
-   "source": "https://en.wikipedia.org/wiki/Ponte_Santa_Trinita"
+   "photoQuery": "Ponte Santa Trinita night"
   },
   {
    "id": "flo-tornabuoni",
@@ -1902,7 +1899,6 @@
    "city": "Florence",
    "mapQuery": "Via de' Tornabuoni",
    "photoQuery": "Via de' Tornabuoni Firenze",
-   "source": "https://en.wikipedia.org/wiki/Via_de%27_Tornabuoni",
    "photoFiles": [
     "File:Firenze Centro.jpg",
     "File:Via Tornabuoni sera.jpg"
@@ -1916,7 +1912,6 @@
    "city": "Florence",
    "mapQuery": "Ferragamo, Via de' Tornabuoni 4r",
    "photoQuery": "Palazzo Spini Feroni",
-   "source": "https://en.wikipedia.org/wiki/Palazzo_Spini_Feroni",
    "photoFiles": [
     "File:Palazzo Spini Feroni.jpg",
     "File:Via de' Tornabuoni 2 angolo lungarno degli acciaiuoli, palazzo spini feroni, 01.jpg"
@@ -2236,7 +2231,6 @@
    "city": "Rome",
    "mapQuery": "Fontana delle Tartarughe, Piazza Mattei",
    "photoQuery": "Fontana delle Tartarughe Rome",
-   "source": "https://en.wikipedia.org/wiki/Fontana_delle_Tartarughe",
    "photoFiles": [
     "File:Fontana delle Tartarughe (The Turtle Fountain).jpg",
     "File:The Turtle Fountain.jpg"
@@ -2310,7 +2304,6 @@
    "city": "Rome",
    "mapQuery": "Via dei Coronari",
    "photoQuery": "Via dei Coronari",
-   "source": "https://en.wikipedia.org/wiki/Via_dei_Coronari",
    "photoFiles": [
     "File:Via dei Coronari in Rome (1).jpg",
     "File:Roma, Via dei Coronari di notte (2).jpg"
@@ -2357,8 +2350,7 @@
    "lng": 12.47953,
    "city": "Rome",
    "mapQuery": "Via Margutta",
-   "photoQuery": "Via Margutta",
-   "source": "https://en.wikipedia.org/wiki/Via_Margutta"
+   "photoQuery": "Via Margutta"
   },
   {
    "id": "rom-condotti",
@@ -2368,7 +2360,6 @@
    "city": "Rome",
    "mapQuery": "Via dei Condotti",
    "photoQuery": "Via dei Condotti",
-   "source": "https://en.wikipedia.org/wiki/Via_dei_Condotti",
    "photoFiles": [
     "File:Via dei Condotti.jpg",
     "File:Via dei Condotti by Night (32979265058).jpg"
@@ -2432,8 +2423,7 @@
    "lng": 12.46088,
    "city": "Rome",
    "mapQuery": "Borgo Pio",
-   "photoQuery": "Borgo Pio Rome",
-   "source": "https://en.wikipedia.org/wiki/Borgo_(rione_of_Rome)"
+   "photoQuery": "Borgo Pio Rome"
   },
   {
    "id": "rom-sorpasso",
@@ -2453,7 +2443,6 @@
    "city": "Rome",
    "mapQuery": "Via Cola di Rienzo",
    "photoQuery": "Via Cola di Rienzo",
-   "source": "https://en.wikipedia.org/wiki/Via_Cola_di_Rienzo",
    "photoFiles": []
   },
   {
@@ -2562,7 +2551,6 @@
    "city": "Rome",
    "mapQuery": "Ponte Sisto",
    "photoQuery": "Ponte Sisto night",
-   "source": "https://en.wikipedia.org/wiki/Ponte_Sisto",
    "photoFiles": [
     "File:Rome (IT), Ponte Sisto -- 2013 -- 4094.jpg",
     "File:Ponte Sisto and Dome od St. Peter at Night.jpg"
@@ -2698,11 +2686,12 @@
    "lng": 2.36556,
    "city": "Paris",
    "mapQuery": "Carette, 25 Place des Vosges",
-   "photoQuery": "Place des Vosges arcades café"
+   "photoQuery": "Place des Vosges arcades café",
+   "source": "https://paris-carette.fr/"
   },
   {
    "id": "par-sully",
-   "name": "Hôtel de Sully and Place des Vosges",
+   "name": "Hôtel de Sully",
    "lat": 48.854636,
    "lng": 2.363688,
    "city": "Paris",
@@ -2716,7 +2705,8 @@
    "lng": 2.358857,
    "city": "Paris",
    "mapQuery": "Yann Couvreur, 23 bis Rue des Rosiers",
-   "photoQuery": "Yann Couvreur"
+   "photoQuery": "Yann Couvreur",
+   "source": "https://www.yanncouvreur.com/"
   },
   {
    "id": "par-hoteldeville",
@@ -2734,7 +2724,8 @@
    "lng": 2.337819,
    "city": "Paris",
    "mapQuery": "Gilles Marchal, 9 Rue Ravignan",
-   "photoQuery": "Pâtisserie Gilles Marchal"
+   "photoQuery": "Pâtisserie Gilles Marchal",
+   "source": "https://www.visitparisregion.com/en/the-gilles-marchal-patisserie"
   },
   {
    "id": "par-tuileriesxmas",
@@ -2753,7 +2744,8 @@
    "lng": 2.33593,
    "city": "Paris",
    "mapQuery": "Le Café Marly, 93 Rue de Rivoli",
-   "photoQuery": "Café Marly"
+   "photoQuery": "Café Marly",
+   "source": "https://www.cafe-marly.com/en"
   },
   {
    "id": "par-epicerie",
@@ -2762,7 +2754,8 @@
    "lng": 2.323283,
    "city": "Paris",
    "mapQuery": "La Grande Épicerie de Paris, 38 Rue de Sèvres",
-   "photoQuery": "La Grande Épicerie de Paris"
+   "photoQuery": "La Grande Épicerie de Paris",
+   "source": "https://www.lagrandeepicerie.com/"
   },
   {
    "id": "par-grandpalais",
@@ -2982,7 +2975,6 @@
    "lng": 2.3498,
    "city": "Paris",
    "mapQuery": "Rue Mouffetard",
-   "source": "https://www.google.com/maps/search/?api=1&query=Rue+Mouffetard+Paris",
    "photoFiles": []
   },
   {
@@ -2992,7 +2984,6 @@
    "lng": 2.3505,
    "city": "Paris",
    "mapQuery": "Rue de la Butte aux Cailles",
-   "source": "https://www.google.com/maps/search/?api=1&query=Rue+de+la+Butte+aux+Cailles+Paris",
    "photoFiles": []
   },
   {
@@ -3003,6 +2994,89 @@
    "city": "Paris",
    "mapQuery": "L'Avant Comptoir de la Terre, 3 Carrefour de l'Odeon",
    "source": "https://parisbymouth.com/our-guide-to-paris-lavant-comptoir/",
+   "photoFiles": []
+  },
+  {
+   "id": "par-placevosges",
+   "name": "Place des Vosges",
+   "lat": 48.8555,
+   "lng": 2.3655,
+   "city": "Paris",
+   "mapQuery": "Place des Vosges",
+   "photoFiles": []
+  },
+  {
+   "id": "par-grandtrianon",
+   "name": "Grand Trianon",
+   "lat": 48.8148,
+   "lng": 2.1048,
+   "city": "Versailles",
+   "mapQuery": "Grand Trianon, Versailles",
+   "photoFiles": [],
+   "source": "https://en.chateauversailles.fr/discover/estate/estate-trianon"
+  },
+  {
+   "id": "rom-spanishsteps",
+   "name": "Spanish Steps",
+   "lat": 41.9059,
+   "lng": 12.4823,
+   "city": "Rome",
+   "mapQuery": "Spanish Steps, Piazza di Spagna",
+   "photoFiles": []
+  },
+  {
+   "id": "rom-orangegarden",
+   "name": "Orange Garden",
+   "lat": 41.8846,
+   "lng": 12.4796,
+   "city": "Rome",
+   "mapQuery": "Giardino degli Aranci",
+   "photoFiles": []
+  },
+  {
+   "id": "par-cdg",
+   "name": "Paris Charles de Gaulle Airport",
+   "lat": 49.0097,
+   "lng": 2.5479,
+   "city": "Paris",
+   "mapQuery": "Paris Charles de Gaulle Airport CDG",
+   "photoFiles": [],
+   "source": "https://www.parisaeroport.fr/en"
+  },
+  {
+   "id": "flo-airport",
+   "name": "Florence Airport",
+   "lat": 43.81,
+   "lng": 11.2051,
+   "city": "Florence",
+   "mapQuery": "Florence Airport FLR",
+   "photoFiles": []
+  },
+  {
+   "id": "flo-station",
+   "name": "Santa Maria Novella train station",
+   "lat": 43.7765,
+   "lng": 11.248,
+   "city": "Florence",
+   "mapQuery": "Firenze Santa Maria Novella railway station",
+   "photoFiles": []
+  },
+  {
+   "id": "rom-termini",
+   "name": "Roma Termini station",
+   "lat": 41.901,
+   "lng": 12.5018,
+   "city": "Rome",
+   "mapQuery": "Roma Termini railway station",
+   "photoFiles": []
+  },
+  {
+   "id": "rom-fco",
+   "name": "Rome Fiumicino Airport",
+   "lat": 41.7999,
+   "lng": 12.2462,
+   "city": "Rome",
+   "mapQuery": "Rome Fiumicino Airport FCO",
    "photoFiles": []
   }
  ],
@@ -3044,6 +3118,9 @@
        "id": "par-cablec1",
        "text": "Paris's new cable car, for the price of a bus ticket."
       }
+     ],
+     "places": [
+      "par-cdg"
      ]
     },
     {
@@ -3059,6 +3136,7 @@
      "time": "3:45 PM",
      "title": "Place des Vosges and the Hôtel de Sully",
      "stops": [
+      "par-placevosges",
       "par-sully"
      ],
      "mode": "walking",
@@ -3712,6 +3790,7 @@
      "title": "The Trianon and the Queen's Hamlet",
      "text": "A garden walk to the Grand Trianon and Marie Antoinette's mock village.",
      "stops": [
+      "par-grandtrianon",
       "par-trianon"
      ],
      "mode": "walking"
@@ -3768,7 +3847,10 @@
      "link": {
       "url": "https://www.google.com/travel/flights/search?tfs=GioSCjIwMjctMDEtMDQoAGoMCAMSCC9tLzA1cXRqcgwIAxIIL20vMDMxeTJAAUABSAGYAQI&hl=en&curr=USD",
       "label": "See nonstop flights for 2 on Jan 4"
-     }
+     },
+     "places": [
+      "flo-airport"
+     ]
     },
     {
      "time": "1 PM",
@@ -4232,7 +4314,11 @@
      "text": "About 1 hour 35 minutes to Roma Termini.",
      "note": "Book ahead for the lowest fares.",
      "stops": [],
-     "mode": "none"
+     "mode": "none",
+     "places": [
+      "flo-station",
+      "rom-termini"
+     ]
     },
     {
      "time": "11:30 AM",
@@ -4323,7 +4409,8 @@
      "text": "Toss a coin, then walk ten minutes to the Steps.",
      "note": "The fountain basin can have a line.",
      "stops": [
-      "rom-trevi"
+      "rom-trevi",
+      "rom-spanishsteps"
      ],
      "mode": "walking",
      "nearby": [
@@ -4624,7 +4711,8 @@
      "title": "Mouth of Truth and the Aventine keyhole",
      "stops": [
       "rom-boccaverita",
-      "rom-aventinekey"
+      "rom-aventinekey",
+      "rom-orangegarden"
      ],
      "mode": "driving",
      "text": "Peek at St. Peter's through the keyhole, then sunset in the Orange Garden.",
@@ -4729,7 +4817,10 @@
      "text": "About 40 minutes, with a fixed €55 fare.",
      "stops": [],
      "mode": "none",
-     "note": "Aim to arrive two hours early."
+     "note": "Aim to arrive two hours early.",
+     "places": [
+      "rom-fco"
+     ]
     }
    ]
   }
@@ -4933,5 +5024,6 @@
  ],
  "photosOnce": true,
  "photoCredits": true,
- "bookingNote": "Costs are for 2 people. Figures marked \"About\" are estimates without drinks. Prices were checked Dec 3."
+ "bookingNote": "Costs are for 2 people. Figures marked \"About\" are estimates without drinks. Prices were checked Dec 3.",
+ "directions": false
 }
