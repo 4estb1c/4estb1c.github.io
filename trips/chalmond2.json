@@ -3078,6 +3078,15 @@
    "city": "Rome",
    "mapQuery": "Rome Fiumicino Airport FCO",
    "photoFiles": []
+  },
+  {
+   "id": "par-asdufallafel",
+   "name": "L'As du Fallafel",
+   "lat": 48.85737,
+   "lng": 2.35912,
+   "city": "Paris",
+   "mapQuery": "L'As du Fallafel, 34 Rue des Rosiers",
+   "source": "https://rankeat.fr/restaurants/las-du-fallafel-paris-4e"
   }
  ],
  "days": [
@@ -3086,7 +3095,7 @@
    "label": "Wed · Arrive in Paris",
    "date": "Dec 30",
    "hotel": "par-lodgein",
-   "tagline": "A slow, sweet first afternoon, Notre-Dame at dusk, and dinner in the Marais.",
+   "tagline": "A cheap, sweet first afternoon: falafel, the Place des Vosges, Notre-Dame at dusk, and crêpes for dinner.",
    "blocks": [
     {
      "time": "2 PM",
@@ -3125,12 +3134,19 @@
     },
     {
      "time": "2:45 PM",
-     "title": "Tea and pastries at Carette on the Place des Vosges",
+     "title": "Falafel on the Rue des Rosiers",
      "stops": [
-      "par-carettevosges"
+      "par-asdufallafel"
      ],
      "mode": "transit",
-     "text": "A late lunch, thick hot chocolate, and pastry under the arcades of Paris's oldest square."
+     "text": "A late lunch of L'As du Fallafel's stuffed pita, eaten on the walk to the Place des Vosges.",
+     "note": "The falafel special is €10.",
+     "nearby": [
+      {
+       "id": "par-carettevosges",
+       "text": "Tea and pastry under the arcades, if you want to sit down somewhere grand."
+      }
+     ]
     },
     {
      "time": "3:45 PM",
@@ -3185,7 +3201,8 @@
        "id": "par-eclairdegenie",
        "text": "Glossy éclairs in flavors like salted caramel and passion fruit."
       }
-     ]
+     ],
+     "note": "Pick one or two treats, not all five."
     },
     {
      "time": "5 PM",
@@ -3219,69 +3236,25 @@
     },
     {
      "time": "8 PM",
-     "title": "Dinner at Chez Janou",
-     "text": "A busy Provençal bistro known for duck and chocolate mousse from a giant bowl.",
-     "note": "Reserve. Home on Métro line 7 from Pont Marie, a 10-minute walk.",
+     "title": "Galettes and cider at Breizh Café",
+     "text": "Buckwheat galettes with ham, egg, and cheese, a bowl of Breton cider, and a salted-caramel crêpe to share.",
+     "note": "Reserve. Home on Métro line 7 from Pont Marie.",
      "stops": [
-      "par-chezjanou"
+      "par-breizh"
      ],
      "mode": "walking",
      "nearby": [
       {
-       "id": "par-robertlouise",
-       "text": "Wood-fire steak and lamb in a rustic room."
+       "id": "par-chezjanou",
+       "text": "Duck and giant-bowl chocolate mousse. About €95 for two, so save it for a splurge."
       },
       {
-       "id": "par-cafedesmusees",
-       "text": "Good steak frites if Janou is full."
-      },
-      {
-       "id": "par-maryceleste",
-       "text": "Oysters and cocktails on a Marais corner."
-      },
-      {
-       "id": "par-paulbert",
-       "text": "Classic bistro steak au poivre and Paris-Brest."
-      },
-      {
-       "id": "par-servan",
-       "text": "A modern bistro with Asian touches."
-      },
-      {
-       "id": "par-provinces",
-       "text": "A butcher that cooks your steak at the counter. No reservations."
-      }
-     ]
-    },
-    {
-     "time": "10 PM",
-     "title": "Rooftop cocktails at Bonnie",
-     "text": "Cocktails high over the Seine, a 15-minute walk from dinner.",
-     "note": "Bar open 4 PM to 2 AM. The club opens at 11 PM if you want to dance.",
-     "stops": [
-      "par-bonnie"
-     ],
-     "mode": "walking",
-     "nearby": [
-      {
-       "id": "par-maryceleste",
-       "text": "Oysters and cocktails on a Marais corner."
-      },
-      {
-       "id": "par-moonshiner",
-       "text": "A speakeasy hidden behind a pizzeria's freezer door."
-      },
-      {
-       "id": "par-candelaria",
-       "text": "A speakeasy behind a taqueria, a block away."
+       "id": "par-bonnie",
+       "text": "Rooftop cocktails over the Seine. Cocktails are €15–22."
       },
       {
        "id": "par-syndicat",
        "text": "Loud, clever, fairly cheap cocktails using French spirits."
-      },
-      {
-       "id": "par-littlereddoor",
-       "text": "A world-ranked cocktail bar behind a small red door."
       }
      ]
     }
@@ -3413,7 +3386,8 @@
        "id": "par-laduree",
        "text": "Macarons in the original 1862 tearoom."
       }
-     ]
+     ],
+     "note": "The hot chocolate is €10.50."
     },
     {
      "time": "5 PM",
@@ -3510,8 +3484,8 @@
    "blocks": [
     {
      "time": "11 AM",
-     "title": "Late breakfast at Café de Flore",
-     "text": "Omelettes and hot chocolate in Saint-Germain, open every day of the year.",
+     "title": "Croissants at Café de Flore",
+     "text": "The famous Saint-Germain café, open every day of the year. Keep it to coffee and a croissant.",
      "stops": [
       "par-flore"
      ],
@@ -3521,7 +3495,8 @@
        "id": "par-deuxmagots",
        "text": "The rival café next door."
       }
-     ]
+     ],
+     "note": "A croissant is €4 and an espresso is €5.50. A hot chocolate is €10.50."
     },
     {
      "time": "12:30 PM",
@@ -3552,7 +3527,7 @@
      "time": "2:30 PM",
      "title": "Charcuterie and gelato in Saint-Germain",
      "text": "Share cured ham, sausage, and cheese with wine at the tiny standing counter of L'Avant Comptoir, then get gelato at Grom.",
-     "note": "No reservations. L'Avant Comptoir is listed open every day, but check on Jan 1. Grom's opening is unconfirmed.",
+     "note": "Share one board and a glass each. No reservations. L'Avant Comptoir is listed open every day, but check on Jan 1. Grom's opening is unconfirmed.",
      "stops": [
       "par-avantcomptoir",
       "par-grom"
@@ -3573,7 +3548,7 @@
      "time": "4 PM",
      "title": "The Eiffel Tower at sunset",
      "text": "It sparkles for five minutes at the top of every hour after dark.",
-     "note": "Going up is optional. Book the summit online.",
+     "note": "Free from the ground. Going up is optional: stairs to the 2nd floor are €14.80, or €7.40 for ages 12–24. Open until 10:45 PM tonight.",
      "stops": [
       "par-eiffel"
      ],
@@ -3607,7 +3582,7 @@
      "time": "7:30 PM",
      "title": "Dinner at Le Relais de l'Entrecôte",
      "text": "One dish only: steak with a secret green sauce and endless frites.",
-     "note": "No reservations, so get there early.",
+     "note": "Tonight is the nice dinner. No reservations, so get there early.",
      "stops": [
       "par-entrecote"
      ],
@@ -3637,7 +3612,7 @@
      "time": "9 AM",
      "title": "A long morning at the Louvre",
      "text": "Mona Lisa, Winged Victory, and Venus de Milo first, then the Napoleon III apartments.",
-     "note": "Timed ticket required, about €32.",
+     "note": "€32 each for non-EU visitors. Booking is required Dec 19 to Jan 4.",
      "stops": [
       "par-louvre"
      ],
@@ -3645,13 +3620,18 @@
     },
     {
      "time": "1:30 PM",
-     "title": "Lunch at Café Marly under the Louvre arcades",
+     "title": "Picnic in the Palais-Royal garden",
      "stops": [
-      "par-marly"
+      "par-palaisroyal"
      ],
      "mode": "walking",
-     "text": "A covered terrace facing the glass pyramid.",
-     "note": "Reserve and ask for the terrace."
+     "text": "Buy sandwiches at a bakery and eat them under the arcades and striped columns, five minutes from the Louvre.",
+     "nearby": [
+      {
+       "id": "par-marly",
+       "text": "Lunch facing the glass pyramid. About €90–110 for two."
+      }
+     ]
     },
     {
      "time": "3 PM",
@@ -3723,13 +3703,13 @@
      ],
      "mode": "transit",
      "text": "Beef cheek or duck confit in a 1906 Art Nouveau dining room.",
-     "note": "Reserve online."
+     "note": "Reserve online. The set Menu 1900 is €44 each, so order à la carte to spend less."
     },
     {
      "time": "10 PM",
      "title": "Swing jazz at Le Caveau de la Huchette",
      "text": "Live swing jazz and dancing in a medieval cellar, a 10-minute walk.",
-     "note": "Open until about 4 AM. Cover charge at the door.",
+     "note": "€15 at the door on weekends, or €10 under 25. Open until about 4 AM.",
      "stops": [
       "par-caveau"
      ],
@@ -3753,7 +3733,7 @@
    "date": "Jan 3",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Versailles on its free Sunday, skating under glass, and a gilded last dinner.",
+   "tagline": "Versailles on its free Sunday, a market lunch, skating under glass, and a cheap bouillon dinner.",
    "blocks": [
     {
      "time": "9 AM",
@@ -3766,10 +3746,6 @@
      "mode": "transit",
      "nearby": [
       {
-       "id": "par-marchenotredame",
-       "text": "Market halls in town, open until 2 PM Sundays."
-      },
-      {
        "id": "par-angelinaversailles",
        "text": "Chestnut pastry and hot chocolate inside the palace."
       }
@@ -3777,13 +3753,19 @@
     },
     {
      "time": "1 PM",
-     "title": "Lunch at Ore",
-     "text": "Alain Ducasse's café inside the palace.",
-     "note": "Reserve.",
+     "title": "Lunch at the Marché Notre-Dame",
+     "text": "Cheese, bread, and roast chicken from the market halls in Versailles town, a 10-minute walk from the palace.",
+     "note": "Open until 2 PM on Sundays, so go by 1 PM.",
      "stops": [
-      "par-ore"
+      "par-marchenotredame"
      ],
-     "mode": "walking"
+     "mode": "walking",
+     "nearby": [
+      {
+       "id": "par-ore",
+       "text": "Alain Ducasse's café inside the palace. Lunch is €90."
+      }
+     ]
     },
     {
      "time": "2:30 PM",
@@ -3813,17 +3795,17 @@
     },
     {
      "time": "8 PM",
-     "title": "Dinner at Le Train Bleu",
+     "title": "Dinner at Bouillon Pigalle",
      "stops": [
-      "par-trainbleu"
+      "par-bouillonpigalle"
      ],
      "mode": "transit",
-     "text": "A gilded 1900 dining room above Gare de Lyon.",
-     "note": "Reserve. Home is a short taxi.",
+     "text": "Classic French dishes at low prices in a lively canteen.",
+     "note": "Starters from €2.50 and mains from €8.90. No reservations.",
      "nearby": [
       {
-       "id": "par-bouillonpigalle",
-       "text": "A cheap, cheerful canteen open every day."
+       "id": "par-trainbleu",
+       "text": "A gilded 1900 dining room above Gare de Lyon. About €155–190 for two."
       }
      ]
     }
@@ -4856,11 +4838,11 @@
    "note": "Optional."
   },
   {
-   "name": "Chez Janou",
+   "name": "Breizh Café Le Marais",
    "when": "Wed Dec 30, 8 PM",
    "booked": false,
-   "cost": "About €95",
-   "url": "https://www.chezjanou.com/"
+   "cost": "",
+   "url": "https://en.breizhcafe.com/le-marais"
   },
   {
    "name": "Villa Marquise, New Year's Eve dinner",
@@ -4886,13 +4868,6 @@
    "url": "https://www.louvre.fr/en"
   },
   {
-   "name": "Café Marly",
-   "when": "Sat Jan 2, 1:30 PM",
-   "booked": false,
-   "cost": "About €90–110",
-   "url": "https://www.google.com/maps/search/?api=1&query=Le+Cafe+Marly+Paris"
-  },
-  {
    "name": "Versailles free first-Sunday slot",
    "when": "Sun Jan 3, 9 AM",
    "booked": false,
@@ -4900,26 +4875,12 @@
    "url": "https://en.chateauversailles.fr/"
   },
   {
-   "name": "Ore at Versailles",
-   "when": "Sun Jan 3, 1 PM",
-   "booked": false,
-   "cost": "About €100–120",
-   "url": "https://www.ducasse-chateauversailles.com/en"
-  },
-  {
    "name": "Grand Palais ice rink",
    "when": "Sun Jan 3, 5:30 PM",
    "booked": false,
    "cost": "€64",
-   "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/56582-the-grand-palais-giant-ice-rink-returns-for-christmas-2026-ticket-sales-kick-off",
+   "url": "https://legrandpalaisdeglace.fr/billetterie/",
    "note": "The 2–7 PM session, skates included."
-  },
-  {
-   "name": "Le Train Bleu",
-   "when": "Sun Jan 3, 8 PM",
-   "booked": false,
-   "cost": "About €155–190",
-   "url": "https://www.le-train-bleu.com/en/"
   },
   {
    "name": "Nonstop flights, Paris to Florence",
@@ -5007,7 +4968,7 @@
  "practical": [
   {
    "title": "Paris",
-   "text": "The hotel is at Porte d'Ivry. Métro line 7 reaches the center in about 25 minutes. Many places close Jan 1."
+   "text": "The hotel is at Porte d'Ivry. Métro line 7 reaches the center in about 25 minutes. Many places close Jan 1. Budget: about $100 a day for two outside the bookings. A Métro ticket is €2.55, or €12.30 for a day pass. Monoprix sells wine from about €4 a bottle for picnics."
   },
   {
    "title": "Florence",
