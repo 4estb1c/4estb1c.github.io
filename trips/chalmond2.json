@@ -101,35 +101,6 @@
    ]
   },
   {
-   "id": "par-chezjanou",
-   "name": "Chez Janou",
-   "lat": 48.8564,
-   "lng": 2.3669,
-   "city": "Paris",
-   "source": "https://www.chezjanou.com/",
-   "mapQuery": "Chez Janou, 2 Rue Roger Verlomme",
-   "photoQuery": "Place des Vosges arcades",
-   "photoExclude": [
-    "Chelles",
-    "escalier",
-    "porte"
-   ],
-   "photoFiles": [
-    "File:P1140395 Paris IV place des Vosges arcades Est rwk.JPG"
-   ]
-  },
-  {
-   "id": "par-robertlouise",
-   "name": "Robert et Louise",
-   "lat": 48.85972,
-   "lng": 2.3599,
-   "city": "Paris",
-   "source": "https://www.robertetlouise.com/",
-   "mapQuery": "Robert et Louise, 64 Rue Vieille du Temple",
-   "photoQuery": "Rue Vieille-du-Temple Paris",
-   "photoFiles": []
-  },
-  {
    "id": "par-louvre",
    "name": "Musée du Louvre",
    "lat": 48.86061,
@@ -436,42 +407,6 @@
    ]
   },
   {
-   "id": "par-paulbert",
-   "name": "Bistrot Paul Bert",
-   "lat": 48.85213,
-   "lng": 2.38418,
-   "city": "Paris",
-   "mapQuery": "Bistrot Paul Bert, 18 Rue Paul Bert",
-   "photoQuery": "Rue Paul-Bert Paris",
-   "photoFiles": []
-  },
-  {
-   "id": "par-servan",
-   "name": "Le Servan",
-   "lat": 48.8584,
-   "lng": 2.3811,
-   "city": "Paris",
-   "source": "https://www.leservan.com/",
-   "mapQuery": "Le Servan, 32 Rue Saint-Maur",
-   "photoQuery": "Rue Saint-Maur Paris",
-   "photoExclude": [
-    "Bistro_(",
-    "Vallotton"
-   ],
-   "photoFiles": []
-  },
-  {
-   "id": "par-littlereddoor",
-   "name": "Little Red Door",
-   "lat": 48.86338,
-   "lng": 2.3628,
-   "city": "Paris",
-   "source": "https://www.lrdparis.com/",
-   "mapQuery": "Little Red Door, 60 Rue Charlot",
-   "photoQuery": "Rue Charlot Paris",
-   "photoFiles": []
-  },
-  {
    "id": "par-candelaria",
    "name": "Candelaria",
    "lat": 48.86296,
@@ -502,19 +437,6 @@
    ]
   },
   {
-   "id": "par-ore",
-   "name": "Ore, Ducasse au Château de Versailles",
-   "lat": 48.8046,
-   "lng": 2.1219,
-   "city": "Versailles",
-   "source": "https://www.ducasse-chateauversailles.com/en",
-   "mapQuery": "Ore Ducasse au Château de Versailles",
-   "photoQuery": "Pavillon Dufour Versailles",
-   "photoFiles": [
-    "File:Pavillon Dufour at the Château de Versailles.jpg"
-   ]
-  },
-  {
    "id": "par-trianon",
    "name": "The Queen's Hamlet",
    "lat": 48.81585,
@@ -540,20 +462,6 @@
    "photoFiles": [
     "File:Reel and Brand - September 2021 - Sarah Stierch 05.jpg",
     "File:Steak frites at The Bar at MacArthur Place in Sonoma - Sarah Stierch.jpg"
-   ]
-  },
-  {
-   "id": "par-procope",
-   "name": "Le Procope",
-   "lat": 48.85301,
-   "lng": 2.33882,
-   "city": "Paris",
-   "source": "https://www.procope.com/",
-   "mapQuery": "Le Procope, 13 Rue de l'Ancienne Comédie",
-   "photoQuery": "Café Procope",
-   "photoFiles": [
-    "File:Le Procope 1, Paris 2010.jpg",
-    "File:Paris, France. Restaurant LE PROCOPE. (PA00088496).jpg"
    ]
   },
   {
@@ -1276,17 +1184,6 @@
    ]
   },
   {
-   "id": "rom-felice",
-   "name": "Felice a Testaccio",
-   "lat": 41.8789,
-   "lng": 12.475,
-   "city": "Rome",
-   "source": "https://www.feliceatestaccio.com/",
-   "mapQuery": "Felice a Testaccio, Via Mastro Giorgio 29",
-   "photoQuery": "Testaccio Roma",
-   "photoFiles": []
-  },
-  {
    "id": "par-bonnie",
    "name": "Bonnie at SO/ Paris",
    "lat": 48.849983,
@@ -1305,17 +1202,6 @@
    "mapQuery": "Le Mary Celeste, 1 Rue Commines",
    "photoQuery": "Rue Commines Paris",
    "source": "https://www.timeout.com/paris/en/bars-pubs/le-mary-celeste",
-   "photoFiles": []
-  },
-  {
-   "id": "par-moonshiner",
-   "name": "Moonshiner",
-   "lat": 48.855639,
-   "lng": 2.371203,
-   "city": "Paris",
-   "mapQuery": "Moonshiner, 5 Rue Sedaine",
-   "photoQuery": "Rue Sedaine Paris",
-   "source": "https://www.visitparisregion.com/en/moonshiner",
    "photoFiles": []
   },
   {
@@ -1474,16 +1360,6 @@
    "source": "https://sebastiengaudard.com/en/the-tuileries-tea-room-pastry-shop"
   },
   {
-   "id": "par-victoires",
-   "name": "Bistrot Victoires",
-   "lat": 48.865559,
-   "lng": 2.340281,
-   "city": "Paris",
-   "mapQuery": "Bistrot Victoires, 6 Rue de la Vrillière",
-   "photoQuery": "Place des Victoires Paris",
-   "source": "https://timeout.com/paris/en/restaurants/bistrot-victoires"
-  },
-  {
    "id": "par-samaritaine",
    "name": "La Samaritaine",
    "lat": 48.859206,
@@ -1516,16 +1392,6 @@
    "mapQuery": "Ladurée, 16 Rue Royale",
    "photoQuery": "Ladurée rue Royale",
    "source": "https://www.sortiraparis.com/lieux/3881-laduree-royale"
-  },
-  {
-   "id": "par-clubbarriere",
-   "name": "Club Barrière Paris",
-   "lat": 48.871972,
-   "lng": 2.301836,
-   "city": "Paris",
-   "mapQuery": "Club Barrière Paris, 104 Avenue des Champs-Élysées",
-   "photoQuery": "Avenue des Champs-Élysées night",
-   "source": "https://parisjetaime.com/eng/culture/club-barriere-paris-p4885"
   },
   {
    "id": "par-alexandre3",
@@ -1713,16 +1579,6 @@
    ]
   },
   {
-   "id": "par-provinces",
-   "name": "Boucherie Les Provinces",
-   "lat": 48.84935,
-   "lng": 2.378527,
-   "city": "Paris",
-   "mapQuery": "Boucherie Les Provinces, 20 Rue d'Aligre",
-   "photoQuery": "Marché d'Aligre Paris",
-   "source": "https://parisbymouth.com/boucherie-les-provinces/"
-  },
-  {
    "id": "par-syndicat",
    "name": "Le Syndicat",
    "lat": 48.871792,
@@ -1731,26 +1587,6 @@
    "mapQuery": "Le Syndicat, 51 Rue du Faubourg Saint-Denis",
    "photoQuery": "Rue du Faubourg Saint-Denis Paris",
    "source": "https://www.visitparisregion.com/en/le-syndicat"
-  },
-  {
-   "id": "flo-scuolacuoio",
-   "name": "Scuola del Cuoio",
-   "lat": 43.7686,
-   "lng": 11.2627,
-   "city": "Florence",
-   "mapQuery": "Scuola del Cuoio, Via di San Giuseppe 5r",
-   "photoQuery": "Scuola del Cuoio Firenze Santa Croce",
-   "source": "https://scuoladelcuoio.it/"
-  },
-  {
-   "id": "flo-benheart",
-   "name": "Benheart",
-   "lat": 43.77163,
-   "lng": 11.2554,
-   "city": "Florence",
-   "mapQuery": "Benheart, Via dei Calzaiuoli 78r",
-   "photoQuery": "Via dei Calzaiuoli Firenze",
-   "source": "https://www.benheart.it/pages/boutiques"
   },
   {
    "id": "flo-madova",
@@ -2066,16 +1902,6 @@
    "mapQuery": "Trattoria Mario, Via Rosina 2r",
    "photoQuery": "Trattoria Mario Firenze",
    "source": "https://mesprestiges.com/en/firenze/places/trattoria-mario"
-  },
-  {
-   "id": "flo-zaza",
-   "name": "Trattoria Zà Zà",
-   "lat": 43.77647,
-   "lng": 11.25448,
-   "city": "Florence",
-   "mapQuery": "Trattoria Zà Zà, Piazza del Mercato Centrale 26r",
-   "photoQuery": "Piazza del Mercato Centrale Firenze",
-   "source": "https://trattoriazaza.it/en/"
   },
   {
    "id": "flo-regina",
@@ -2738,16 +2564,6 @@
    "photoQuery": "Tuileries Christmas market"
   },
   {
-   "id": "par-marly",
-   "name": "Café Marly",
-   "lat": 48.861643,
-   "lng": 2.33593,
-   "city": "Paris",
-   "mapQuery": "Le Café Marly, 93 Rue de Rivoli",
-   "photoQuery": "Café Marly",
-   "source": "https://www.cafe-marly.com/en"
-  },
-  {
    "id": "par-epicerie",
    "name": "La Grande Épicerie de Paris",
    "lat": 48.850004,
@@ -2766,16 +2582,6 @@
    "mapQuery": "Grand Palais, Avenue Winston Churchill",
    "source": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/56582-the-grand-palais-giant-ice-rink-returns-for-christmas-2026-ticket-sales-kick-off",
    "photoQuery": "Grand Palais ice rink"
-  },
-  {
-   "id": "par-trainbleu",
-   "name": "Le Train Bleu",
-   "lat": 48.84485,
-   "lng": 2.37352,
-   "city": "Paris",
-   "mapQuery": "Le Train Bleu, Gare de Lyon",
-   "source": "https://www.le-train-bleu.com/en/",
-   "photoQuery": "Le Train Bleu"
   },
   {
    "id": "par-bateaux",
@@ -3087,6 +2893,438 @@
    "city": "Paris",
    "mapQuery": "L'As du Fallafel, 34 Rue des Rosiers",
    "source": "https://rankeat.fr/restaurants/las-du-fallafel-paris-4e"
+  },
+  {
+   "id": "par-miznon",
+   "name": "Miznon",
+   "lat": 48.85716,
+   "lng": 2.358921,
+   "city": "Paris",
+   "mapQuery": "Miznon, 22 Rue des Écouffes, 75004 Paris",
+   "source": "https://www.timeout.com/paris/en/restaurants/miznon"
+  },
+  {
+   "id": "par-finkelsztajn",
+   "name": "Sacha Finkelsztajn",
+   "lat": 48.857663,
+   "lng": 2.358376,
+   "city": "Paris",
+   "mapQuery": "Sacha Finkelsztajn, 27 Rue des Rosiers, 75004 Paris",
+   "source": "https://parisbymouth.com/our-guide-to-paris-sacha-finkelsztajn"
+  },
+  {
+   "id": "par-alexine",
+   "name": "Boulangerie Alexine",
+   "lat": 48.886026,
+   "lng": 2.334621,
+   "city": "Paris",
+   "mapQuery": "Boulangerie Alexine, 40 Rue Lepic, 75018 Paris",
+   "source": "https://parisbymouth.com/boulangerie-alexine"
+  },
+  {
+   "id": "par-hardware",
+   "name": "Hardware Société",
+   "lat": 48.886898,
+   "lng": 2.344532,
+   "city": "Paris",
+   "mapQuery": "Hardware Société, 10 Rue Lamarck, 75018 Paris",
+   "source": "https://parisbymouth.com/hardware-societe/"
+  },
+  {
+   "id": "par-richer",
+   "name": "Richer",
+   "lat": 48.874073,
+   "lng": 2.347688,
+   "city": "Paris",
+   "mapQuery": "Richer, 2 Rue Richer, 75009 Paris",
+   "source": "https://guide.michelin.com/en/ile-de-france/paris/restaurant/richer"
+  },
+  {
+   "id": "par-patesvivantes",
+   "name": "Les Pâtes Vivantes",
+   "lat": 48.874734,
+   "lng": 2.341513,
+   "city": "Paris",
+   "mapQuery": "Les Pâtes Vivantes, 46 Rue du Faubourg Montmartre, 75009 Paris",
+   "source": "https://parisbymouth.com/les-pates-vivantes"
+  },
+  {
+   "id": "par-freddys",
+   "name": "Freddy's",
+   "lat": 48.854174,
+   "lng": 2.336854,
+   "city": "Paris",
+   "mapQuery": "Freddy's, 54 Rue de Seine, 75006 Paris",
+   "source": "https://parisbymouth.com/freddys/"
+  },
+  {
+   "id": "par-bistrotdhenri",
+   "name": "Le Bistrot d'Henri",
+   "lat": 48.852066,
+   "lng": 2.334494,
+   "city": "Paris",
+   "mapQuery": "Le Bistrot d'Henri, 16 Rue Princesse, 75006 Paris",
+   "source": "https://www.petitfute.com/v17231-17301-paris-75006/c1165-restaurants/c4-cuisine-francaise/c1-bistrot-brasserie/20916-le-bistrot-d-henri/tous-les-avis.html"
+  },
+  {
+   "id": "par-lipp",
+   "name": "Brasserie Lipp",
+   "lat": 48.853753,
+   "lng": 2.33241,
+   "city": "Paris",
+   "mapQuery": "Brasserie Lipp, 151 Boulevard Saint-Germain, 75006 Paris",
+   "source": "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/guides/287159-restaurants-open-on-january-1-2026-in-paris-our-top-picks-for-new-year-s-day"
+  },
+  {
+   "id": "par-aki",
+   "name": "Aki Boulangerie",
+   "lat": 48.866098,
+   "lng": 2.335493,
+   "city": "Paris",
+   "mapQuery": "Aki Boulangerie, 16 Rue Sainte-Anne, 75001 Paris",
+   "source": "https://www.sortiraparis.com/en/where-to-eat-in-paris/brunch-cafe-tea-time/articles/174108-aki-boulanger-french-japanese-bakery-and-pastry-store"
+  },
+  {
+   "id": "par-udonjubey",
+   "name": "Udon Jubey",
+   "lat": 48.866442,
+   "lng": 2.335554,
+   "city": "Paris",
+   "mapQuery": "Udon Jubey, 39 Rue Sainte-Anne, 75001 Paris",
+   "source": "https://www.timeout.com/paris/en/restaurants/udon-jubey"
+  },
+  {
+   "id": "par-papilles",
+   "name": "Les Papilles",
+   "lat": 48.844605,
+   "lng": 2.341755,
+   "city": "Paris",
+   "mapQuery": "Les Papilles, 30 Rue Gay-Lussac, 75005 Paris",
+   "source": "https://parisbymouth.com/our-guide-to-paris-les-papilles/"
+  },
+  {
+   "id": "ver-salesgosses",
+   "name": "Les Sales Gosses",
+   "lat": 48.806485,
+   "lng": 2.130881,
+   "city": "Paris",
+   "mapQuery": "Les Sales Gosses, 3 Rue Ducis, 78000 Versailles",
+   "source": "https://en.versailles-tourisme.com/les-sales-gosses.html"
+  },
+  {
+   "id": "ver-boeufmode",
+   "name": "Le Bœuf à la Mode",
+   "lat": 48.806218,
+   "lng": 2.130966,
+   "city": "Paris",
+   "mapQuery": "Le Bœuf à la Mode, 4 Rue au Pain, 78000 Versailles",
+   "source": "https://www.visitparisregion.com/en/le-boeuf-a-la-mode"
+  },
+  {
+   "id": "par-bonneheure",
+   "name": "Bonne Heure",
+   "lat": 48.88232,
+   "lng": 2.333115,
+   "city": "Paris",
+   "mapQuery": "Bonne Heure, 25 Rue de Douai, 75009 Paris",
+   "source": "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/330530-bonne-heure-restaurant-bon-pas-cher-pigalle-grande-terrasse-paris-9"
+  },
+  {
+   "id": "par-buvette",
+   "name": "Buvette",
+   "lat": 48.880481,
+   "lng": 2.337644,
+   "city": "Paris",
+   "mapQuery": "Buvette, 28 Rue Henry Monnier, 75009 Paris",
+   "source": "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/315678-buvette-paris-bistro-style-cuisine-and-cocktails-all-day-long"
+  },
+  {
+   "id": "flo-ino",
+   "name": "'Ino",
+   "lat": 43.76836,
+   "lng": 11.25477,
+   "city": "Florence",
+   "mapQuery": "'Ino, Via dei Georgofili 3r",
+   "source": "https://www.inofirenze.com/"
+  },
+  {
+   "id": "flo-buongustai",
+   "name": "I Buongustai",
+   "lat": 43.77069,
+   "lng": 11.25609,
+   "city": "Florence",
+   "mapQuery": "Osteria I Buongustai, Via dei Cerchi 15r",
+   "source": "https://emikodavies.substack.com/p/where-to-eat-and-stay-in-florence"
+  },
+  {
+   "id": "flo-magazzino",
+   "name": "Osteria Tripperia Il Magazzino",
+   "lat": 43.76723,
+   "lng": 11.25035,
+   "city": "Florence",
+   "mapQuery": "Osteria Tripperia Il Magazzino, Piazza della Passera 2",
+   "source": "https://www.gamberorosso.it/luoghi/locali/trattoria/osteria-tripperia-il-magazzino"
+  },
+  {
+   "id": "flo-marione",
+   "name": "Trattoria Marione",
+   "lat": 43.77173,
+   "lng": 11.25047,
+   "city": "Florence",
+   "mapQuery": "Trattoria Marione, Via della Spada 27r",
+   "source": "https://www.trattoriamarione.it/"
+  },
+  {
+   "id": "flo-cantinetta",
+   "name": "Cantinetta Antinori",
+   "lat": 43.77275,
+   "lng": 11.25131,
+   "city": "Florence",
+   "mapQuery": "Cantinetta Antinori, Piazza degli Antinori 3",
+   "source": "https://www.antinori.it/en/experience/cantinetta-antinori-florence/"
+  },
+  {
+   "id": "flo-verrazzano",
+   "name": "Cantinetta dei Verrazzano",
+   "lat": 43.7709,
+   "lng": 11.25566,
+   "city": "Florence",
+   "mapQuery": "Cantinetta dei Verrazzano, Via dei Tavolini 18r",
+   "source": "https://verrazzano.com/en/?p=66860"
+  },
+  {
+   "id": "flo-gozzi",
+   "name": "Trattoria Sergio Gozzi",
+   "lat": 43.77463,
+   "lng": 11.25455,
+   "city": "Florence",
+   "mapQuery": "Trattoria Sergio Gozzi, Piazza di San Lorenzo 8r",
+   "source": "https://firenzemadeintuscany.com/en/place/trattoria-sergio-gozzi"
+  },
+  {
+   "id": "flo-casadelvino",
+   "name": "Casa del Vino",
+   "lat": 43.77645,
+   "lng": 11.25279,
+   "city": "Florence",
+   "mapQuery": "Casa del Vino, Via dell'Ariento 16r",
+   "source": "https://www.elizabethminchilli.com/?p=6221"
+  },
+  {
+   "id": "flo-ortone",
+   "name": "L'Ortone",
+   "lat": 43.77056,
+   "lng": 11.26747,
+   "city": "Florence",
+   "mapQuery": "L'Ortone, Piazza Lorenzo Ghiberti 87r",
+   "source": "https://guide.michelin.com/en/toscana/firenze/restaurant/l-ortone"
+  },
+  {
+   "id": "flo-pizzaiuolo",
+   "name": "Il Pizzaiuolo",
+   "lat": 43.77112,
+   "lng": 11.26627,
+   "city": "Florence",
+   "mapQuery": "Il Pizzaiuolo, Via dei Macci 113r",
+   "source": "https://www.visitflorence.com/eating-and-drinking-in-florence/il-pizzaiuolo.html"
+  },
+  {
+   "id": "flo-fagioli",
+   "name": "Del Fagioli",
+   "lat": 43.76752,
+   "lng": 11.2597,
+   "city": "Florence",
+   "mapQuery": "Ristorante Del Fagioli, Corso dei Tintori 47r",
+   "source": "https://guide.michelin.com/en/toscana/firenze/restaurant/del-fagioli"
+  },
+  {
+   "id": "flo-bencaffe",
+   "name": "Ben Caffè",
+   "lat": 43.77121,
+   "lng": 11.25714,
+   "city": "Florence",
+   "mapQuery": "Ben Caffè, Via Santa Margherita 2r",
+   "source": "https://europeancoffeetrip.com/cafe/bencaffe-florence/"
+  },
+  {
+   "id": "flo-ditta",
+   "name": "Ditta Artigianale, Via dei Neri",
+   "lat": 43.7686,
+   "lng": 11.25717,
+   "city": "Florence",
+   "mapQuery": "Ditta Artigianale, Via dei Neri 32r",
+   "source": "https://europeancoffeetrip.com/?p=16414"
+  },
+  {
+   "id": "rom-grappolodoro",
+   "name": "Hosteria Grappolo d'Oro",
+   "lat": 41.89629,
+   "lng": 12.47223,
+   "city": "Rome",
+   "mapQuery": "Hosteria Grappolo d'Oro, Piazza della Cancelleria 80",
+   "source": "https://guide.michelin.com/en/lazio/roma/restaurant/hosteria-grappolo-d-oro"
+  },
+  {
+   "id": "rom-supplizio",
+   "name": "Supplizio",
+   "lat": 41.89745,
+   "lng": 12.46789,
+   "city": "Rome",
+   "mapQuery": "Supplizio, Via dei Banchi Vecchi 143",
+   "source": "https://www.supplizioroma.it/"
+  },
+  {
+   "id": "rom-poldogianna",
+   "name": "Poldo e Gianna Osteria",
+   "lat": 41.90219,
+   "lng": 12.4773,
+   "city": "Rome",
+   "mapQuery": "Poldo e Gianna Osteria, Vicolo Rosini 6",
+   "source": "https://guide.michelin.com/en/lazio/roma/restaurant/poldo-e-gianna-osteria"
+  },
+  {
+   "id": "rom-tonino",
+   "name": "Da Tonino",
+   "lat": 41.89916,
+   "lng": 12.46932,
+   "city": "Rome",
+   "mapQuery": "Da Tonino, Via del Governo Vecchio 18",
+   "source": "https://reidsitaly.com/destinations/lazio/rome/dining/da_tonino.html"
+  },
+  {
+   "id": "rom-romane",
+   "name": "Romanè",
+   "lat": 41.90584,
+   "lng": 12.44515,
+   "city": "Rome",
+   "mapQuery": "Romanè, Via Cipro 106",
+   "source": "https://guide.michelin.com/gb/en/lazio/roma/restaurant/romane"
+  },
+  {
+   "id": "rom-panificiobonci",
+   "name": "Panificio Bonci",
+   "lat": 41.91157,
+   "lng": 12.45358,
+   "city": "Rome",
+   "mapQuery": "Panificio Bonci, Via Trionfale 36",
+   "source": "https://katieparla.com/panificio-bonci-in-romes-trionfale-district/"
+  },
+  {
+   "id": "rom-arcangelo",
+   "name": "L'Arcangelo",
+   "lat": 41.90659,
+   "lng": 12.46864,
+   "city": "Rome",
+   "mapQuery": "L'Arcangelo, Via Giuseppe Gioachino Belli 59",
+   "source": "https://guide.michelin.com/hk/en/lazio/roma/restaurant/l-arcangelo"
+  },
+  {
+   "id": "rom-tavernafori",
+   "name": "La Taverna dei Fori Imperiali",
+   "lat": 41.89397,
+   "lng": 12.48838,
+   "city": "Rome",
+   "mapQuery": "La Taverna dei Fori Imperiali, Via della Madonna dei Monti 9",
+   "source": "https://katieparla.com/taverna-dei-fori-imperiali-rome/"
+  },
+  {
+   "id": "rom-valentino",
+   "name": "Trattoria Da Valentino",
+   "lat": 41.8982,
+   "lng": 12.49008,
+   "city": "Rome",
+   "mapQuery": "Trattoria Da Valentino, Via del Boschetto 37",
+   "source": "https://www.romeing.it/best-restaurants-in-rome-monti"
+  },
+  {
+   "id": "rom-ziarosetta",
+   "name": "Zia Rosetta",
+   "lat": 41.89552,
+   "lng": 12.49349,
+   "city": "Rome",
+   "mapQuery": "Zia Rosetta, Via Urbana 54",
+   "source": "https://www.romeing.it/zia-rosetta-roma-panini/"
+  },
+  {
+   "id": "rom-teo",
+   "name": "Trattoria Da Teo",
+   "lat": 41.8885,
+   "lng": 12.47767,
+   "city": "Rome",
+   "mapQuery": "Trattoria Da Teo, Piazza dei Ponziani 7a",
+   "source": "https://www.frommers.com/destinations/rome/restaurants/da-teo"
+  },
+  {
+   "id": "rom-aimarmi",
+   "name": "Pizzeria Ai Marmi (Panattoni)",
+   "lat": 41.88826,
+   "lng": 12.47379,
+   "city": "Rome",
+   "mapQuery": "Pizzeria Ai Marmi, Viale di Trastevere 53",
+   "source": "https://www.fodors.com/world/europe/italy/rome/restaurants/reviews/ai-marmi-42009"
+  },
+  {
+   "id": "rom-trapizzinotrilussa",
+   "name": "Trapizzino Trastevere",
+   "lat": 41.89146,
+   "lng": 12.46991,
+   "city": "Rome",
+   "mapQuery": "Trapizzino, Piazza Trilussa 46",
+   "source": "https://www.trapizzino.it/"
+  },
+  {
+   "id": "flo-atelierclasse",
+   "name": "Atelier Classe",
+   "lat": 43.7688,
+   "lng": 11.2595,
+   "city": "Florence",
+   "mapQuery": "Atelier Classe, Via Torta 16r, Florence",
+   "source": "https://www.atelierclasse.it/"
+  },
+  {
+   "id": "flo-riva",
+   "name": "Riva Firenze",
+   "lat": 43.7713,
+   "lng": 11.2575,
+   "city": "Florence",
+   "mapQuery": "Riva Firenze, Via del Proconsolo 5r, Florence",
+   "source": "https://riva-firenze.com/it/blog/atelier-su-misura-firenze/"
+  },
+  {
+   "id": "par-chapal",
+   "name": "Chapal",
+   "lat": 48.8657,
+   "lng": 2.3234,
+   "city": "Paris",
+   "mapQuery": "Chapal, 244 Rue de Rivoli, 75001 Paris",
+   "source": "https://www.permanentstyle.com/2016/09/chapal-made-to-measure-leather-jacket-paris.html"
+  },
+  {
+   "id": "par-bertrand",
+   "name": "Atelier Bertrand",
+   "lat": 48.8738,
+   "lng": 2.3431,
+   "city": "Paris",
+   "mapQuery": "Atelier Bertrand, 31 Passage Verdeau, 75009 Paris",
+   "source": "https://atelier-bertrand.com/en/pages/fabrication"
+  },
+  {
+   "id": "rom-bocache",
+   "name": "Bocache & Salvucci",
+   "lat": 41.9045,
+   "lng": 12.4855,
+   "city": "Rome",
+   "mapQuery": "Bocache & Salvucci, Via Sistina 46A, Rome",
+   "source": "https://www.permanentstyle.com/?p=85115"
+  },
+  {
+   "id": "rom-puntopelle",
+   "name": "Punto Pelle",
+   "lat": 41.9075,
+   "lng": 12.4794,
+   "city": "Rome",
+   "mapQuery": "Punto Pelle, Via Margutta 45, Rome",
+   "source": "https://www.viamargutta.art/partners/punto-pelle"
   }
  ],
  "days": [
@@ -3145,6 +3383,14 @@
       {
        "id": "par-carettevosges",
        "text": "Tea and pastry under the arcades, if you want to sit down somewhere grand."
+      },
+      {
+       "id": "par-miznon",
+       "text": "Get the lamb kebab pita and share the whole roasted cauliflower. Pitas are €9.50 to €13.50 and the cauliflower is €8 (Time Out), and it serves nonstop from noon on Wednesdays."
+      },
+      {
+       "id": "par-finkelsztajn",
+       "text": "A yellow-fronted Yiddish bakery a few doors down. Ask for the pastrami Big Pletzel warmed and cut in quarters, then a slice of cheesecake. Open Wednesday 10 AM to 7 PM per Paris by Mouth."
       }
      ]
     },
@@ -3245,16 +3491,24 @@
      "mode": "walking",
      "nearby": [
       {
-       "id": "par-chezjanou",
-       "text": "Duck and giant-bowl chocolate mousse. About €95 for two, so save it for a splurge."
-      },
-      {
        "id": "par-bonnie",
        "text": "Rooftop cocktails over the Seine. Cocktails are €15–22."
       },
       {
        "id": "par-syndicat",
        "text": "Loud, clever, fairly cheap cocktails using French spirits."
+      },
+      {
+       "id": "par-cafedesmusees",
+       "text": "A warm corner bistro five minutes away, praised by David Lebovitz and Paris by Mouth. Order from the chalkboard of French classics. Listings show Wednesday dinner from 7 PM, so book."
+      },
+      {
+       "id": "par-maryceleste",
+       "text": "Oysters, a few shared small plates, and a natural wine at the bar. Hours vary by listing, but most show it open every evening from about 6 PM."
+      },
+      {
+       "id": "par-candelaria",
+       "text": "Cheap tacos at the front counter, then a mezcal cocktail in the hidden bar behind it. No reservations. Listed open from 5 PM on weekdays."
       }
      ]
     }
@@ -3280,6 +3534,14 @@
       {
        "id": "par-jetaime",
        "text": "A wall of 'I love you' in 250 languages."
+      },
+      {
+       "id": "par-alexine",
+       "text": "A neighborhood bakery on Rue Lepic with excellent baguettes and viennoiserie. Grab croissants and a quiche to eat on the walk. Open Monday to Saturday from 6:45 AM per Paris by Mouth."
+      },
+      {
+       "id": "par-hardware",
+       "text": "A sit-down Australian brunch below Sacré-Cœur. Order the ricotta hotcakes or the eggs Benedict. A May 2026 listing shows Thursday to Monday from 9:30 AM, and it takes no reservations, so arrive at opening."
       }
      ]
     },
@@ -3319,8 +3581,12 @@
      "note": "Go a little early.",
      "nearby": [
       {
-       "id": "par-victoires",
-       "text": "A cheap, old-school entrecôte bistro."
+       "id": "par-richer",
+       "text": "A relaxed, market-driven bistro in the Michelin Guide, five minutes from Chartier. Order the day's fish or duck. It takes no reservations and Michelin lists it open daily from 8 or 9 AM to midnight."
+      },
+      {
+       "id": "par-patesvivantes",
+       "text": "Noodles pulled by hand in the window, a cheap and filling change from French food. Get the beef noodle soup or the pork confit noodles. Paris by Mouth lists lunch at €10 to €19 and open daily, but Dec 31 hours are unconfirmed."
       }
      ]
     },
@@ -3336,6 +3602,10 @@
      ],
      "mode": "walking",
      "nearby": [
+      {
+       "id": "par-bertrand",
+       "text": "A Paris workshop that cuts each pattern by hand in its own atelier and shows jackets in Passage Verdeau, next to Passage Jouffroy. Its quality stands out for hand-selected hides and hand assembly in Paris. Ready jackets are 990 euros, and made-to-order jackets from 1,470 euros take 4 to 6 weeks. By appointment only, so email ahead."
+      },
       {
        "id": "par-vivienne",
        "text": "A mosaic-floored arcade with old bookshops."
@@ -3378,6 +3648,10 @@
      "mode": "transit",
      "text": "Thick hot chocolate and chestnut pastry in a Belle Époque tearoom.",
      "nearby": [
+      {
+       "id": "par-chapal",
+       "text": "A family maker of flight jackets since 1832, fitted in a Rivoli townhouse showroom over the Tuileries. Its quality stands out because it tans its own hides and one artisan makes each jacket, which Permanent Style praised. Made-to-measure jackets started at 2,900 euros in 2016, and standard pieces take 2 to 8 weeks. By appointment only, so email ahead."
+      },
       {
        "id": "par-gaudard",
        "text": "A quieter tearoom with excellent Paris-Brest."
@@ -3465,10 +3739,6 @@
       {
        "id": "par-pontdesarts",
        "text": "A footbridge with the Louvre lit up on one side."
-      },
-      {
-       "id": "par-clubbarriere",
-       "text": "Blackjack and poker until about 6 AM, 18+ with passport."
       }
      ]
     }
@@ -3494,6 +3764,10 @@
       {
        "id": "par-deuxmagots",
        "text": "The rival café next door."
+      },
+      {
+       "id": "par-mulot",
+       "text": "A croissant and a pain au chocolat to go, often named among the best in Saint-Germain, for much less than the Flore. Normally open Sundays and closed Mondays, but Jan 1 hours are unconfirmed."
       }
      ],
      "note": "A croissant is €4 and an espresso is €5.50. A hot chocolate is €10.50."
@@ -3541,6 +3815,10 @@
       {
        "id": "par-breizhodeon",
        "text": "Salted caramel or yuzu crêpes."
+      },
+      {
+       "id": "par-freddys",
+       "text": "A small, no-booking wine bar with cheap small plates. Get croquettes, the pork, and a Saint-Nectaire with warm bread. Paris by Mouth lists it open daily from 12:30 PM, but Jan 1 is unconfirmed."
       }
      ]
     },
@@ -3589,12 +3867,20 @@
      "mode": "transit",
      "nearby": [
       {
-       "id": "par-procope",
-       "text": "Paris's oldest café, open since 1686."
-      },
-      {
        "id": "par-prescription",
        "text": "A dark, theatrical cocktail bar, open until about 2 AM."
+      },
+      {
+       "id": "par-bistrotdhenri",
+       "text": "A tiny family bistro with a dozen marble tables and classic cooking at modest prices. Finish with the chocolate mousse. Jan 1 hours are unconfirmed, so call +33 1 46 33 51 12."
+      },
+      {
+       "id": "par-lipp",
+       "text": "The old Saint-Germain brasserie across from the Flore. Go for the choucroute or herring with potatoes and a beer. Sortir à Paris listed it open on Jan 1 last year, so it is the safest bet if others are shut."
+      },
+      {
+       "id": "par-freddys",
+       "text": "Small plates and natural wine as a cheap fallback if the steak line is long. Arrive before 7:30 PM, as it takes no bookings. Jan 1 is unconfirmed."
       }
      ]
     }
@@ -3606,7 +3892,7 @@
    "date": "Jan 2",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "The Louvre at opening, Saint-Germain sweets, cards, dinner, and a jazz cellar.",
+   "tagline": "The Louvre at opening, Saint-Germain sweets, dinner, and a jazz cellar.",
    "blocks": [
     {
      "time": "9 AM",
@@ -3628,8 +3914,12 @@
      "text": "Buy sandwiches at a bakery and eat them under the arcades and striped columns, five minutes from the Louvre.",
      "nearby": [
       {
-       "id": "par-marly",
-       "text": "Lunch facing the glass pyramid. About €90–110 for two."
+       "id": "par-aki",
+       "text": "A French-Japanese bakery five minutes from the garden. Take sandwiches, a bento, and a matcha pastry for the picnic. Listed open Saturday 7:30 AM to 8:30 PM."
+      },
+      {
+       "id": "par-udonjubey",
+       "text": "Fresh udon on Little Tokyo's main street, a warm sit-down plan if the garden is too cold. Order a hot udon with tempura. Time Out lists it open Monday to Saturday from 11:30 AM."
       }
      ]
     },
@@ -3686,16 +3976,6 @@
      ]
     },
     {
-     "time": "5:45 PM",
-     "title": "Cards at Club Barrière",
-     "text": "Blackjack, poker, and punto banco, about 20 minutes by taxi.",
-     "note": "18+ with passport. Leave by 7:25 PM for dinner.",
-     "stops": [
-      "par-clubbarriere"
-     ],
-     "mode": "transit"
-    },
-    {
      "time": "8 PM",
      "title": "Dinner at Bouillon Racine",
      "stops": [
@@ -3703,7 +3983,17 @@
      ],
      "mode": "transit",
      "text": "Beef cheek or duck confit in a 1906 Art Nouveau dining room.",
-     "note": "Reserve online. The set Menu 1900 is €44 each, so order à la carte to spend less."
+     "note": "Reserve online. The set Menu 1900 is €44 each, so order à la carte to spend less.",
+     "nearby": [
+      {
+       "id": "par-papilles",
+       "text": "A wine shop and bistro serving one set four-course dinner, with your bottle picked off the shelf. Listings show Saturday dinner from 6:30 PM. It is about a 9-minute walk, so book ahead."
+      },
+      {
+       "id": "par-breizhodeon",
+       "text": "A cheaper dinner of buckwheat galettes and cider, three minutes away. Saturday hours are unconfirmed, and it repeats the Dec 30 Breizh dinner."
+      }
+     ]
     },
     {
      "time": "10 PM",
@@ -3762,8 +4052,12 @@
      "mode": "walking",
      "nearby": [
       {
-       "id": "par-ore",
-       "text": "Alain Ducasse's café inside the palace. Lunch is €90."
+       "id": "ver-salesgosses",
+       "text": "A lively bistro on the market square, recommended by Yonder, if you want a warm seat. Order the cordon bleu. The Versailles tourist office lists Sunday 9 AM to 4 PM."
+      },
+      {
+       "id": "ver-boeufmode",
+       "text": "A 1930s-style bistro on the market square for a proper sit-down lunch. Order the beef dish of the day. The tourist listings show it open daily from 9 AM, but Sunday hours are unconfirmed."
       }
      ]
     },
@@ -3804,8 +4098,12 @@
      "note": "Starters from €2.50 and mains from €8.90. No reservations.",
      "nearby": [
       {
-       "id": "par-trainbleu",
-       "text": "A gilded 1900 dining room above Gare de Lyon. About €155–190 for two."
+       "id": "par-bonneheure",
+       "text": "A cheap, busy corner canteen four minutes away. Share the trout gravlax at €8 and the burger with Comté at €18, with natural wine from €6 a glass (Sortir à Paris). Listed open daily until 2 AM."
+      },
+      {
+       "id": "par-buvette",
+       "text": "A small, candlelit French bistro from New York chef Jody Williams. Share the croque monsieur, the coq au vin, and the chocolate mousse. Its own site lists Sunday 10 AM to 11 PM."
       }
      ]
     }
@@ -3877,6 +4175,18 @@
       {
        "id": "flo-percheno",
        "text": "Pistachio gelato from a shop open since 1939."
+      },
+      {
+       "id": "flo-ino",
+       "text": "Panini built to order from top Italian cheeses and cured meats, by the Uffizi. Open daily 12 to 3 PM per its site, so arrive by 2:30."
+      },
+      {
+       "id": "flo-buongustai",
+       "text": "A tiny, cheap lunch osteria Emiko Davies recommends, with pasta and Tuscan home cooking. Listed as Mon to Sat lunch until 3:30 PM, possibly cash only. Hours unconfirmed."
+      },
+      {
+       "id": "flo-magazzino",
+       "text": "A relaxed sit-down osteria over the bridge, praised by Gambero Rosso for tripe and lampredotto dishes plus Tuscan pasta. Listed as open daily 12 to 3 PM, so go straight there."
       }
      ]
     },
@@ -3913,6 +4223,18 @@
       {
        "id": "flo-bucamario",
        "text": "Bistecca in a cellar trattoria since 1886."
+      },
+      {
+       "id": "flo-marione",
+       "text": "A busy, cheap family trattoria for ribollita, pici cacio e pepe, and peposo. Lunch and dinner listed from 7 PM, but its weekly closing day is hours unconfirmed."
+      },
+      {
+       "id": "flo-santobevitore",
+       "text": "Candlelit modern Tuscan cooking and a big natural wine list, in Michelin's trattoria picks. Michelin lists Monday dinner from 7:30 PM. Book ahead."
+      },
+      {
+       "id": "flo-cantinetta",
+       "text": "The Antinori family's dining room in their palazzo, with a weekly Tuscan menu and their own wines by the glass. Listed Mon to Sat with dinner from 7 PM. Book."
       }
      ]
     },
@@ -3944,7 +4266,7 @@
    "date": "Jan 5",
    "year": "2027",
    "hotel": "flo-essence",
-   "tagline": "Bomboloni, the dome climb, the market, a leather school, and dinner at Cibrèo.",
+   "tagline": "Bomboloni, the dome climb, the market, handmade leather jackets, and dinner at Cibrèo.",
    "blocks": [
     {
      "time": "9:30 AM",
@@ -3953,7 +4275,21 @@
      "stops": [
       "flo-cucciolo"
      ],
-     "mode": "walking"
+     "mode": "walking",
+     "nearby": [
+      {
+       "id": "flo-verrazzano",
+       "text": "A Chianti estate's bakery bar. Get a cappuccino with a warm focaccia or schiacciata from the wood oven. Opens 8 AM Mon to Sat."
+      },
+      {
+       "id": "flo-gilli",
+       "text": "Sit down in the 1733 café for a cappuccino and a cornetto at a table. Opens about 8 AM daily."
+      },
+      {
+       "id": "flo-scudieri",
+       "text": "Stand at the bar for coffee and a budino di riso facing the Baptistery. Hours unconfirmed."
+      }
+     ]
     },
     {
      "time": "10:30 AM",
@@ -4001,16 +4337,20 @@
        "text": "Shared-table family lunch. No bookings, cash only, closed Sundays."
       },
       {
-       "id": "flo-zaza",
-       "text": "Ribollita or wild boar pappardelle on the market square."
-      },
-      {
        "id": "flo-magichapel",
        "text": "A tiny chapel covered in frescoes of the Three Kings. Closed Wednesdays."
       },
       {
        "id": "flo-regina",
        "text": "A modern steakhouse. Book ahead."
+      },
+      {
+       "id": "flo-gozzi",
+       "text": "A family trattoria by the market, lunch only, Mon to Sat. Order ribollita or pici and the bollito or roast of the day."
+      },
+      {
+       "id": "flo-casadelvino",
+       "text": "A standing wine bar facing the market, for a glass of Chianti and small panini or crostini. Roughly 9:30 AM to 7 PM, Mon to Sat, but hours unconfirmed."
       }
      ]
     },
@@ -4063,17 +4403,17 @@
     },
     {
      "time": "5 PM",
-     "title": "The Scuola del Cuoio leather school",
-     "text": "Watch artisans cut and stitch behind Santa Croce.",
-     "note": "Closes around 6 PM. Ask about January sales and shipping.",
+     "title": "Handmade leather jackets near Santa Croce",
      "stops": [
-      "flo-scuolacuoio"
+      "flo-atelierclasse"
      ],
      "mode": "walking",
+     "text": "A small atelier where designer Mirko Michele and two tailors hand cut and sew leather jackets and coats on site, made to your measurements. Its quality stands out because each piece is cut and sewn in house for one customer, and Florence's tourism office confirms over 20 years of on-site production. No price found on a page, and a fitted jacket likely ships after you leave.",
+     "note": "Hours are unconfirmed, so call ahead.",
      "nearby": [
       {
-       "id": "flo-benheart",
-       "text": "Italian leather jackets, made to order in about a week."
+       "id": "flo-riva",
+       "text": "A third-generation workshop that cuts full-grain hides, some vegetable tanned in Tuscany, with a toile fitting before the final jacket. Its quality stands out for first-choice full-grain hides and a toile fitting, but only its own site describes it. Men's made-to-measure jackets start at 3,200 euros and take about 10 weeks, and ready pieces are sold walk-in."
       }
      ]
     },
@@ -4088,8 +4428,16 @@
      "mode": "walking",
      "nearby": [
       {
-       "id": "flo-santobevitore",
-       "text": "Candlelit modern Tuscan food and wine."
+       "id": "flo-ortone",
+       "text": "A Michelin-listed modern trattoria two minutes away, known for squab and fresh pasta such as agnolotti, with a regional wine list. Michelin lists dinner daily from 7 PM. Book."
+      },
+      {
+       "id": "flo-pizzaiuolo",
+       "text": "Small, busy Neapolitan pizzeria across the street from Cibrèo, the fallback if the Cibrèo line is long. Closed Sundays, dinner from 7:30 PM. Phone to book."
+      },
+      {
+       "id": "flo-fagioli",
+       "text": "A classic family trattoria about eight minutes away for ribollita, pappa al pomodoro, and bistecca. Michelin lists it Mon to Fri, dinner from 7:30 PM. Book."
       }
      ]
     },
@@ -4140,6 +4488,14 @@
       {
        "id": "flo-gelateriadeineri",
        "text": "Chili chocolate or ricotta and fig gelato."
+      },
+      {
+       "id": "flo-bencaffe",
+       "text": "A tiny specialty coffee bar near Casa di Dante, in Gambero Rosso's breakfast picks. Listed as 7:30 AM to 6 PM, closed Tuesdays, but holiday hours unconfirmed."
+      },
+      {
+       "id": "flo-ditta",
+       "text": "A sit-down café three minutes from the Uffizi for a flat white and a pastry. Listings give 7:30 or 8 AM opening, so holiday hours are unconfirmed."
       }
      ]
     },
@@ -4153,8 +4509,16 @@
      "mode": "walking",
      "nearby": [
       {
-       "id": "flo-mercato",
-       "text": "Pasta, pizza, and wine counters upstairs."
+       "id": "flo-ino",
+       "text": "A calmer, better panino than Antico Vinaio, two minutes away. Open daily 12 to 3 PM per its site, holiday hours unconfirmed."
+      },
+      {
+       "id": "flo-fagioli",
+       "text": "Sit down for ribollita, pasta with ragù, and crostini at a family trattoria a few minutes east. Michelin lists Wednesday lunch from 12:30 PM, but Epiphany hours are unconfirmed."
+      },
+      {
+       "id": "flo-buongustai",
+       "text": "Cheap, homey pasta and soups for lunch, four minutes north. Listed Mon to Sat lunch, but Epiphany hours are unconfirmed."
       }
      ]
     },
@@ -4240,6 +4604,18 @@
       {
        "id": "flo-latini",
        "text": "Bistecca at loud shared tables. Closed Mondays."
+      },
+      {
+       "id": "flo-marione",
+       "text": "A cheap, lively trattoria two minutes away for ribollita, pici, and a cheaper bistecca. Dinner from 7 PM, but Epiphany hours are unconfirmed."
+      },
+      {
+       "id": "flo-cantinetta",
+       "text": "Next door to Buca Lapi in the Antinori palazzo, for a quieter Tuscan dinner with the family's wines. Listed Mon to Sat, but Epiphany hours are unconfirmed."
+      },
+      {
+       "id": "flo-bucamario",
+       "text": "Bistecca for two in an 1886 cellar, three minutes away. Its site lists Mon to Sat dinner from 7 PM. Epiphany hours unconfirmed."
       }
      ]
     },
@@ -4345,6 +4721,14 @@
       {
        "id": "rom-tartarughe",
        "text": "A little turtle fountain on the way to the Ghetto."
+      },
+      {
+       "id": "rom-grappolodoro",
+       "text": "A relaxed Michelin-listed trattoria four minutes away, open Thursday lunch. Order the cacio e pepe, carbonara, or amatriciana, or the four-course Percorso Romano for just over €30."
+      },
+      {
+       "id": "rom-supplizio",
+       "text": "Arcangelo Dandini's fry shop, about 8 minutes' walk. Supplì in classic, cacio e pepe, carbonara, or amatriciana are €3 each, open Monday to Saturday from noon."
       }
      ]
     },
@@ -4397,6 +4781,10 @@
      "mode": "walking",
      "nearby": [
       {
+       "id": "rom-bocache",
+       "text": "A Roman bespoke house that makes made-to-measure deerskin and leather blousons, with bespoke tailoring in the back of the shop. Its quality stands out for hand-stitched seams and edges, and Permanent Style called its clothing the absolute finest. Made-to-measure blousons start at 3,500 euros."
+      },
+      {
        "id": "rom-giolitti",
        "text": "Rome's classic gelateria since 1900."
       },
@@ -4441,6 +4829,10 @@
      "mode": "walking",
      "nearby": [
       {
+       "id": "rom-puntopelle",
+       "text": "A four-generation family shop where you design a jacket with the owners and Roman artisans make it to your size. Its quality stands out for the family's own choice of hides and Rome-made work, though no menswear critic has reviewed it. No price found on a page."
+      },
+      {
        "id": "rom-pompi",
        "text": "Boxed tiramisù, classic or strawberry."
       },
@@ -4478,6 +4870,14 @@
       {
        "id": "rom-culdesac",
        "text": "A long wine list with cheese and salumi."
+      },
+      {
+       "id": "rom-poldogianna",
+       "text": "A Michelin-listed Roman osteria by Parliament, 5 minutes' walk, closed only Mondays. Romeing singles out the carbonara, and Michelin says to book ahead."
+      },
+      {
+       "id": "rom-tonino",
+       "text": "An old family trattoria with no sign, about 8 minutes' walk. Get the carbonara, cacio e pepe, or coda alla vaccinara. Closed Sundays, other hours unconfirmed."
       }
      ]
     },
@@ -4567,6 +4967,14 @@
       {
        "id": "rom-trionfale",
        "text": "Rome's largest covered market, mornings Monday to Saturday."
+      },
+      {
+       "id": "rom-romane",
+       "text": "Stefano Callegari's Michelin-listed trattoria, 3 minutes from Pizzarium and open daily from noon. Order the carbonara or amatriciana, then saltimbocca or carciofi."
+      },
+      {
+       "id": "rom-panificiobonci",
+       "text": "Bonci's bakery, about 10 minutes' walk, for a sandwich or the roast chicken Katie Parla rates highly. Friday hours unconfirmed, listed as 8:45 AM to 8:30 PM."
       }
      ],
      "note": "Standing room only."
@@ -4629,6 +5037,14 @@
       {
        "id": "rom-emeralds",
        "text": "A salon-style bar for Sazeracs and martinis."
+      },
+      {
+       "id": "rom-arcangelo",
+       "text": "Arcangelo Dandini's Roman restaurant, about 8 minutes' walk, open Monday to Saturday for dinner. Start with the supplì, then the amatriciana or carbonara. Book ahead."
+      },
+      {
+       "id": "rom-pastasciutta",
+       "text": "Fresh pasta made to order, 4 minutes away and open daily until 10 PM with no bookings. Get the cacio e pepe or amatriciana."
       }
      ]
     }
@@ -4642,6 +5058,25 @@
    "hotel": "rom-santivo",
    "tagline": "Ancient Rome, lunch in Monti, the Aventine keyhole, and a night in Trastevere.",
    "blocks": [
+    {
+     "time": "8 AM",
+     "title": "Cornetto and cappuccino by the Pantheon",
+     "stops": [
+      "rom-tazzadoro"
+     ],
+     "mode": "walking",
+     "text": "Three minutes from Sant'Ivo and open from 7 AM Monday to Saturday, early enough for the 8 AM Vatican slot. Stand at the bar for a cappuccino and the orange-scented cornetto.",
+     "nearby": [
+      {
+       "id": "rom-rosciolicaffe",
+       "text": "About 7 minutes' walk and open from 7 AM on weekdays. Cornetti and maritozzi with a cappuccino at the standing bar."
+      },
+      {
+       "id": "rom-santeustachio",
+       "text": "One minute from Sant'Ivo, but it opens at 7:30 AM, which is tight before the Vatican. Better for a cappuccino and cornetto on Jan 9."
+      }
+     ]
+    },
     {
      "time": "9 AM",
      "title": "Colosseum",
@@ -4685,6 +5120,18 @@
       {
        "id": "rom-regoli",
        "text": "A top maritozzo, 10 minutes east. Closed Tuesdays."
+      },
+      {
+       "id": "rom-tavernafori",
+       "text": "A family trattoria 4 minutes away that Katie Parla recommends, closed only Tuesdays. Ask for the specials, or get the cacio e pepe or carbonara. Reserve."
+      },
+      {
+       "id": "rom-valentino",
+       "text": "An old-fashioned cheap trattoria 4 minutes away, open Saturday lunch. Order the grilled scamorza and a plate of pasta with the house wine."
+      },
+      {
+       "id": "rom-ziarosetta",
+       "text": "Stuffed rosetta rolls, 3 minutes away and open from 11 AM on Saturdays. Order a few mini sandwiches for a quick lunch."
       }
      ]
     },
@@ -4748,8 +5195,16 @@
        "text": "A busy aperitivo bar."
       },
       {
-       "id": "rom-felice",
-       "text": "Cacio e pepe tossed at the table. Reserve."
+       "id": "rom-teo",
+       "text": "A family trattoria a minute from Da Enzo, open Monday to Saturday. Order the carbonara, cacio e pepe, or saltimbocca, with mains at €9 to €16 per Frommer's."
+      },
+      {
+       "id": "rom-aimarmi",
+       "text": "A loud, cheap Roman pizzeria with marble tables, 4 minutes away, open evenings and closed Wednesdays. Get thin pizza and supplì."
+      },
+      {
+       "id": "rom-trapizzinotrilussa",
+       "text": "Pizza pockets filled with Roman stews, about 10 minutes' walk, open daily until about midnight. Try the chicken cacciatora and supplì."
       }
      ]
     },
