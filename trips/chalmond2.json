@@ -3239,6 +3239,23 @@
    "city": "florence",
    "mapQuery": "Stefano Bemer, Florence",
    "source": "https://stefanobemer.com/collections/sneakers"
+  },
+  {
+   "id": "par-fika",
+   "name": "FIKA",
+   "lat": 48.858236,
+   "lng": 2.36229,
+   "city": "Paris",
+   "mapQuery": "FIKA, 11 Rue Payenne, 75003 Paris"
+  },
+  {
+   "id": "par-affaren",
+   "name": "Affären",
+   "lat": 48.88655,
+   "lng": 2.313415,
+   "city": "Paris",
+   "mapQuery": "Swedish Food Affären, 80 Rue de Saussure, 75017 Paris",
+   "source": "https://www.facebook.com/lepiceriefinesuedoise"
   }
  ],
  "days": [
@@ -3306,6 +3323,10 @@
      "mode": "walking",
      "text": "Stroll the red-brick arcades and the carved stone courtyard next door.",
      "nearby": [
+      {
+       "id": "par-fika",
+       "text": "A Swedish café with tables in a quiet courtyard. Get a cinnamon roll and coffee, or the meatballs. Google lists it open Wednesday 8:30 AM to 7 PM. Expect a line at busy times."
+      },
       {
        "id": "par-carnavalet",
        "text": "Free Paris history museum two blocks away. Last entry about 5:15 PM."
@@ -3526,6 +3547,10 @@
      ],
      "mode": "walking",
      "nearby": [
+      {
+       "id": "par-affaren",
+       "text": "A tiny Swedish deli and café with kanelbullar and shelves of Swedish groceries. Take Métro 14 one stop from Saint-Lazare to Pont Cardinet, then walk a few minutes. Google lists it open Thursday 11 AM to 6:30 PM, but Dec 31 hours are unconfirmed."
+      },
       {
        "id": "par-grolet",
        "text": "Cédric Grolet's flower-shaped pastries and viennoiserie. Open Wednesday to Sunday, 9 AM to 6 PM. Expect a line, and popular items sell out by afternoon."
