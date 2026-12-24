@@ -5458,31 +5458,6 @@
       }
     ]
   },
-  "rom-santivo": {
-    "photos": [
-      {
-        "src": "images/galleries/rom-santivo/1.jpg",
-        "alt": "Representative photo: Sant'Ivo alla Sapienza, the church around the corner from the apartment",
-        "source": "https://commons.wikimedia.org/wiki/File:Sant%27Ivo_alla_Sapienza_(Rome)_-_Dome.jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/3/39/Sant%27Ivo_alla_Sapienza_%28Rome%29_-_Dome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Architas · CC BY-SA 4.0"
-      },
-      {
-        "src": "images/galleries/rom-santivo/2.jpg",
-        "alt": "Representative photo: Sant'Ivo alla Sapienza, the church around the corner from the apartment",
-        "source": "https://commons.wikimedia.org/wiki/File:Sant%27Ivo_alla_Sapienza_6.jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Sant%27Ivo_alla_Sapienza_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Hugo DK · CC BY-SA 4.0"
-      },
-      {
-        "src": "images/galleries/rom-santivo/3.jpg",
-        "alt": "Representative photo: Sant'Ivo alla Sapienza, the church around the corner from the apartment",
-        "source": "https://commons.wikimedia.org/wiki/File:Sant%27Ivo_alla_Sapienza_-Rome.jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/4/44/Sant%27Ivo_alla_Sapienza_-Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Paris Orlando · CC BY-SA 4.0"
-      }
-    ]
-  },
   "par-uneglace": {
     "photos": [
       {
@@ -6102,6 +6077,174 @@
         "source": "https://commons.wikimedia.org/wiki/File:Dal_giardino_degli_aranci_-_tutta_roma.JPG",
         "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Dal_giardino_degli_aranci_-_tutta_roma.JPG/960px-Dal_giardino_degli_aranci_-_tutta_roma.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "credit": "user:Lalupa · Public domain"
+      }
+    ]
+  },
+  "rom-paganica": {
+    "photos": [
+      {
+        "src": "images/galleries/rom-paganica/1.jpg",
+        "alt": "Representative photo: Via delle Botteghe Oscure, around the corner from Dimore Paganica",
+        "source": "https://commons.wikimedia.org/wiki/File:Via_delle_Botteghe_Oscure_-_panoramio.jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Via_delle_Botteghe_Oscure_-_panoramio.jpg/960px-Via_delle_Botteghe_Oscure_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Mister No · CC BY 3.0"
+      },
+      {
+        "src": "images/galleries/rom-paganica/2.jpg",
+        "alt": "Representative photo: old palazzo walls near Dimore Paganica",
+        "source": "https://commons.wikimedia.org/wiki/File:Pigna-s_Angelo_-_Torre_e_palazzo_Mattei_Caetani_00930.JPG",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Pigna-s_Angelo_-_Torre_e_palazzo_Mattei_Caetani_00930.JPG/960px-Pigna-s_Angelo_-_Torre_e_palazzo_Mattei_Caetani_00930.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Lalupa · CC BY-SA 3.0"
+      }
+    ]
+  },
+  "par-placevendme": {
+    "photos": [
+      {
+        "src": "images/galleries/par-placevendme/1.jpg",
+        "alt": "Place Vendôme and its column",
+        "source": "https://commons.wikimedia.org/wiki/File:Place_Vend%C3%B4me_(Paris),_2006_(01).jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Place_Vend%C3%B4me_%28Paris%29%2C_2006_%2801%29.jpg/960px-Place_Vend%C3%B4me_%28Paris%29%2C_2006_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Bahnfrend · CC BY-SA 4.0"
+      },
+      {
+        "src": "images/galleries/par-placevendme/2.jpg",
+        "alt": "The sculpted base of the Vendôme column",
+        "source": "https://commons.wikimedia.org/wiki/File:Vieilles_voitures_place_Vend%C3%B4me_02.jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Vieilles_voitures_place_Vend%C3%B4me_02.jpg/960px-Vieilles_voitures_place_Vend%C3%B4me_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Remi Mathis · CC BY-SA 4.0"
+      },
+      {
+        "src": "images/galleries/par-placevendme/3.jpg",
+        "alt": "The bronze column against the sky",
+        "source": "https://commons.wikimedia.org/wiki/File:Place-Vendome-Paris.jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Place-Vendome-Paris.jpg/960px-Place-Vendome-Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "acediscovery · CC BY 4.0"
+      }
+    ]
+  },
+  "par-richer": {
+    "photos": [
+      {
+        "src": "images/galleries/par-richer/1.jpg",
+        "alt": "Representative photo: cured salmon at a bistro",
+        "source": "https://www.flickr.com/photos/10559879@N00/2312446398",
+        "image_source": "https://live.staticflickr.com/3234/2312446398_275b1339fe_b.jpg",
+        "credit": "avlxyz · CC BY-SA 2.0"
+      },
+      {
+        "src": "images/galleries/par-richer/2.jpg",
+        "alt": "Representative photo: a bistro main with vegetables and sauce",
+        "source": "https://www.flickr.com/photos/10559879@N00/4733248266",
+        "image_source": "https://live.staticflickr.com/1212/4733248266_fd0541a1a8_b.jpg",
+        "credit": "avlxyz · CC BY-SA 2.0"
+      },
+      {
+        "src": "images/galleries/par-richer/3.jpg",
+        "alt": "Representative photo: a plate of clams with herbs",
+        "source": "https://www.flickr.com/photos/10559879@N00/2461258704",
+        "image_source": "https://live.staticflickr.com/2062/2461258704_03d5d227ef_b.jpg",
+        "credit": "avlxyz · CC BY-SA 2.0"
+      }
+    ]
+  },
+  "rom-poldogianna": {
+    "photos": [
+      {
+        "src": "images/galleries/rom-poldogianna/1.jpg",
+        "alt": "Representative photo: rigatoni carbonara",
+        "source": "https://www.flickr.com/photos/15216811@N06/8758580404",
+        "image_source": "https://live.staticflickr.com/7396/8758580404_10c9f2c0e2_b.jpg",
+        "credit": "Nicola since 1972 · CC BY 2.0"
+      },
+      {
+        "src": "images/galleries/rom-poldogianna/2.jpg",
+        "alt": "Representative photo: bucatini all'amatriciana",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=10571668",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bucatini_%28amatriciana_rossa%29.jpg",
+        "credit": "stu_spivack · CC BY-SA 2.0"
+      },
+      {
+        "src": "images/galleries/rom-poldogianna/3.jpg",
+        "alt": "Representative photo: spaghetti carbonara",
+        "source": "https://www.flickr.com/photos/54549113@N00/7759314718",
+        "image_source": "https://live.staticflickr.com/8445/7759314718_c3420b181b_b.jpg",
+        "credit": "Haydn Blackey · CC BY-SA 2.0"
+      }
+    ]
+  },
+  "rom-aimarmi": {
+    "photos": [
+      {
+        "src": "images/galleries/rom-aimarmi/1.jpg",
+        "alt": "Representative photo: a margherita pizza",
+        "source": "https://commons.wikimedia.org/wiki/File:Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Eq_it-na_pizza-margherita_sep2005_sml.jpg/960px-Eq_it-na_pizza-margherita_sep2005_sml.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Valerio Capello at English Wikipedia · CC BY-SA 3.0"
+      },
+      {
+        "src": "images/galleries/rom-aimarmi/2.jpg",
+        "alt": "Representative photo: two fried supplì",
+        "source": "https://commons.wikimedia.org/wiki/File:Suppl%C3%AC_al_telefono.jpg",
+        "image_source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Suppl%C3%AC_al_telefono.jpg/960px-Suppl%C3%AC_al_telefono.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "Krista · CC BY 2.0"
+      },
+      {
+        "src": "images/galleries/rom-aimarmi/3.jpg",
+        "alt": "Representative photo: pizza on a checked tablecloth",
+        "source": "https://commons.wikimedia.org/wiki/File:Napoli_-Pizza_Neapoli-_2009_by-RaBoe.jpg",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Napoli_-Pizza_Neapoli-_2009_by-RaBoe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Ra Boe · CC BY-SA 3.0"
+      }
+    ]
+  },
+  "rom-trapizzinotrilussa": {
+    "photos": [
+      {
+        "src": "images/galleries/rom-trapizzinotrilussa/1.jpg",
+        "alt": "Representative photo: a filled trapizzino",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=29034796",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Trapizzino_-_Pollo_alla_Cacciatora.jpg",
+        "credit": "Diego Zitelli · CC BY 3.0"
+      },
+      {
+        "src": "images/galleries/rom-trapizzinotrilussa/2.jpg",
+        "alt": "Representative photo: a stuffed pizza bianca",
+        "source": "https://www.flickr.com/photos/91873384@N04/42905721154",
+        "image_source": "https://live.staticflickr.com/840/42905721154_e60908c085_b.jpg",
+        "credit": "dalecruse · CC BY 2.0"
+      },
+      {
+        "src": "images/galleries/rom-trapizzinotrilussa/3.jpg",
+        "alt": "A Trapizzino stall",
+        "source": "https://www.flickr.com/photos/29788083@N06/27582018724",
+        "image_source": "https://live.staticflickr.com/7677/27582018724_a879222cec_b.jpg",
+        "credit": "SecondoMe76 · CC BY-NC-SA 2.0"
+      }
+    ]
+  },
+  "rom-grappolodoro": {
+    "photos": [
+      {
+        "src": "images/galleries/rom-grappolodoro/1.jpg",
+        "alt": "Representative photo: cacio e pepe",
+        "source": "https://www.flickr.com/photos/87069632@N00/3277062463",
+        "image_source": "https://live.staticflickr.com/3353/3277062463_451fb52848_b.jpg",
+        "credit": "MadGrin · CC BY-NC-SA 2.0"
+      },
+      {
+        "src": "images/galleries/rom-grappolodoro/2.jpg",
+        "alt": "Representative photo: saltimbocca alla romana",
+        "source": "https://www.flickr.com/photos/23178876@N03/13952870607",
+        "image_source": "https://live.staticflickr.com/2916/13952870607_7718c05ecc_b.jpg",
+        "credit": "cyclonebill · CC BY-SA 2.0"
+      },
+      {
+        "src": "images/galleries/rom-grappolodoro/3.jpg",
+        "alt": "Representative photo: a forkful of amatriciana",
+        "source": "https://www.flickr.com/photos/13444646@N08/16467495225",
+        "image_source": "https://live.staticflickr.com/7348/16467495225_e657e3b623.jpg",
+        "credit": "gdruckman · CC BY-NC 2.0"
       }
     ]
   }
