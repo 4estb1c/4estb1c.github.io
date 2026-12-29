@@ -3651,69 +3651,26 @@
   },
   {
    "id": "jan1",
-   "label": "Fri · Festive New Year's Day in Paris",
+   "label": "Fri · Woods, Wine & Cheese & Night DJ Skating",
    "date": "Jan 1",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Stay in festive Paris: sleep in, hit the Saint-Germain Christmas market and an open mansion museum, afternoon ice skating under the Grand Palais dome, wine and cheese, and steak frites.",
+   "tagline": "Break out of the city on New Year's Day: sleep in, hike the sandstone boulders of Fontainebleau Forest, come back for Saint-Germain wine and cheese, and skate at the 8:30 PM Grand Palais DJ session.",
    "blocks": [
     {
      "time": "10:30 AM",
-     "title": "Café de Flore & Saint-Germain Christmas Market",
-     "text": "Sleep in after NYE, then grab coffee and a croissant on Boulevard Saint-Germain and stroll the small, outdoorsy Saint-Germain-des-Prés Christmas Market (wooden chalets and vin chaud, open Jan 1).",
+     "title": "Excursion 1: Fontainebleau Boulder Forest Hike",
+     "text": "Sleep in after NYE, then catch a 10:30 AM Transilien R train from Gare de Lyon to Fontainebleau-Avon (40 minutes, about €5). Hike out among the surreal giant sandstone boulder formations of Fontainebleau Forest and stroll Napoleon's palace gardens in crisp New Year's Day air.",
+     "note": "The boulder forest and palace grounds are free and open on Jan 1 (palace interior is closed Jan 1). Pack snacks and water since town shops are mostly closed.",
      "stops": [
-      "par-flore",
-      "par-stgermainxmas"
-     ],
-     "mode": "transit",
-     "nearby": [
-      {
-       "id": "par-deuxmagots",
-       "text": "The rival café next door."
-      },
-      {
-       "id": "par-mulot",
-       "text": "A croissant and a pain au chocolat to go, for much less than the Flore. Known for its tarts and breads. Listed open 6:45 AM to 8 PM and closed Wednesdays, but Jan 1 hours are unconfirmed."
-      }
-     ],
-     "note": "A croissant is €4 and an espresso is €5.50. A hot chocolate is €10.50. Croissants are not served all day, so come in the morning. Jan 1 hours are unconfirmed."
-    },
-    {
-     "time": "12 PM",
-     "title": "Musée Jacquemart-André (Open Jan 1)",
-     "text": "Confirmed open on New Year's Day (10 AM to 6 PM): a gilded 19th-century private mansion museum packed with Renaissance art and a dramatic double staircase, just a 12-minute walk from the Grand Palais ice rink.",
-     "note": "About €18/pp. Open Jan 1.",
-     "stops": [
-      "par-jacquemartandre"
-     ],
-     "nearby": [
-      {
-       "id": "par-museemontmartre",
-       "text": "Renoir's studio and gardens in Montmartre, also open Jan 1 from 11 AM."
-      }
+      "par-fontainebleau"
      ],
      "mode": "transit"
     },
     {
-     "time": "2:30 PM",
-     "title": "Ice skating under the Grand Palais glass roof",
-     "stops": [
-      "par-grandpalais"
-     ],
-     "mode": "transit",
-     "text": "Skate under the restored glass dome of the Grand Palais during the afternoon 2 to 7 PM session. Sold online only (€32 each with skates).",
-     "note": "The 2 to 7 PM session is €32 each with skates, sold online only. Arriving at 5:30 PM leaves 90 minutes, so leave Versailles earlier if you can.",
-     "nearby": [
-      {
-       "id": "par-ladureechamps",
-       "text": "Macarons to take away or a pastry to sit with."
-      }
-     ]
-    },
-    {
-     "time": "5:30 PM",
-     "title": "Wine & Cheese Crawl in Saint-Germain",
-     "text": "Settle in for a proper New Year's Day wine and cheese session: share cured ham, sausage, and cheese with glasses of wine at the tiny standing counter of L'Avant Comptoir, then bounce around the corner to Freddy's for natural wine and small plates, plus gelato at Grom.",
+     "time": "4:30 PM",
+     "title": "Wine & Cheese in Saint-Germain",
+     "text": "Back in Paris for a proper New Year's Day wine and cheese session: share cured ham, sausage, and cheese with glasses of wine at the tiny standing counter of L'Avant Comptoir, then bounce around the corner to Freddy's for natural wine and small plates, plus gelato at Grom.",
      "note": "Share one board and a glass each. No reservations. L'Avant Comptoir lists daily hours of noon to 11 PM, but check on Jan 1. Grom's listing says it opens on Jan 1.",
      "stops": [
       "par-avantcomptoir",
@@ -3736,7 +3693,7 @@
      ]
     },
     {
-     "time": "7:45 PM",
+     "time": "6:30 PM",
      "title": "Dinner at Le Relais de l'Entrecôte",
      "text": "One set dish only: a walnut salad, then steak with a secret sauce and thin house fries.",
      "note": "It takes no reservations, so get there early. The site lists holiday dinner from 6:30 PM.",
@@ -3762,113 +3719,29 @@
        "text": "Small plates and natural wine as a cheap fallback if the steak line is long. Arrive before 7:30 PM, as it takes no bookings. Jan 1 is unconfirmed."
       }
      ]
+    },
+    {
+     "time": "8:30 PM",
+     "title": "Grand Palais des Glaces Night DJ Ice Skating",
+     "stops": [
+      "par-grandpalais"
+     ],
+     "mode": "transit",
+     "text": "Skate under the illuminated glass dome of the Grand Palais during the 8 PM to 2 AM nocturnal DJ session with light shows and music.",
+     "note": "Book the night DJ session online ahead (about €36 each with skates).",
+     "nearby": [
+      {
+       "id": "par-ladureechamps",
+       "text": "Macarons to take away or a pastry to sit with."
+      }
+     ]
     }
    ]
   },
   {
    "id": "jan2",
-   "label": "Sat · Fontainebleau Palace, Boulder Forest & Marais",
+   "label": "Sat · Louvre, Notre-Dame, Chapel Climbing & Darts",
    "date": "Jan 2",
-   "year": "2027",
-   "hotel": "par-lodgein",
-   "tagline": "Excursion 1 right after New Year's Day: regional train to Napoleon's palace and sandstone boulder forest, back in Paris for Marais falafel, Place des Vosges, and Bouillon Pigalle.",
-   "blocks": [
-    {
-     "time": "9 AM",
-     "title": "Excursion 1: Fontainebleau Palace & Boulder Forest",
-     "text": "A real train expedition out of Paris (replaces Versailles): take the Transilien R train from Gare de Lyon to Fontainebleau-Avon (40 minutes, about €5). Tour Napoleon's massive royal palace (€14/pp on Saturday, fewer crowds than free Sunday), then hike out into the surreal giant sandstone boulder formations of Fontainebleau Forest.",
-     "note": "€14/pp on Saturday Jan 2. Book timed palace entry online.",
-     "stops": [
-      "par-fontainebleau"
-     ],
-     "mode": "transit"
-    },
-    {
-     "time": "4:30 PM",
-     "title": "Falafel on the Rue des Rosiers",
-     "stops": [
-      "par-asdufallafel"
-     ],
-     "mode": "transit",
-     "text": "A late lunch of L'As du Fallafel's stuffed pita, eaten on the walk to the Place des Vosges.",
-     "note": "The falafel special is €10.",
-     "nearby": [
-      {
-       "id": "par-carettevosges",
-       "text": "Tea and pastry under the arcades, if you want to sit down somewhere grand."
-      },
-      {
-       "id": "par-miznon",
-       "text": "Get the lamb kebab pita and share the whole roasted cauliflower. Pitas are €9.50 to €13.50 and the cauliflower is €8 (Time Out), and it serves nonstop from noon on Wednesdays."
-      },
-      {
-       "id": "par-finkelsztajn",
-       "text": "A yellow-fronted Yiddish bakery a few doors down. Ask for the pastrami Big Pletzel warmed and cut in quarters, then a slice of cheesecake. Open Wednesday 10 AM to 7 PM per Paris by Mouth."
-      }
-     ]
-    },
-    {
-     "time": "5:30 PM",
-     "title": "Place des Vosges and the Hôtel de Sully",
-     "stops": [
-      "par-placevosges",
-      "par-sully"
-     ],
-     "mode": "walking",
-     "text": "Stroll the red-brick arcades and the carved stone courtyard next door.",
-     "nearby": [
-      {
-       "id": "par-fika",
-       "text": "A Swedish café with tables in a quiet courtyard. Get a cinnamon roll and coffee, or the meatballs. Google lists it open Wednesday 8:30 AM to 7 PM. Expect a line at busy times."
-      },
-      {
-       "id": "par-carnavalet",
-       "text": "Free Paris history museum two blocks away. Last entry about 5:15 PM."
-      },
-      {
-       "id": "par-merci",
-       "text": "A design and homeware store with a used-book café."
-      },
-      {
-       "id": "par-meert",
-       "text": "Thin waffles filled with vanilla cream. Listed closed Mondays."
-      },
-      {
-       "id": "par-popelini",
-       "text": "Tiny cream puffs in flavors like pistachio, vanilla, and salted butter caramel. Listed Tuesday to Sunday."
-      },
-      {
-       "id": "par-breizh",
-       "text": "Sweet crêpes with salted butter caramel, plus buckwheat galettes and cider."
-      }
-     ]
-    },
-    {
-     "time": "7:45 PM",
-     "title": "Dinner at Bouillon Pigalle",
-     "stops": [
-      "par-bouillonpigalle"
-     ],
-     "mode": "transit",
-     "text": "Classic French dishes at low prices in a lively canteen.",
-     "note": "Starters from €2.70 and mains from €8.90. Book a table online to skip the long line.",
-     "nearby": [
-      {
-       "id": "par-bonneheure",
-       "text": "A cheap, busy corner bistro four minutes away. The menu changes daily, and evenings bring small plates with natural wine from €6 a glass (Sortir à Paris). Listed open daily until 2 AM."
-      },
-      {
-       "id": "par-buvette",
-       "text": "A small French bistro, the Paris sister of Jody Williams' New York Buvette. Share the croque monsieur and the duck parmentier. Listed open Sunday 10 AM to 11 PM."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "jan3",
-   "label": "Sun · Louvre, Notre-Dame, Chapel Climbing & Darts",
-   "date": "Jan 3",
    "year": "2027",
    "hotel": "par-lodgein",
    "tagline": "Central Paris big hits plus active escalation: the Louvre at opening, sweet walk to the islands and Notre-Dame, chapel rock climbing, 3Bis darts, Bouillon Racine, and a jazz cellar.",
@@ -3979,25 +3852,85 @@
    ]
   },
   {
-   "id": "jan4",
-   "label": "Mon · Vincennes Fortress & Last Day in Paris",
-   "date": "Jan 4",
+   "id": "jan3",
+   "label": "Sun · Vincennes Fortress, Sainte-Chapelle & Marais",
+   "date": "Jan 3",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Excursion 2 plus a classic final afternoon: far-east medieval fortress keep and Bois de Vincennes hike, then Sainte-Chapelle, Galerie Vivienne, Stohrer, and farewell dinner in the Marais.",
+   "tagline": "Excursion 2 plus a packed Paris finale: far-east medieval fortress keep (free first Sunday) and Bois de Vincennes hike, back for Marais falafel, Sainte-Chapelle, Galerie Vivienne, and Bouillon Pigalle.",
    "blocks": [
     {
      "time": "10 AM",
      "title": "Excursion 2: Château de Vincennes & Bois de Vincennes",
-     "text": "Ride Métro line 1 all the way to the very end of the line on the eastern edge of Paris. Go inside Europe's tallest 14th-century moated medieval fortress keep and Sainte-Chapelle de Vincennes (open Mondays), then hike out into the Bois de Vincennes forest and lakes.",
-     "note": "About €13/pp. Opens at 10 AM.",
+     "text": "Ride Métro line 1 all the way to the very end of the line on the eastern edge of Paris. Go inside Europe's tallest 14th-century moated medieval fortress keep and Sainte-Chapelle de Vincennes (free on the first Sunday of the month), then hike out into the Bois de Vincennes forest and lakes.",
+     "note": "Free entry inside the fortress keep on the first Sunday of the month (Jan 3). Opens at 10 AM.",
      "stops": [
       "par-vincennes"
      ],
      "mode": "transit"
     },
     {
-     "time": "1:30 PM",
+     "time": "1:45 PM",
+     "title": "Falafel on the Rue des Rosiers",
+     "stops": [
+      "par-asdufallafel"
+     ],
+     "mode": "transit",
+     "text": "A late lunch of L'As du Fallafel's stuffed pita, eaten on the walk to the Place des Vosges.",
+     "note": "The falafel special is €10.",
+     "nearby": [
+      {
+       "id": "par-carettevosges",
+       "text": "Tea and pastry under the arcades, if you want to sit down somewhere grand."
+      },
+      {
+       "id": "par-miznon",
+       "text": "Get the lamb kebab pita and share the whole roasted cauliflower. Pitas are €9.50 to €13.50 and the cauliflower is €8 (Time Out), and it serves nonstop from noon on Wednesdays."
+      },
+      {
+       "id": "par-finkelsztajn",
+       "text": "A yellow-fronted Yiddish bakery a few doors down. Ask for the pastrami Big Pletzel warmed and cut in quarters, then a slice of cheesecake. Open Wednesday 10 AM to 7 PM per Paris by Mouth."
+      }
+     ]
+    },
+    {
+     "time": "2:45 PM",
+     "title": "Place des Vosges and the Hôtel de Sully",
+     "stops": [
+      "par-placevosges",
+      "par-sully"
+     ],
+     "mode": "walking",
+     "text": "Stroll the red-brick arcades and the carved stone courtyard next door.",
+     "nearby": [
+      {
+       "id": "par-fika",
+       "text": "A Swedish café with tables in a quiet courtyard. Get a cinnamon roll and coffee, or the meatballs. Google lists it open Wednesday 8:30 AM to 7 PM. Expect a line at busy times."
+      },
+      {
+       "id": "par-carnavalet",
+       "text": "Free Paris history museum two blocks away. Last entry about 5:15 PM."
+      },
+      {
+       "id": "par-merci",
+       "text": "A design and homeware store with a used-book café."
+      },
+      {
+       "id": "par-meert",
+       "text": "Thin waffles filled with vanilla cream. Listed closed Mondays."
+      },
+      {
+       "id": "par-popelini",
+       "text": "Tiny cream puffs in flavors like pistachio, vanilla, and salted butter caramel. Listed Tuesday to Sunday."
+      },
+      {
+       "id": "par-breizh",
+       "text": "Sweet crêpes with salted butter caramel, plus buckwheat galettes and cider."
+      }
+     ]
+    },
+    {
+     "time": "4 PM",
      "title": "Sainte-Chapelle",
      "text": "Floor-to-ceiling 13th-century stained glass, brightest in morning light.",
      "note": "Book a timed slot online.",
@@ -4007,17 +3940,7 @@
      "mode": "transit"
     },
     {
-     "time": "2:45 PM",
-     "title": "Lunch at Richer",
-     "text": "A relaxed Michelin Guide bistro. Order the day's fish or duck.",
-     "note": "No reservations. Listed open daily.",
-     "stops": [
-      "par-richer"
-     ],
-     "mode": "transit"
-    },
-    {
-     "time": "4 PM",
+     "time": "5:15 PM",
      "title": "Galerie Vivienne and Stohrer",
      "text": "A mosaic-floored arcade, then a baba au rhum at the oldest pâtisserie in Paris.",
      "note": "Monday hours are unconfirmed.",
@@ -4028,14 +3951,43 @@
      "mode": "walking"
     },
     {
-     "time": "7:30 PM",
-     "title": "Dinner at Le Café des Musées",
-     "text": "A warm corner bistro in the Marais. Order the boeuf bourguignon.",
-     "note": "Book ahead, then pack for the morning flight.",
+     "time": "7:45 PM",
+     "title": "Dinner at Bouillon Pigalle",
      "stops": [
-      "par-cafedesmusees"
+      "par-bouillonpigalle"
      ],
-     "mode": "transit"
+     "mode": "transit",
+     "text": "Classic French dishes at low prices in a lively canteen.",
+     "note": "Starters from €2.70 and mains from €8.90. Book a table online to skip the long line.",
+     "nearby": [
+      {
+       "id": "par-bonneheure",
+       "text": "A cheap, busy corner bistro four minutes away. The menu changes daily, and evenings bring small plates with natural wine from €6 a glass (Sortir à Paris). Listed open daily until 2 AM."
+      },
+      {
+       "id": "par-buvette",
+       "text": "A small French bistro, the Paris sister of Jody Williams' New York Buvette. Share the croque monsieur and the duck parmentier. Listed open Sunday 10 AM to 11 PM."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jan4",
+   "label": "Mon · Unplanned Buffer Day",
+   "date": "Jan 4",
+   "year": "2027",
+   "hotel": "par-lodgein",
+   "tagline": "Assume Monday is unavailable for major plans. Everything important is packed into Wed Dec 30 through Sun Jan 3.",
+   "blocks": [
+    {
+     "time": "All day",
+     "title": "Buffer / travel prep day",
+     "text": "No major activities scheduled here so you do not miss anything if Monday is unavailable. Pack for the Tuesday morning flight to Florence.",
+     "stops": [
+      "par-lodgein"
+     ],
+     "mode": "walking"
     }
    ]
   },
@@ -5298,7 +5250,7 @@
   },
   {
    "name": "Notre-Dame entry slot",
-   "when": "Sun Jan 3, 1 PM",
+   "when": "Sat Jan 2, 1 PM",
    "booked": false,
    "cost": "Free",
    "url": "https://www.notredamedeparis.fr/en/",
@@ -5347,38 +5299,38 @@
   {
    "name": "3Bis Darts or Quiz Room (Bercy Village)",
    "url": "https://www.le3bis.com/",
-   "when": "Sun Jan 3, 5 PM",
+   "when": "Sat Jan 2, 5 PM",
    "booked": false,
    "cost": "About €30",
    "note": "Direct 15-min ride on Métro 14 from Saint-Lazare. Book a lane online."
   },
   {
-   "name": "Fontainebleau Palace timed slot",
-   "when": "Sat Jan 2, 10 AM",
+   "name": "Château de Vincennes free first-Sunday slot",
+   "url": "https://www.chateau-de-vincennes.fr/en",
+   "when": "Sun Jan 3, 10 AM",
    "booked": false,
-   "cost": "€28",
-   "url": "https://www.chateaudefontainebleau.fr/en/",
-   "note": "€14 each on Saturday. 40-min Transilien R train from Gare de Lyon."
+   "cost": "Free",
+   "note": "Free entry inside Europe's tallest medieval keep on the first Sunday of the month."
   },
   {
-   "name": "Grand Palais ice rink",
-   "when": "Fri Jan 1, 2 to 7 PM session",
+   "name": "Grand Palais ice rink (Night DJ session)",
+   "when": "Fri Jan 1, 8 PM to 2 AM session",
    "booked": false,
-   "cost": "€64",
+   "cost": "€72",
    "url": "https://legrandpalaisdeglace.fr/billetterie/",
-   "note": "Afternoon session, 2 to 7 PM. €32 each with skates. Sold online only."
+   "note": "Nocturnal DJ skating under the lit glass roof. Sold online only."
   },
   {
    "name": "Louvre",
    "url": "https://www.ticketlouvre.fr/",
-   "when": "Sun Jan 3, 9 AM",
+   "when": "Sat Jan 2, 9 AM",
    "booked": false,
    "cost": "€64",
    "note": "A timed reservation is required Dec 19 to Jan 4. Book the 9 AM slot now. Non-EU price is €32 each."
   },
   {
    "name": "Sainte-Chapelle entry slot",
-   "when": "Mon Jan 4, 1:30 PM",
+   "when": "Sun Jan 3, 4 PM",
    "booked": false,
    "cost": "",
    "url": "https://www.sainte-chapelle.fr/en"
