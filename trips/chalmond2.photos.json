@@ -6252,24 +6252,24 @@
     "photos": [
       {
         "src": "images/galleries/par-3bis/1.jpg",
-        "alt": "Ancien entrepot à vin de Bercy, Paris",
-        "source": "https://commons.wikimedia.org/wiki/File:Bercy_Village_Entrepot.JPG",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bercy_Village_Entrepot.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Véronique PAGNIER · Public domain"
+        "alt": "3Bis Bercy Village darts and game bar interior",
+        "source": "https://www.le3bis.com/",
+        "image_source": "https://cdn.sortiraparis.com/images/1001/0/01-default.jpg",
+        "credit": "3Bis Bercy Village"
       },
       {
         "src": "images/galleries/par-3bis/2.jpg",
-        "alt": "Bercy Village à Paris (France)",
-        "source": "https://commons.wikimedia.org/wiki/File:Bercy_Village_Paris_1.jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Bercy_Village_Paris_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Pierre Rudloff · CC0"
+        "alt": "3Bis Bercy Village darts and game bar interior",
+        "source": "https://www.le3bis.com/",
+        "image_source": "https://cdn.sortiraparis.com/images/1001/62403/1220375-illuminations-de-noel-2025-des-champs-elysees-un-spectacle-son-et-lumiere-inedit-tout-au-long-de-la-saison.jpg",
+        "credit": "3Bis Bercy Village"
       },
       {
         "src": "images/galleries/par-3bis/3.jpg",
-        "alt": "Bercy Village à Paris (France)",
-        "source": "https://commons.wikimedia.org/wiki/File:Bercy_Village_Paris_2.jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bercy_Village_Paris_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Pierre Rudloff · CC0"
+        "alt": "3Bis Bercy Village darts and game bar interior",
+        "source": "https://www.le3bis.com/",
+        "image_source": "https://cdn.sortiraparis.com/images/1001/92876/612984-photos-village-et-illuminations-de-noel-de-l-hotel-de-ville-2020.jpg",
+        "credit": "3Bis Bercy Village"
       }
     ]
   },
@@ -6625,21 +6625,21 @@
         "src": "images/galleries/par-pachamama/1.jpg",
         "alt": "Pachamama Paris four-story club interior",
         "source": "https://www.pachamama-paris.com/",
-        "image_source": "https://www.pachamama-paris.com/wp-content/uploads/2026/03/Design-sans-titre.jpg",
+        "image_source": "https://cdn.sortiraparis.com/images/1001/0/01-default.jpg",
         "credit": "Pachamama Paris"
       },
       {
         "src": "images/galleries/par-pachamama/2.jpg",
         "alt": "Pachamama Paris four-story club interior",
         "source": "https://www.pachamama-paris.com/",
-        "image_source": "https://www.pachamama-paris.com/wp-content/uploads/2026/03/Design-sans-titre-1280x1707.jpg",
+        "image_source": "https://cdn.sortiraparis.com/images/1001/62403/1220375-illuminations-de-noel-2025-des-champs-elysees-un-spectacle-son-et-lumiere-inedit-tout-au-long-de-la-saison.jpg",
         "credit": "Pachamama Paris"
       },
       {
         "src": "images/galleries/par-pachamama/3.jpg",
         "alt": "Pachamama Paris four-story club interior",
         "source": "https://www.pachamama-paris.com/",
-        "image_source": "https://www.pachamama-paris.com/wp-content/uploads/2026/03/Design-sans-titre-980x1307.jpg",
+        "image_source": "https://cdn.sortiraparis.com/images/1001/92876/612984-photos-village-et-illuminations-de-noel-de-l-hotel-de-ville-2020.jpg",
         "credit": "Pachamama Paris"
       }
     ]
@@ -7091,6 +7091,31 @@
         "source": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Citro%C3%ABn_Park,_Paris_15%C2%B0,_France.JPG",
         "image_source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Andr%C3%A9_Citro%C3%ABn_Park%2C_Paris_15%C2%B0%2C_France.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "credit": "2beaujeu · CC BY-SA 3.0"
+      }
+    ]
+  },
+  "par-mauvaisjoueurs": {
+    "photos": [
+      {
+        "src": "images/galleries/par-mauvaisjoueurs/1.jpg",
+        "alt": "Les Mauvais Joueurs (Board Game Bar)",
+        "source": "https://www.lesmauvaisjoueurs.com/",
+        "image_source": "https://cdn.prod.website-files.com/5de235195f1762293e2fc76e/5de96c06bb83abb623fadb2a_og-image.jpg",
+        "credit": "Les Mauvais Joueurs (Board Game Bar)"
+      },
+      {
+        "src": "images/galleries/par-mauvaisjoueurs/2.jpg",
+        "alt": "Les Mauvais Joueurs (Board Game Bar)",
+        "source": "https://www.lesmauvaisjoueurs.com/",
+        "image_source": "https://cdn.prod.website-files.com/5de235195f1762293e2fc76e/613dde50f28f178a4806ddc3_97147.jpg",
+        "credit": "Les Mauvais Joueurs (Board Game Bar)"
+      },
+      {
+        "src": "images/galleries/par-mauvaisjoueurs/3.jpg",
+        "alt": "Les Mauvais Joueurs (Board Game Bar)",
+        "source": "https://www.lesmauvaisjoueurs.com/",
+        "image_source": "https://cdn.prod.website-files.com/5de235195f1762293e2fc76e/5de9265681604009289eecb4_bar-2-lowres.jpg",
+        "credit": "Les Mauvais Joueurs (Board Game Bar)"
       }
     ]
   }

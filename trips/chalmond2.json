@@ -3434,6 +3434,24 @@
    "city": "Paris",
    "source": "https://www.paris.fr/lieux/parc-des-buttes-chaumont-1757",
    "mapQuery": "Parc des Buttes-Chaumont, 75019 Paris"
+  },
+  {
+   "id": "par-mauvaisjoueurs",
+   "name": "Les Mauvais Joueurs (Board Game & Cocktail Bar)",
+   "lat": 48.8558,
+   "lng": 2.3755,
+   "city": "Paris",
+   "source": "https://www.lesmauvaisjoueurs.com/",
+   "mapQuery": "Les Mauvais Joueurs, 46 Rue Sedaine, 75011 Paris"
+  },
+  {
+   "id": "par-lenid",
+   "name": "Le Nid – Cocon Ludique (Board Game Café)",
+   "lat": 48.8655,
+   "lng": 2.3547,
+   "city": "Paris",
+   "source": "https://www.lenid-coconludique.fr/",
+   "mapQuery": "Le Nid Cocon Ludique, 227 Rue Saint-Martin, 75003 Paris"
   }
  ],
  "days": [
@@ -3893,7 +3911,13 @@
      "stops": [
       "par-3bis"
      ],
-     "mode": "transit"
+     "mode": "transit",
+     "nearby": [
+      {
+       "id": "par-mauvaisjoueurs",
+       "text": "Chill Bastille board game and cocktail bar with hundreds of games (reserve ahead on weekends)."
+      }
+     ]
     },
     {
      "time": "8 PM",
@@ -3930,8 +3954,8 @@
      "mode": "walking",
      "nearby": [
       {
-       "id": "par-caveau",
-       "text": "Le Caveau de la Huchette underground swing jazz cellar if you want an earlier detour."
+       "id": "par-mauvaisjoueurs",
+       "text": "Relaxed Bastille board game and cocktail bar five minutes away if you want a chill game night before or instead of the club."
       }
      ]
     }
@@ -3996,6 +4020,10 @@
       {
        "id": "par-finkelsztajn",
        "text": "A yellow-fronted Yiddish bakery a few doors down. Ask for the pastrami Big Pletzel warmed and cut in quarters, then a slice of cheesecake. Open Wednesday 10 AM to 7 PM per Paris by Mouth."
+      },
+      {
+       "id": "par-lenid",
+       "text": "Cozy central Paris board game café with 800+ games a short walk from the Marais."
       }
      ]
     },
