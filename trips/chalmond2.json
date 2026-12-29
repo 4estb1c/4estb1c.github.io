@@ -3535,12 +3535,11 @@
      ]
     },
     {
-     "time": "8:30 PM – 11:15 PM",
-     "title": "The Ultimate Paris Christmas Lights Walk (5.8 km)",
-     "text": "One continuous night walk from the Eiffel Tower up Avenue Kléber to look at the lit Arc de Triomphe (optional rooftop climb open until 10:30 PM), down the glowing Champs-Élysées to Dior 30 Montaigne, past the Grand Palais into the Tuileries Christmas Market for hot chocolate and a walk-up Ferris wheel ride (open until 11:45 PM, about €15/pp), straight north through Place Vendôme, and finishing past the lit holiday windows of Printemps Haussmann and Galeries Lafayette.",
-     "note": "Finishes at Galeries Lafayette around 11:00 to 11:15 PM. Take Métro line 7 straight from Chaussée d'Antin–La Fayette back to Hôtel Lodge In Paris 13 (25 min, zero transfers). Tap the Google Maps link below for turn-by-turn directions.",
+     "time": "8:30 PM – 10:45 PM",
+     "title": "The Ultimate Paris Christmas Lights Walk (4.6 km)",
+     "text": "One continuous 2-hour night walk from the Eiffel Tower across Pont de l'Alma to Dior 30 Montaigne, down the glowing Champs-Élysées past the Grand Palais (with a straight view up to the Arc de Triomphe, which you will climb on Sunday), into the Tuileries Christmas Market for hot chocolate and a walk-up Ferris wheel ride (open until 11:45 PM, about €15/pp), straight north through Place Vendôme, and finishing past the lit holiday windows of Printemps Haussmann and Galeries Lafayette.",
+     "note": "Finishes at Galeries Lafayette around 10:45 PM. Take Métro line 7 straight from Chaussée d'Antin–La Fayette back to Hôtel Lodge In Paris 13 (25 min, zero transfers). Tap below for turn-by-turn directions.",
      "stops": [
-      "par-arcdetriomphe",
       "par-dior30",
       "par-tuileriesxmas",
       "par-placevendme",
@@ -3548,8 +3547,8 @@
       "par-lafayette"
      ],
      "link": {
-      "url": "https://www.google.com/maps/dir/?api=1&origin=Eiffel+Tower%2C+Paris&destination=Galeries+Lafayette+Haussmann%2C+Paris&waypoints=Arc+de+Triomphe%2C+Paris%7CDior%2C+30+Avenue+Montaigne%2C+Paris%7CRond-Point+des+Champs-%C3%89lys%C3%A9es%2C+Paris%7CJardin+des+Tuileries%2C+Paris%7CPlace+Vend%C3%B4me%2C+Paris%7CPrintemps+Haussmann%2C+Paris&travelmode=walking",
-      "label": "Open 8-stop walking route in Google Maps"
+      "url": "https://www.google.com/maps/dir/?api=1&origin=Eiffel+Tower%2C+Paris&destination=Galeries+Lafayette+Haussmann%2C+Paris&waypoints=Dior%2C+30+Avenue+Montaigne%2C+Paris%7CRond-Point+des+Champs-%C3%89lys%C3%A9es%2C+Paris%7CJardin+des+Tuileries%2C+Paris%7CPlace+Vend%C3%B4me%2C+Paris%7CPrintemps+Haussmann%2C+Paris&travelmode=walking",
+      "label": "Open 7-stop walking route in Google Maps"
      },
      "mode": "walking"
     }
@@ -3626,23 +3625,23 @@
     },
     {
      "time": "12 PM",
-     "title": "Lunch near Opéra before Shopping",
-     "text": "Quick, hot lunch on the way from Montmartre to Galeries Lafayette: fresh handmade udon with tempura at Udon Jubey, or pick one of the nearby options below.",
+     "title": "Lunch at Richer on the Walk South",
+     "text": "Directly on the path south from Montmartre to Galeries Lafayette (zero backtracking): a relaxed Michelin Guide bistro serving nonstop with great fish and duck, or pick one of the nearby noodle/bakery options.",
      "stops": [
-      "par-udonjubey"
+      "par-richer"
      ],
      "nearby": [
       {
-       "id": "par-richer",
-       "text": "Relaxed Michelin Guide bistro serving nonstop, great fish and duck."
+       "id": "par-patesvivantes",
+       "text": "Hand-pulled noodles made in the window, cheap and fast, right nearby."
       },
       {
-       "id": "par-patesvivantes",
-       "text": "Hand-pulled noodles made in the window, cheap and fast."
+       "id": "par-udonjubey",
+       "text": "Fresh hot udon with tempura a short walk further south."
       },
       {
        "id": "par-aki",
-       "text": "French-Japanese bakery nearby for sandwiches and matcha pastries."
+       "text": "French-Japanese bakery for sandwiches and matcha pastries."
       }
      ],
      "mode": "walking"
@@ -3844,7 +3843,7 @@
    "date": "Jan 2",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Central Paris big hits plus active escalation: the Louvre at opening, sweet walk to the islands and Notre-Dame, chapel rock climbing, 3Bis darts, Bouillon Racine, and the four-story Pachamama club.",
+   "tagline": "Central Paris big hits plus active escalation with zero zig-zagging: the Louvre, 422-step Notre-Dame climb, chapel rock climbing, 3Bis darts, Marais/Bastille dinner, and the four-story Pachamama club.",
    "blocks": [
     {
      "time": "9 AM",
@@ -3857,52 +3856,27 @@
      "mode": "transit"
     },
     {
-     "time": "12 PM",
-     "title": "A sweet walk to the islands",
-     "stops": [
-      "par-couvreur",
-      "par-uneglace",
-      "par-merveilleux",
-      "par-berthillon"
-     ],
-     "mode": "walking",
-     "text": "A dessert crawl down to the Seine.",
-     "nearby": [
-      {
-       "id": "par-genin",
-       "text": "Superb caramels and made-to-order millefeuille."
-      },
-      {
-       "id": "par-eclairdegenie",
-       "text": "Glossy éclairs in flavors like salted caramel and passion fruit."
-      },
-      {
-       "id": "par-udonjubey",
-       "text": "Hot udon with tempura near Palais-Royal if you want a savory sit-down lunch first."
-      },
-      {
-       "id": "par-breizh",
-       "text": "Savory buckwheat galettes and cider in the Marais."
-      },
-      {
-       "id": "par-avantcomptoir",
-       "text": "Standing charcuterie and small plates just across the river."
-      }
-     ],
-     "note": "Pick one or two treats, not all four."
-    },
-    {
-     "time": "1 PM",
+     "time": "12:30 PM",
      "title": "Notre-Dame Towers Climb (422 Steps) & Cathedral",
      "text": "Climb the 422 narrow medieval spiral stone steps up the towers of Notre-Dame to stand face-to-face with the gargoyles, chimeras, and the giant Emmanuel bell overlooking the Seine, plus visit the restored cathedral nave.",
      "note": "Self-guided climb. Book a timed Notre-Dame Towers ticket online ahead (about €16/pp).",
      "stops": [
       "par-notredame"
      ],
-     "mode": "walking"
+     "mode": "walking",
+     "nearby": [
+      {
+       "id": "par-shakespeare",
+       "text": "Historic English bookshop and café right across the bridge for quick fuel."
+      },
+      {
+       "id": "par-odette",
+       "text": "Cream puffs right next to Notre-Dame."
+      }
+     ]
     },
     {
-     "time": "2:30 PM",
+     "time": "2:45 PM",
      "title": "Rock Climbing Inside a 19th-Century Chapel",
      "text": "Ride north to Climbing District Saint-Lazare, a real bouldering gym built inside a deconsecrated 19th-century chapel with stained glass and stone arches. Grab a cold pint at the gym bar after.",
      "note": "About €20/pp including climbing shoe rental.",
@@ -3912,7 +3886,7 @@
      "mode": "transit"
     },
     {
-     "time": "5 PM",
+     "time": "5:30 PM",
      "title": "Interactive Darts & Drinks at 3Bis (Bercy Village)",
      "text": "Take Métro line 14 straight from Saint-Lazare to Cour Saint-Émilion (15 minutes, zero transfers). Book a darts lane or quiz room with pints flowing at the lane. Loser buys the next round.",
      "note": "About €15/pp plus drinks. Book a lane ahead online.",
@@ -3922,26 +3896,26 @@
      "mode": "transit"
     },
     {
-     "time": "7:45 PM",
-     "title": "Dinner at Bouillon Racine",
+     "time": "8 PM",
+     "title": "Dinner in Marais / Bastille at Le Café des Musées",
      "stops": [
-      "par-bouillonracine"
+      "par-cafedesmusees"
      ],
      "mode": "transit",
-     "text": "Lamb with honey and spices, beef shank parmentier, or duck breast in a 1906 Art Nouveau dining room.",
-     "note": "Reserve online. The set Menu 1900 is €44 for three courses. Mains à la carte run €19.50 to €37, so a main and one other course costs less.",
+     "text": "Right in the Marais/Bastille pocket between 3Bis Darts and Pachamama (eliminating 6 km of cross-town backtracking). Classic warm corner bistro known for boeuf bourguignon and wine.",
+     "note": "Book ahead online. Ten-minute walk or two Métro stops to Pachamama.",
      "nearby": [
       {
-       "id": "par-papilles",
-       "text": "A wine shop and bistro serving one set four-course dinner, with your bottle picked off the shelf. Listings show Saturday dinner from 6:30 PM. It is about a 9-minute walk, so book ahead."
+       "id": "par-breizh",
+       "text": "Savory buckwheat galettes and artisanal cider right in the Marais."
       },
       {
-       "id": "par-breizhodeon",
-       "text": "A cheaper dinner of buckwheat galettes and cider, three minutes away. Saturday hours are unconfirmed, and it repeats the Dec 30 Breizh dinner."
+       "id": "par-maryceleste",
+       "text": "Lively oysters, small plates, and cocktails nearby."
       },
       {
-       "id": "par-bistrotdhenri",
-       "text": "Cozy Left Bank bistro nearby for duck confit and steak."
+       "id": "par-candelaria",
+       "text": "Tacos up front and a hidden speakeasy cocktail bar in the back."
       }
      ]
     },
@@ -4026,7 +4000,42 @@
      ]
     },
     {
-     "time": "3:45 PM",
+     "time": "3:15 PM",
+     "title": "A sweet walk to the islands",
+     "stops": [
+      "par-couvreur",
+      "par-uneglace",
+      "par-merveilleux",
+      "par-berthillon"
+     ],
+     "mode": "walking",
+     "text": "A dessert crawl down to the Seine.",
+     "nearby": [
+      {
+       "id": "par-genin",
+       "text": "Superb caramels and made-to-order millefeuille."
+      },
+      {
+       "id": "par-eclairdegenie",
+       "text": "Glossy éclairs in flavors like salted caramel and passion fruit."
+      },
+      {
+       "id": "par-udonjubey",
+       "text": "Hot udon with tempura near Palais-Royal if you want a savory sit-down lunch first."
+      },
+      {
+       "id": "par-breizh",
+       "text": "Savory buckwheat galettes and cider in the Marais."
+      },
+      {
+       "id": "par-avantcomptoir",
+       "text": "Standing charcuterie and small plates just across the river."
+      }
+     ],
+     "note": "Pick one or two treats, not all four."
+    },
+    {
+     "time": "4:45 PM",
      "title": "Parc des Buttes-Chaumont Cliff & Cave Trek",
      "text": "Head northeast to scramble up the steep cliffs, cross the high suspension bridge, explore the waterfall grotto cave, and climb to the hilltop Temple de la Sibylle overlooking Montmartre at dusk.",
      "note": "Free entry. Open until 8 PM.",
@@ -5335,7 +5344,7 @@
   },
   {
    "name": "Notre-Dame Towers climb (422 steps)",
-   "when": "Sat Jan 2, 1 PM",
+   "when": "Sat Jan 2, 12:30 PM",
    "booked": false,
    "cost": "About €32",
    "url": "https://www.notredamedeparis.fr/en/",
@@ -5384,7 +5393,7 @@
   {
    "name": "3Bis Darts or Quiz Room (Bercy Village)",
    "url": "https://www.le3bis.com/",
-   "when": "Sat Jan 2, 5 PM",
+   "when": "Sat Jan 2, 5:30 PM",
    "booked": false,
    "cost": "About €30",
    "note": "Direct 15-min ride on Métro 14 from Saint-Lazare. Book a lane online."
