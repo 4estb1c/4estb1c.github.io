@@ -3450,15 +3450,17 @@
      "mode": "walking"
     },
     {
-     "time": "8:30 PM",
+     "time": "8:30 PM – 11:15 PM",
      "title": "The Ultimate Paris Christmas Lights Walk (5.8 km)",
      "text": "One continuous night walk from the Eiffel Tower up Avenue Kléber to look at the lit Arc de Triomphe (optional rooftop climb open until 10:30 PM), down the glowing Champs-Élysées to Dior 30 Montaigne, past the Grand Palais into the Tuileries Christmas Market for hot chocolate and a walk-up Ferris wheel ride (open until 11:45 PM, about €15/pp), straight north through Place Vendôme, and finishing past the lit holiday windows of Printemps Haussmann and Galeries Lafayette.",
-     "note": "Tap the Google Maps link below for turn-by-turn walking directions through all eight stops.",
+     "note": "Finishes at Galeries Lafayette around 11:00 to 11:15 PM. Take Métro line 7 straight from Chaussée d'Antin–La Fayette back to Hôtel Lodge In Paris 13 (25 min, zero transfers). Tap the Google Maps link below for turn-by-turn directions.",
      "stops": [
       "par-arcdetriomphe",
       "par-dior30",
       "par-tuileriesxmas",
-      "par-placevendme"
+      "par-placevendme",
+      "par-printemps",
+      "par-lafayette"
      ],
      "link": {
       "url": "https://www.google.com/maps/dir/?api=1&origin=Eiffel+Tower%2C+Paris&destination=Galeries+Lafayette+Haussmann%2C+Paris&waypoints=Arc+de+Triomphe%2C+Paris%7CDior%2C+30+Avenue+Montaigne%2C+Paris%7CRond-Point+des+Champs-%C3%89lys%C3%A9es%2C+Paris%7CJardin+des+Tuileries%2C+Paris%7CPlace+Vend%C3%B4me%2C+Paris%7CPrintemps+Haussmann%2C+Paris&travelmode=walking",
@@ -5436,7 +5438,7 @@
    "text": "Highs around 46°F in Paris, 52°F in Florence, and 54°F in Rome. Bring a warm coat and good shoes."
   }
  ],
- "photosOnce": true,
+ "photosOnce": false,
  "photoCredits": true,
  "bookingNote": "Costs are for 2 people. Figures marked \"About\" are estimates without drinks. Prices were checked Dec 3.",
  "directions": false
