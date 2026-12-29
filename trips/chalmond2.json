@@ -3345,6 +3345,15 @@
    "lng": 2.3335,
    "city": "Paris",
    "mapQuery": "Marché de Noël de Saint-Germain-des-Prés, Boulevard Saint-Germain, 75006"
+  },
+  {
+   "id": "par-pachamama",
+   "name": "Pachamama Paris",
+   "lat": 48.852,
+   "lng": 2.3718,
+   "city": "Paris",
+   "source": "https://www.pachamama-paris.com/",
+   "mapQuery": "Pachamama Paris, 46-48 Rue du Faubourg Saint-Antoine, 75012"
   }
  ],
  "days": [
@@ -3660,7 +3669,7 @@
     {
      "time": "10:30 AM",
      "title": "Excursion 1: Fontainebleau Boulder Forest Hike",
-     "text": "Sleep in after NYE, then catch a 10:30 AM Transilien R train from Gare de Lyon to Fontainebleau-Avon (40 minutes, about €5). Hike out among the surreal giant sandstone boulder formations of Fontainebleau Forest and stroll Napoleon's palace gardens in crisp New Year's Day air.",
+     "text": "Sleep in after NYE, then catch a 10:30 AM Transilien R train from Gare de Lyon to Fontainebleau-Avon (40 minutes, about €5). Fontainebleau is the world capital of outdoor bouldering: hike and scramble over the giant sandstone boulders of Fontainebleau Forest and stroll Napoleon's palace gardens in crisp New Year's Day air.",
      "note": "The boulder forest and palace grounds are free and open on Jan 1 (palace interior is closed Jan 1). Pack snacks and water since town shops are mostly closed.",
      "stops": [
       "par-fontainebleau"
@@ -3740,11 +3749,11 @@
   },
   {
    "id": "jan2",
-   "label": "Sat · Louvre, Notre-Dame, Chapel Climbing & Darts",
+   "label": "Sat · Louvre, Chapel Climbing, Darts & Pachamama",
    "date": "Jan 2",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Central Paris big hits plus active escalation: the Louvre at opening, sweet walk to the islands and Notre-Dame, chapel rock climbing, 3Bis darts, Bouillon Racine, and a jazz cellar.",
+   "tagline": "Central Paris big hits plus active escalation: the Louvre at opening, sweet walk to the islands and Notre-Dame, chapel rock climbing, 3Bis darts, Bouillon Racine, and the four-story Pachamama club.",
    "blocks": [
     {
      "time": "9 AM",
@@ -3830,22 +3839,18 @@
      ]
     },
     {
-     "time": "10 PM",
-     "title": "Swing jazz at Le Caveau de la Huchette",
-     "text": "Live swing jazz and dancing in a medieval cellar, a 6-minute walk.",
-     "note": "€16 at the door on Saturdays, or €10 for students under 25 with a card. Concerts start at 9:30 PM, and it stays open until 4 AM.",
+     "time": "11 PM",
+     "title": "Pachamama Paris (Four-Story Club in Bastille)",
+     "text": "End Saturday night at Pachamama, a massive four-story club inside a 19th-century hall designed by Gustave Eiffel. Grand central ballroom dance floor, stacked mezzanines, cocktail bars, and lounges running late into the night.",
+     "note": "Dress sharp (no sportswear or hoodies). Entry typically €15 to €20 on Saturday night.",
      "stops": [
-      "par-caveau"
+      "par-pachamama"
      ],
      "mode": "walking",
      "nearby": [
       {
-       "id": "par-prescription",
-       "text": "A dark, theatrical cocktail bar. Listed open until 4 AM on Saturdays."
-      },
-      {
-       "id": "par-pontdesarts",
-       "text": "A footbridge with the Louvre lit up on one side."
+       "id": "par-caveau",
+       "text": "Le Caveau de la Huchette underground swing jazz cellar if you want an earlier detour."
       }
      ]
     }

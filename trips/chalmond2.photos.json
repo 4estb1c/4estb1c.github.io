@@ -6618,5 +6618,30 @@
   },
   "par-palaisgarnier": {
     "photos": []
+  },
+  "par-pachamama": {
+    "photos": [
+      {
+        "src": "images/galleries/par-pachamama/1.jpg",
+        "alt": "Cour de l'Étoile-d'Or, Paris 11e. Entrée au n° 75 de la rue du Faubourg-Saint-Antoine.",
+        "source": "https://commons.wikimedia.org/wiki/File:Cour_de_l%27%C3%89toile-d%27Or,_Paris_11.jpg",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Cour_de_l%27%C3%89toile-d%27Or%2C_Paris_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Wikimedia Commons / Mu · CC BY-SA 3.0"
+      },
+      {
+        "src": "images/galleries/par-pachamama/2.jpg",
+        "alt": "Statue and dedicace to Saint-Nicolas. Corner of rue Saint-Nicolas and rue de faubourg Saint-Antoine, Paris 11th arr.",
+        "source": "https://commons.wikimedia.org/wiki/File:A_Saint-Nicolas.jpg",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/8/89/A_Saint-Nicolas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Tangopaso · Public domain"
+      },
+      {
+        "src": "images/galleries/par-pachamama/3.jpg",
+        "alt": "Faubourg-Saint-Antoine street - Paris",
+        "source": "https://commons.wikimedia.org/wiki/File:P1020381_Paris_XII_Rue_du_Faubourg-Saint-Antoine_n%C2%B018_rwk.JPG",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/P1020381_Paris_XII_Rue_du_Faubourg-Saint-Antoine_n%C2%B018_rwk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Mbzt · CC BY 3.0"
+      }
+    ]
   }
 }
