@@ -3889,9 +3889,9 @@
     },
     {
      "time": "1 PM",
-     "title": "Notre-Dame & Shakespeare and Company",
-     "text": "Into the restored cathedral as the light fades.",
-     "note": "Free. Reserve a timed slot on the cathedral's site to skip most of the line. Closes around 7 PM.",
+     "title": "Notre-Dame Towers Climb (422 Steps) & Cathedral",
+     "text": "Climb the 422 narrow medieval spiral stone steps up the towers of Notre-Dame to stand face-to-face with the gargoyles, chimeras, and the giant Emmanuel bell overlooking the Seine, plus visit the restored cathedral nave.",
+     "note": "Self-guided climb. Book a timed Notre-Dame Towers ticket online ahead (about €16/pp).",
      "stops": [
       "par-notredame"
      ],
@@ -5330,12 +5330,12 @@
    "url": "https://www.bedandbreakfast.eu/en/a/49lKVR0FuV8r/dimore-paganica"
   },
   {
-   "name": "Notre-Dame entry slot",
+   "name": "Notre-Dame Towers climb (422 steps)",
    "when": "Sat Jan 2, 1 PM",
    "booked": false,
-   "cost": "Free",
+   "cost": "About €32",
    "url": "https://www.notredamedeparis.fr/en/",
-   "note": "Optional."
+   "note": "Self-guided spiral stair climb up to the gargoyles and bells. Book online ahead."
   },
   {
    "name": "Villa Marquise, New Year's Eve dinner",
