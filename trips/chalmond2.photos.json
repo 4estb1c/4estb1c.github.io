@@ -682,17 +682,17 @@
     "photos": [
       {
         "src": "images/galleries/par-pantheon/1.jpg",
-        "alt": "Panthéon de Paris (dome)",
-        "source": "https://commons.wikimedia.org/wiki/File:Panth%C3%A9on_de_Paris_in_July_2022_(2).jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Panth%C3%A9on_de_Paris_in_July_2022_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Maksim Sokolov (maxergon.com) · CC BY-SA 4.0"
+        "alt": "Panthéon - Page de titre du Mémoire historique sur le dôme du Panthéon français (phbw11 0194)",
+        "source": "https://commons.wikimedia.org/wiki/File:Panth%C3%A9on_-_Page_de_titre_du_M%C3%A9moire_historique_sur_le_d%C3%B4me_du_Panth%C3%A9on_fran%C3%A7ais_(phbw11_0194).jpg",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/3/30/Panth%C3%A9on_-_Page_de_titre_du_M%C3%A9moire_historique_sur_le_d%C3%B4me_du_Panth%C3%A9on_fran%C3%A7ais_%28phbw11_0194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Philippe Berthé · Public domain"
       },
       {
         "src": "images/galleries/par-pantheon/2.jpg",
-        "alt": "Panthéon de Paris (dome)",
-        "source": "https://commons.wikimedia.org/wiki/File:Panth%C3%A9on_de_Paris_(Dome).jpg",
-        "image_source": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Panth%C3%A9on_de_Paris_%28Dome%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-        "credit": "Maksim Sokolov (maxergon.com) · CC BY-SA 4.0"
+        "alt": "Ca. 1791 Parisian 134.1-megapixel Neoclassical architectural elevation engraving \"Élévation de la Nouvelle Église de Ste Geneviève\" showing…",
+        "source": "https://commons.wikimedia.org/wiki/File:Antoine-Joseph_Gaitte_-_Elevation_de_la_Nouvelle_Eglise_de_Ste_Genevieve_Pantheon_Paris_134_MP_architectural_engraving_(Paris_ca._1791,_Polona_G.32045-WAF.348).jpg",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/8/83/Antoine-Joseph_Gaitte_-_Elevation_de_la_Nouvelle_Eglise_de_Ste_Genevieve_Pantheon_Paris_134_MP_architectural_engraving_%28Paris_ca._1791%2C_Polona_G.32045-WAF.348%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Antoine-Joseph Gaitte (1753–early 19th century) · Public domain"
       }
     ]
   },
@@ -7066,6 +7066,31 @@
         "source": "https://commons.wikimedia.org/wiki/File:Angle_rue_Saint-Dominique_rue_S%C3%A9dillot.JPG",
         "image_source": "https://upload.wikimedia.org/wikipedia/commons/1/16/Angle_rue_Saint-Dominique_rue_S%C3%A9dillot.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "credit": "Jospe · CC BY-SA 4.0"
+      }
+    ]
+  },
+  "par-ballondeparis": {
+    "photos": [
+      {
+        "src": "images/galleries/par-ballondeparis/1.jpg",
+        "alt": "Aerial view of Parc André Citroën.",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Parc_Andr%C3%A9_Citro%C3%ABn_November_15,_2011.jpg",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/7/77/Aerial_view_of_Parc_Andr%C3%A9_Citro%C3%ABn_November_15%2C_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Andrew Duthie · CC BY-SA 2.0"
+      },
+      {
+        "src": "images/galleries/par-ballondeparis/2.jpg",
+        "alt": "Ballon Air de Paris, Parc André Citroën, Paris.",
+        "source": "https://commons.wikimedia.org/wiki/File:Air_de_Paris,_23_June_2011.jpg",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Air_de_Paris%2C_23_June_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Andrea Anastasakis from Paris, France · CC BY-SA 2.0"
+      },
+      {
+        "src": "images/galleries/par-ballondeparis/3.jpg",
+        "alt": "Silver allée, silver garden",
+        "source": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Citro%C3%ABn_Park,_Paris_15%C2%B0,_France.JPG",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Andr%C3%A9_Citro%C3%ABn_Park%2C_Paris_15%C2%B0%2C_France.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "2beaujeu · CC BY-SA 3.0"
       }
     ]
   }

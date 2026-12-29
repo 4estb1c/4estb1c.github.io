@@ -3389,6 +3389,51 @@
    "city": "Paris",
    "source": "https://www.fontainedemars.com/",
    "mapQuery": "La Fontaine de Mars, 129 Rue Saint-Dominique, 75007"
+  },
+  {
+   "id": "par-petiteceinture",
+   "name": "La Petite Ceinture (Abandoned 1852 Railway)",
+   "lat": 48.8365,
+   "lng": 2.288,
+   "city": "Paris",
+   "source": "https://www.paris.fr/pages/la-petite-ceinture-et-ses-balades-ecologiques-7285",
+   "mapQuery": "Petite Ceinture du 15e, Place Balard, 75015 Paris"
+  },
+  {
+   "id": "par-ballondeparis",
+   "name": "Ballon de Paris Generali (Parc André Citroën)",
+   "lat": 48.8414,
+   "lng": 2.2742,
+   "city": "Paris",
+   "source": "https://www.ballondeparis.com/en/",
+   "mapQuery": "Ballon de Paris Generali, Parc André Citroën, 75015 Paris"
+  },
+  {
+   "id": "par-sewers",
+   "name": "Musée des Égouts (Working Paris Sewers)",
+   "lat": 48.8628,
+   "lng": 2.3025,
+   "city": "Paris",
+   "source": "https://musee-egouts.paris.fr/en/",
+   "mapQuery": "Musée des Égouts de Paris, Esplanade Habib Bourguiba, 75007 Paris"
+  },
+  {
+   "id": "par-pantheon",
+   "name": "Panthéon Exposed Dome Climb",
+   "lat": 48.8462,
+   "lng": 2.3464,
+   "city": "Paris",
+   "source": "https://www.paris-pantheon.fr/en",
+   "mapQuery": "Panthéon, Place du Panthéon, 75005 Paris"
+  },
+  {
+   "id": "par-butteschaumont",
+   "name": "Parc des Buttes-Chaumont",
+   "lat": 48.8809,
+   "lng": 2.3828,
+   "city": "Paris",
+   "source": "https://www.paris.fr/lieux/parc-des-buttes-chaumont-1757",
+   "mapQuery": "Parc des Buttes-Chaumont, 75019 Paris"
   }
  ],
  "days": [
@@ -3916,24 +3961,54 @@
   },
   {
    "id": "jan3",
-   "label": "Sun · Vincennes Fortress, Sainte-Chapelle & Marais",
+   "label": "Sun · Abandoned Tracks, Balloon, Sewers & Cliffs",
    "date": "Jan 3",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Excursion 2 plus a packed Paris finale: far-east medieval fortress keep (free first Sunday) and Bois de Vincennes hike, back for Marais falafel, Sainte-Chapelle, Galerie Vivienne, and Bouillon Pigalle.",
+   "tagline": "The ultimate only-in-Paris adrenaline finale: abandoned 1852 railway tracks, a 500-foot helium balloon over the Seine, working underground sewers, the Panthéon dome climb, Marais falafel, Buttes-Chaumont cliffs, and Bouillon Pigalle.",
    "blocks": [
     {
      "time": "10 AM",
-     "title": "Excursion 2: Château de Vincennes & Bois de Vincennes",
-     "text": "Ride Métro line 1 all the way to the very end of the line on the eastern edge of Paris. Go inside Europe's tallest 14th-century moated medieval fortress keep and Sainte-Chapelle de Vincennes (free on the first Sunday of the month), then hike out into the Bois de Vincennes forest and lakes.",
-     "note": "Free entry inside the fortress keep on the first Sunday of the month (Jan 3). Opens at 10 AM.",
+     "title": "La Petite Ceinture (Abandoned 1852 Railway Walk)",
+     "text": "Start on the 15th Arrondissement stretch of La Petite Ceinture, Paris's abandoned 19th-century circular steam railway. Walk the mossy tracks, hidden viaducts, and overgrown bridges straight west toward Parc André Citroën.",
+     "note": "Free entry. Ends right by Parc André Citroën for the balloon.",
      "stops": [
-      "par-vincennes"
+      "par-petiteceinture"
      ],
      "mode": "transit"
     },
     {
-     "time": "1:45 PM",
+     "time": "11 AM",
+     "title": "Ballon de Paris Generali (500-Foot Helium Balloon)",
+     "text": "Step into an open basket and rise 500 feet straight up into the sky over the Seine in a giant tethered helium balloon, looking straight across at the Eiffel Tower.",
+     "note": "About €18/pp, walk-up tickets. Wind-dependent: check ballondeparis.com before heading over.",
+     "stops": [
+      "par-ballondeparis"
+     ],
+     "mode": "walking"
+    },
+    {
+     "time": "12:15 PM",
+     "title": "Working Paris Sewers (Musée des Égouts)",
+     "text": "Ride RER C 10 minutes up the river from Javel to Pont de l'Alma and descend into Paris's actual working underground sewer tunnels beneath the streets.",
+     "note": "About €9/pp. Open Sundays 10 AM to 5 PM.",
+     "stops": [
+      "par-sewers"
+     ],
+     "mode": "transit"
+    },
+    {
+     "time": "1:30 PM",
+     "title": "Panthéon Exposed Dome Climb",
+     "text": "Climb 206 narrow stone steps out onto the exposed outdoor colonnade ring of the Panthéon for a 360-degree view over the Left Bank, plus the crypt of Marie Curie, Voltaire, and Victor Hugo below.",
+     "note": "Free admission on the first Sunday of the month (Jan 3); small fee for the dome climb.",
+     "stops": [
+      "par-pantheon"
+     ],
+     "mode": "transit"
+    },
+    {
+     "time": "2:45 PM",
      "title": "Falafel on the Rue des Rosiers",
      "stops": [
       "par-asdufallafel"
@@ -3957,61 +4032,14 @@
      ]
     },
     {
-     "time": "2:45 PM",
-     "title": "Place des Vosges and the Hôtel de Sully",
-     "stops": [
-      "par-placevosges",
-      "par-sully"
-     ],
-     "mode": "walking",
-     "text": "Stroll the red-brick arcades and the carved stone courtyard next door.",
-     "nearby": [
-      {
-       "id": "par-fika",
-       "text": "A Swedish café with tables in a quiet courtyard. Get a cinnamon roll and coffee, or the meatballs. Google lists it open Wednesday 8:30 AM to 7 PM. Expect a line at busy times."
-      },
-      {
-       "id": "par-carnavalet",
-       "text": "Free Paris history museum two blocks away. Last entry about 5:15 PM."
-      },
-      {
-       "id": "par-merci",
-       "text": "A design and homeware store with a used-book café."
-      },
-      {
-       "id": "par-meert",
-       "text": "Thin waffles filled with vanilla cream. Listed closed Mondays."
-      },
-      {
-       "id": "par-popelini",
-       "text": "Tiny cream puffs in flavors like pistachio, vanilla, and salted butter caramel. Listed Tuesday to Sunday."
-      },
-      {
-       "id": "par-breizh",
-       "text": "Sweet crêpes with salted butter caramel, plus buckwheat galettes and cider."
-      }
-     ]
-    },
-    {
      "time": "4 PM",
-     "title": "Sainte-Chapelle",
-     "text": "Floor-to-ceiling 13th-century stained glass, brightest in morning light.",
-     "note": "Book a timed slot online.",
+     "title": "Parc des Buttes-Chaumont Cliff & Cave Trek",
+     "text": "Head northeast to scramble up the steep cliffs, cross the high suspension bridge, explore the waterfall grotto cave, and climb to the hilltop Temple de la Sibylle overlooking Montmartre at dusk.",
+     "note": "Free entry. Open until 8 PM.",
      "stops": [
-      "par-saintechapelle"
+      "par-butteschaumont"
      ],
      "mode": "transit"
-    },
-    {
-     "time": "5:15 PM",
-     "title": "Galerie Vivienne and Stohrer",
-     "text": "A mosaic-floored arcade, then a baba au rhum at the oldest pâtisserie in Paris.",
-     "note": "Monday hours are unconfirmed.",
-     "stops": [
-      "par-vivienne",
-      "par-stohrer"
-     ],
-     "mode": "walking"
     },
     {
      "time": "7:45 PM",
@@ -5368,14 +5396,6 @@
    "note": "Direct 15-min ride on Métro 14 from Saint-Lazare. Book a lane online."
   },
   {
-   "name": "Château de Vincennes free first-Sunday slot",
-   "url": "https://www.chateau-de-vincennes.fr/en",
-   "when": "Sun Jan 3, 10 AM",
-   "booked": false,
-   "cost": "Free",
-   "note": "Free entry inside Europe's tallest medieval keep on the first Sunday of the month."
-  },
-  {
    "name": "Grand Palais ice rink (Night DJ session)",
    "when": "Fri Jan 1, 8 PM to 2 AM session",
    "booked": false,
@@ -5390,13 +5410,6 @@
    "booked": false,
    "cost": "€64",
    "note": "A timed reservation is required Dec 19 to Jan 4. Book the 9 AM slot now. Non-EU price is €32 each."
-  },
-  {
-   "name": "Sainte-Chapelle entry slot",
-   "when": "Sun Jan 3, 4 PM",
-   "booked": false,
-   "cost": "",
-   "url": "https://www.sainte-chapelle.fr/en"
   },
   {
    "name": "Nonstop flights, Paris to Florence",
