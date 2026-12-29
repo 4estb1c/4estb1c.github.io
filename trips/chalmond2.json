@@ -3961,11 +3961,11 @@
   },
   {
    "id": "jan3",
-   "label": "Sun · Abandoned Tracks, Balloon, Sewers & Cliffs",
+   "label": "Sun · Abandoned Tracks, Balloon, Arc Climb & Cliffs",
    "date": "Jan 3",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "The ultimate only-in-Paris adrenaline finale: abandoned 1852 railway tracks, a 500-foot helium balloon over the Seine, working underground sewers, the Panthéon dome climb, Marais falafel, Buttes-Chaumont cliffs, and Bouillon Pigalle.",
+   "tagline": "Only-in-Paris adrenaline finale (all open and self-guided in January): abandoned 1852 railway tracks, a 500-foot helium balloon over the Seine, the 284-step Arc de Triomphe climb, Marais falafel, Buttes-Chaumont cliffs, and Bouillon Pigalle.",
    "blocks": [
     {
      "time": "10 AM",
@@ -3988,27 +3988,17 @@
      "mode": "walking"
     },
     {
-     "time": "12:15 PM",
-     "title": "Working Paris Sewers (Musée des Égouts)",
-     "text": "Ride RER C 10 minutes up the river from Javel to Pont de l'Alma and descend into Paris's actual working underground sewer tunnels beneath the streets.",
-     "note": "About €9/pp. Open Sundays 10 AM to 5 PM.",
+     "time": "12:30 PM",
+     "title": "Arc de Triomphe 284-Step Spiral Climb",
+     "text": "Ride Métro 6 straight north to Place Charles de Gaulle and sprint 284 tight spiral stone steps to the open rooftop overlooking the Champs-Élysées, Eiffel Tower, and all 12 avenues radiating out below. 100% self-guided.",
+     "note": "Free entry on the first Sunday of the month (Jan 3). Open 10 AM to 10:30 PM.",
      "stops": [
-      "par-sewers"
+      "par-arcdetriomphe"
      ],
      "mode": "transit"
     },
     {
-     "time": "1:30 PM",
-     "title": "Panthéon Exposed Dome Climb",
-     "text": "Climb 206 narrow stone steps out onto the exposed outdoor colonnade ring of the Panthéon for a 360-degree view over the Left Bank, plus the crypt of Marie Curie, Voltaire, and Victor Hugo below.",
-     "note": "Free admission on the first Sunday of the month (Jan 3); small fee for the dome climb.",
-     "stops": [
-      "par-pantheon"
-     ],
-     "mode": "transit"
-    },
-    {
-     "time": "2:45 PM",
+     "time": "2:15 PM",
      "title": "Falafel on the Rue des Rosiers",
      "stops": [
       "par-asdufallafel"
@@ -4032,7 +4022,7 @@
      ]
     },
     {
-     "time": "4 PM",
+     "time": "3:45 PM",
      "title": "Parc des Buttes-Chaumont Cliff & Cave Trek",
      "text": "Head northeast to scramble up the steep cliffs, cross the high suspension bridge, explore the waterfall grotto cave, and climb to the hilltop Temple de la Sibylle overlooking Montmartre at dusk.",
      "note": "Free entry. Open until 8 PM.",
