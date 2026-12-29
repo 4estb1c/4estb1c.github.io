@@ -3458,8 +3458,7 @@
       "par-arcdetriomphe",
       "par-dior30",
       "par-tuileriesxmas",
-      "par-placevendme",
-      "par-lafayette"
+      "par-placevendme"
      ],
      "link": {
       "url": "https://www.google.com/maps/dir/?api=1&origin=Eiffel+Tower%2C+Paris&destination=Galeries+Lafayette+Haussmann%2C+Paris&waypoints=Arc+de+Triomphe%2C+Paris%7CDior%2C+30+Avenue+Montaigne%2C+Paris%7CRond-Point+des+Champs-%C3%89lys%C3%A9es%2C+Paris%7CJardin+des+Tuileries%2C+Paris%7CPlace+Vend%C3%B4me%2C+Paris%7CPrintemps+Haussmann%2C+Paris&travelmode=walking",
@@ -3474,7 +3473,7 @@
    "label": "Thu · New Year's Eve",
    "date": "Dec 31",
    "hotel": "par-lodgein",
-   "tagline": "Sunrise run along the Seine, Montmartre pastries, Bouillon Chartier, covered passages, shopping inside Galeries Lafayette and Printemps, Palais Garnier, and midnight on the Seine.",
+   "tagline": "Sunrise Seine run, Montmartre pastries and Sacré-Cœur, shopping inside Galeries Lafayette and Printemps, Angelina hot chocolate, booked NYE dinner, and midnight on the Seine.",
    "blocks": [
     {
      "time": "7:45 AM",
@@ -3535,46 +3534,7 @@
      ]
     },
     {
-     "time": "12 PM",
-     "title": "Long lunch at Bouillon Chartier",
-     "stops": [
-      "par-chartier",
-      "par-merefamille"
-     ],
-     "mode": "walking",
-     "text": "Classic French dishes at low prices in an 1896 mirrored hall, then sweets down the street.",
-     "note": "Go a little early.",
-     "nearby": [
-      {
-       "id": "par-patesvivantes",
-       "text": "Noodles pulled by hand in the window, a cheap and filling change from French food. Get the hand-pulled noodle soup or the pork confit noodles. Paris by Mouth lists lunch at 10 to 19 euros. Dec 31 hours are unconfirmed."
-      }
-     ]
-    },
-    {
-     "time": "1:15 PM",
-     "title": "The covered passages",
-     "text": "Glass-roofed 19th-century arcades full of old shops.",
-     "note": "Galeries Lafayette is a 10-minute walk.",
-     "stops": [
-      "par-panoramas",
-      "par-jouffroy",
-      "par-valentin"
-     ],
-     "mode": "walking",
-     "nearby": [
-      {
-       "id": "par-bertrand",
-       "text": "Small Paris leather jacket house with in-stock jackets you can take home, plus made-to-order pieces from its Paris workshop. The stock jackets use Bodin-Joyeux lambskin, a French luxury tannery, and are sewn in a Barcelona workshop that only makes leather garments. Stock black jackets read €990 and stock colors €1,190, while made-to-order runs €1,470 to €2,060. Mon to Sat 10:30 AM to 7:00 PM by appointment only. Dec 31 holiday hours unconfirmed, so book ahead."
-      },
-      {
-       "id": "par-grevin",
-       "text": "The wax museum at the Passage Jouffroy entrance. Tickets start at 28 euros, which is steep for celebrity waxworks. Dec 31 hours are not published."
-      }
-     ]
-    },
-    {
-     "time": "2 PM",
+     "time": "1 PM",
      "title": "Shopping inside Galeries Lafayette & Printemps Haussmann",
      "text": "Go inside Galeries Lafayette for the giant Christmas tree under the stained-glass dome and the free suspended Glasswalk, then walk next door into Printemps Haussmann for shopping, its Art Deco dome, and rooftop view.",
      "stops": [
@@ -3595,20 +3555,32 @@
      "note": "Dec 31 hours are not posted yet. Check the store's opening hours page the day before."
     },
     {
-     "time": "3:45 PM",
-     "title": "Palais Garnier (Paris Opera House)",
-     "text": "Two minutes behind Galeries Lafayette: step inside the gilded 19th-century Paris Opera House for the marble Grand Staircase, mirrored Grand Foyer, and Marc Chagall's painted auditorium ceiling before heading back to dress up for New Year's Eve.",
-     "note": "About €15/pp. Last entry around 4:15 PM on Dec 31 (confirm holiday hours).",
+     "time": "3:30 PM",
+     "title": "Hot Chocolate & Mont-Blanc at Angelina",
+     "text": "Walk south to Rue de Rivoli for Angelina's famous thick hot chocolate and chestnut Mont-Blanc before heading back to change for New Year's Eve.",
      "stops": [
-      "par-palaisgarnier"
+      "par-angelina"
      ],
      "nearby": [
       {
-       "id": "par-angelina",
-       "text": "Thick hot chocolate and chestnut Mont-Blanc on Rue de Rivoli."
+       "id": "par-gaudard",
+       "text": "Sébastien Gaudard Tuileries tearoom right nearby if Angelina has a long line."
+      },
+      {
+       "id": "par-laduree",
+       "text": "Classic macarons on Rue Royale."
       }
      ],
      "mode": "walking"
+    },
+    {
+     "time": "5:15 PM",
+     "title": "Reset & Dress Up at Hotel",
+     "text": "Head back to Hôtel Lodge In Paris 13 to change for New Year's Eve before your booked dinner and midnight cruise.",
+     "stops": [
+      "par-lodgein"
+     ],
+     "mode": "transit"
     },
     {
      "time": "7 PM",
@@ -5301,7 +5273,7 @@
   {
    "name": "Galeries Lafayette Glasswalk",
    "url": "https://haussmann.galerieslafayette.com/en/",
-   "when": "Thu Dec 31, 2 PM",
+   "when": "Thu Dec 31, 1 PM",
    "booked": false,
    "cost": "Free",
    "note": "Free timed slot suspended in front of the giant Christmas tree."
