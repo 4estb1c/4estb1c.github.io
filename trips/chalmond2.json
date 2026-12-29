@@ -3967,7 +3967,7 @@
    "date": "Jan 3",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Only-in-Paris adrenaline finale (all open and self-guided in January): abandoned 1852 railway tracks, a 500-foot helium balloon over the Seine, the 284-step Arc de Triomphe climb, Marais falafel, Buttes-Chaumont cliffs, and Bouillon Pigalle.",
+   "tagline": "Only-in-Paris adrenaline finale (all open and self-guided in January): abandoned 1852 railway tracks, a 500-foot helium balloon over the Seine, the 284-step Arc de Triomphe climb, Place des Vosges and Marais, Buttes-Chaumont cliffs, and Bouillon Pigalle.",
    "blocks": [
     {
      "time": "10 AM",
@@ -4001,29 +4001,35 @@
     },
     {
      "time": "2:15 PM",
-     "title": "Falafel on the Rue des Rosiers",
+     "title": "Place des Vosges, Carette & Musée Carnavalet",
      "stops": [
-      "par-asdufallafel"
+      "par-placevosges",
+      "par-carettevosges",
+      "par-carnavalet"
      ],
      "mode": "transit",
-     "text": "A late lunch of L'As du Fallafel's stuffed pita, eaten on the walk to the Place des Vosges.",
+     "text": "Stroll the red-brick arcades of Place des Vosges, stop at Carette under the arcades for tea, pastry, or a light lunch, and pop into the free Musée Carnavalet (Paris history museum) two blocks away.",
      "note": "The falafel special is €10.",
      "nearby": [
       {
-       "id": "par-carettevosges",
-       "text": "Tea and pastry under the arcades, if you want to sit down somewhere grand."
+       "id": "par-merci",
+       "text": "Concept design and homeware store with a used-book café."
       },
       {
-       "id": "par-miznon",
-       "text": "Get the lamb kebab pita and share the whole roasted cauliflower. Pitas are €9.50 to €13.50 and the cauliflower is €8 (Time Out), and it serves nonstop from noon on Wednesdays."
+       "id": "par-fika",
+       "text": "Swedish café in a quiet Marais courtyard for cinnamon rolls or meatballs."
       },
       {
-       "id": "par-finkelsztajn",
-       "text": "A yellow-fronted Yiddish bakery a few doors down. Ask for the pastrami Big Pletzel warmed and cut in quarters, then a slice of cheesecake. Open Wednesday 10 AM to 7 PM per Paris by Mouth."
+       "id": "par-meert",
+       "text": "Thin vanilla-cream waffles in the Marais."
+      },
+      {
+       "id": "par-breizh",
+       "text": "Buckwheat galettes and cider nearby if you want a heartier lunch."
       },
       {
        "id": "par-lenid",
-       "text": "Cozy central Paris board game café with 800+ games a short walk from the Marais."
+       "text": "Cozy central Paris board game café with 800+ games a short walk away."
       }
      ]
     },
