@@ -3451,18 +3451,19 @@
     },
     {
      "time": "8:30 PM",
-     "title": "The Ultimate Paris Christmas Lights Walk (4.6 km)",
-     "text": "One continuous 2-hour night walk from the Eiffel Tower across Pont de l'Alma to Dior 30 Montaigne, down the glowing Champs-Élysées past the Grand Palais, into the Tuileries Christmas Market for hot chocolate and a walk-up Ferris wheel ride (open until 11:45 PM, about €15/pp), straight north through Place Vendôme, and finishing past the lit holiday windows of Printemps Haussmann and Galeries Lafayette.",
-     "note": "Tap the Google Maps link below for turn-by-turn walking directions through all seven stops.",
+     "title": "The Ultimate Paris Christmas Lights Walk (5.8 km)",
+     "text": "One continuous night walk from the Eiffel Tower up Avenue Kléber to look at the lit Arc de Triomphe (optional rooftop climb open until 10:30 PM), down the glowing Champs-Élysées to Dior 30 Montaigne, past the Grand Palais into the Tuileries Christmas Market for hot chocolate and a walk-up Ferris wheel ride (open until 11:45 PM, about €15/pp), straight north through Place Vendôme, and finishing past the lit holiday windows of Printemps Haussmann and Galeries Lafayette.",
+     "note": "Tap the Google Maps link below for turn-by-turn walking directions through all eight stops.",
      "stops": [
+      "par-arcdetriomphe",
       "par-dior30",
       "par-tuileriesxmas",
       "par-placevendme",
       "par-lafayette"
      ],
      "link": {
-      "url": "https://www.google.com/maps/dir/?api=1&origin=Eiffel+Tower%2C+Paris&destination=Galeries+Lafayette+Haussmann%2C+Paris&waypoints=Dior%2C+30+Avenue+Montaigne%2C+Paris%7CRond-Point+des+Champs-%C3%89lys%C3%A9es%2C+Paris%7CJardin+des+Tuileries%2C+Paris%7CPlace+Vend%C3%B4me%2C+Paris%7CPrintemps+Haussmann%2C+Paris&travelmode=walking",
-      "label": "Open 7-stop walking route in Google Maps"
+      "url": "https://www.google.com/maps/dir/?api=1&origin=Eiffel+Tower%2C+Paris&destination=Galeries+Lafayette+Haussmann%2C+Paris&waypoints=Arc+de+Triomphe%2C+Paris%7CDior%2C+30+Avenue+Montaigne%2C+Paris%7CRond-Point+des+Champs-%C3%89lys%C3%A9es%2C+Paris%7CJardin+des+Tuileries%2C+Paris%7CPlace+Vend%C3%B4me%2C+Paris%7CPrintemps+Haussmann%2C+Paris&travelmode=walking",
+      "label": "Open 8-stop walking route in Google Maps"
      },
      "mode": "walking"
     }
