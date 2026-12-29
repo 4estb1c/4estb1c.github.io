@@ -3767,8 +3767,108 @@
   },
   {
    "id": "jan2",
-   "label": "Sat · Louvre, Notre-Dame, Chapel Climbing & Darts",
+   "label": "Sat · Fontainebleau Palace, Boulder Forest & Marais",
    "date": "Jan 2",
+   "year": "2027",
+   "hotel": "par-lodgein",
+   "tagline": "Excursion 1 right after New Year's Day: regional train to Napoleon's palace and sandstone boulder forest, back in Paris for Marais falafel, Place des Vosges, and Bouillon Pigalle.",
+   "blocks": [
+    {
+     "time": "9 AM",
+     "title": "Excursion 1: Fontainebleau Palace & Boulder Forest",
+     "text": "A real train expedition out of Paris (replaces Versailles): take the Transilien R train from Gare de Lyon to Fontainebleau-Avon (40 minutes, about €5). Tour Napoleon's massive royal palace (€14/pp on Saturday, fewer crowds than free Sunday), then hike out into the surreal giant sandstone boulder formations of Fontainebleau Forest.",
+     "note": "€14/pp on Saturday Jan 2. Book timed palace entry online.",
+     "stops": [
+      "par-fontainebleau"
+     ],
+     "mode": "transit"
+    },
+    {
+     "time": "4:30 PM",
+     "title": "Falafel on the Rue des Rosiers",
+     "stops": [
+      "par-asdufallafel"
+     ],
+     "mode": "transit",
+     "text": "A late lunch of L'As du Fallafel's stuffed pita, eaten on the walk to the Place des Vosges.",
+     "note": "The falafel special is €10.",
+     "nearby": [
+      {
+       "id": "par-carettevosges",
+       "text": "Tea and pastry under the arcades, if you want to sit down somewhere grand."
+      },
+      {
+       "id": "par-miznon",
+       "text": "Get the lamb kebab pita and share the whole roasted cauliflower. Pitas are €9.50 to €13.50 and the cauliflower is €8 (Time Out), and it serves nonstop from noon on Wednesdays."
+      },
+      {
+       "id": "par-finkelsztajn",
+       "text": "A yellow-fronted Yiddish bakery a few doors down. Ask for the pastrami Big Pletzel warmed and cut in quarters, then a slice of cheesecake. Open Wednesday 10 AM to 7 PM per Paris by Mouth."
+      }
+     ]
+    },
+    {
+     "time": "5:30 PM",
+     "title": "Place des Vosges and the Hôtel de Sully",
+     "stops": [
+      "par-placevosges",
+      "par-sully"
+     ],
+     "mode": "walking",
+     "text": "Stroll the red-brick arcades and the carved stone courtyard next door.",
+     "nearby": [
+      {
+       "id": "par-fika",
+       "text": "A Swedish café with tables in a quiet courtyard. Get a cinnamon roll and coffee, or the meatballs. Google lists it open Wednesday 8:30 AM to 7 PM. Expect a line at busy times."
+      },
+      {
+       "id": "par-carnavalet",
+       "text": "Free Paris history museum two blocks away. Last entry about 5:15 PM."
+      },
+      {
+       "id": "par-merci",
+       "text": "A design and homeware store with a used-book café."
+      },
+      {
+       "id": "par-meert",
+       "text": "Thin waffles filled with vanilla cream. Listed closed Mondays."
+      },
+      {
+       "id": "par-popelini",
+       "text": "Tiny cream puffs in flavors like pistachio, vanilla, and salted butter caramel. Listed Tuesday to Sunday."
+      },
+      {
+       "id": "par-breizh",
+       "text": "Sweet crêpes with salted butter caramel, plus buckwheat galettes and cider."
+      }
+     ]
+    },
+    {
+     "time": "7:45 PM",
+     "title": "Dinner at Bouillon Pigalle",
+     "stops": [
+      "par-bouillonpigalle"
+     ],
+     "mode": "transit",
+     "text": "Classic French dishes at low prices in a lively canteen.",
+     "note": "Starters from €2.70 and mains from €8.90. Book a table online to skip the long line.",
+     "nearby": [
+      {
+       "id": "par-bonneheure",
+       "text": "A cheap, busy corner bistro four minutes away. The menu changes daily, and evenings bring small plates with natural wine from €6 a glass (Sortir à Paris). Listed open daily until 2 AM."
+      },
+      {
+       "id": "par-buvette",
+       "text": "A small French bistro, the Paris sister of Jody Williams' New York Buvette. Share the croque monsieur and the duck parmentier. Listed open Sunday 10 AM to 11 PM."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jan3",
+   "label": "Sun · Louvre, Notre-Dame, Chapel Climbing & Darts",
+   "date": "Jan 3",
    "year": "2027",
    "hotel": "par-lodgein",
    "tagline": "Central Paris big hits plus active escalation: the Louvre at opening, sweet walk to the islands and Notre-Dame, chapel rock climbing, 3Bis darts, Bouillon Racine, and a jazz cellar.",
@@ -3873,106 +3973,6 @@
       {
        "id": "par-pontdesarts",
        "text": "A footbridge with the Louvre lit up on one side."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "jan3",
-   "label": "Sun · Fontainebleau Palace, Boulder Forest & Marais",
-   "date": "Jan 3",
-   "year": "2027",
-   "hotel": "par-lodgein",
-   "tagline": "Excursion 1 plus evening action: regional train to Napoleon's palace (free first Sunday) and sandstone boulder forest, back in Paris for Marais falafel, Place des Vosges, and Bouillon Pigalle.",
-   "blocks": [
-    {
-     "time": "9 AM",
-     "title": "Excursion 1: Fontainebleau Palace & Boulder Forest",
-     "text": "A real train expedition out of Paris (replaces Versailles): take the Transilien R train from Gare de Lyon to Fontainebleau-Avon (40 minutes, about €5). Tour Napoleon's massive royal palace (free on the first Sunday of the month, far less crowded than Versailles), then hike out into the surreal giant sandstone boulder formations of Fontainebleau Forest.",
-     "note": "Free palace entry on the first Sunday of the month (Jan 3). Book a free timed slot online.",
-     "stops": [
-      "par-fontainebleau"
-     ],
-     "mode": "transit"
-    },
-    {
-     "time": "4:30 PM",
-     "title": "Falafel on the Rue des Rosiers",
-     "stops": [
-      "par-asdufallafel"
-     ],
-     "mode": "transit",
-     "text": "A late lunch of L'As du Fallafel's stuffed pita, eaten on the walk to the Place des Vosges.",
-     "note": "The falafel special is €10.",
-     "nearby": [
-      {
-       "id": "par-carettevosges",
-       "text": "Tea and pastry under the arcades, if you want to sit down somewhere grand."
-      },
-      {
-       "id": "par-miznon",
-       "text": "Get the lamb kebab pita and share the whole roasted cauliflower. Pitas are €9.50 to €13.50 and the cauliflower is €8 (Time Out), and it serves nonstop from noon on Wednesdays."
-      },
-      {
-       "id": "par-finkelsztajn",
-       "text": "A yellow-fronted Yiddish bakery a few doors down. Ask for the pastrami Big Pletzel warmed and cut in quarters, then a slice of cheesecake. Open Wednesday 10 AM to 7 PM per Paris by Mouth."
-      }
-     ]
-    },
-    {
-     "time": "5:30 PM",
-     "title": "Place des Vosges and the Hôtel de Sully",
-     "stops": [
-      "par-placevosges",
-      "par-sully"
-     ],
-     "mode": "walking",
-     "text": "Stroll the red-brick arcades and the carved stone courtyard next door.",
-     "nearby": [
-      {
-       "id": "par-fika",
-       "text": "A Swedish café with tables in a quiet courtyard. Get a cinnamon roll and coffee, or the meatballs. Google lists it open Wednesday 8:30 AM to 7 PM. Expect a line at busy times."
-      },
-      {
-       "id": "par-carnavalet",
-       "text": "Free Paris history museum two blocks away. Last entry about 5:15 PM."
-      },
-      {
-       "id": "par-merci",
-       "text": "A design and homeware store with a used-book café."
-      },
-      {
-       "id": "par-meert",
-       "text": "Thin waffles filled with vanilla cream. Listed closed Mondays."
-      },
-      {
-       "id": "par-popelini",
-       "text": "Tiny cream puffs in flavors like pistachio, vanilla, and salted butter caramel. Listed Tuesday to Sunday."
-      },
-      {
-       "id": "par-breizh",
-       "text": "Sweet crêpes with salted butter caramel, plus buckwheat galettes and cider."
-      }
-     ]
-    },
-    {
-     "time": "7:45 PM",
-     "title": "Dinner at Bouillon Pigalle",
-     "stops": [
-      "par-bouillonpigalle"
-     ],
-     "mode": "transit",
-     "text": "Classic French dishes at low prices in a lively canteen.",
-     "note": "Starters from €2.70 and mains from €8.90. Book a table online to skip the long line.",
-     "nearby": [
-      {
-       "id": "par-bonneheure",
-       "text": "A cheap, busy corner bistro four minutes away. The menu changes daily, and evenings bring small plates with natural wine from €6 a glass (Sortir à Paris). Listed open daily until 2 AM."
-      },
-      {
-       "id": "par-buvette",
-       "text": "A small French bistro, the Paris sister of Jody Williams' New York Buvette. Share the croque monsieur and the duck parmentier. Listed open Sunday 10 AM to 11 PM."
       }
      ]
     }
@@ -5298,7 +5298,7 @@
   },
   {
    "name": "Notre-Dame entry slot",
-   "when": "Sat Jan 2, 1 PM",
+   "when": "Sun Jan 3, 1 PM",
    "booked": false,
    "cost": "Free",
    "url": "https://www.notredamedeparis.fr/en/",
@@ -5347,18 +5347,18 @@
   {
    "name": "3Bis Darts or Quiz Room (Bercy Village)",
    "url": "https://www.le3bis.com/",
-   "when": "Sat Jan 2, 5 PM",
+   "when": "Sun Jan 3, 5 PM",
    "booked": false,
    "cost": "About €30",
    "note": "Direct 15-min ride on Métro 14 from Saint-Lazare. Book a lane online."
   },
   {
-   "name": "Fontainebleau Palace free first-Sunday slot",
-   "when": "Sun Jan 3, 10 AM",
+   "name": "Fontainebleau Palace timed slot",
+   "when": "Sat Jan 2, 10 AM",
    "booked": false,
-   "cost": "Free",
+   "cost": "€28",
    "url": "https://www.chateaudefontainebleau.fr/en/",
-   "note": "Free on the first Sunday of the month. 40-min Transilien R train from Gare de Lyon."
+   "note": "€14 each on Saturday. 40-min Transilien R train from Gare de Lyon."
   },
   {
    "name": "Grand Palais ice rink",
@@ -5371,7 +5371,7 @@
   {
    "name": "Louvre",
    "url": "https://www.ticketlouvre.fr/",
-   "when": "Sat Jan 2, 9 AM",
+   "when": "Sun Jan 3, 9 AM",
    "booked": false,
    "cost": "€64",
    "note": "A timed reservation is required Dec 19 to Jan 4. Book the 9 AM slot now. Non-EU price is €32 each."
