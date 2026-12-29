@@ -6540,5 +6540,83 @@
         "credit": "Pieter Smits · CC BY 2.0"
       }
     ]
+  },
+  "par-jacquemartandre": {
+    "photos": [
+      {
+        "src": "images/galleries/par-jacquemartandre/1.jpg",
+        "alt": "Musée Jacquemart André",
+        "source": "https://commons.wikimedia.org/wiki/File:L47_-_Mus%C3%A9e_Jacquemart_Andr%C3%A9.JPG",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/e/e1/L47_-_Mus%C3%A9e_Jacquemart_Andr%C3%A9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Lomita · CC BY-SA 3.0"
+      },
+      {
+        "src": "images/galleries/par-jacquemartandre/2.jpg",
+        "alt": "Exposition Fra Angelico, Musée Jacquemart André, Paris.",
+        "source": "https://commons.wikimedia.org/wiki/File:Exposition_Fra_Angelico,_Mus%C3%A9e_Jacquemart_Andr%C3%A9,_Paris_2011.jpg",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Exposition_Fra_Angelico%2C_Mus%C3%A9e_Jacquemart_Andr%C3%A9%2C_Paris_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "OliBac from FRANCE · CC BY 2.0"
+      },
+      {
+        "src": "images/galleries/par-jacquemartandre/3.jpg",
+        "alt": "París, Musée Jacquemart André. Patio, brocal de pozo veneciano.",
+        "source": "https://commons.wikimedia.org/wiki/File:Jacquemart_Andr%C3%A9_patio_02.JPG",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/7/72/Jacquemart_Andr%C3%A9_patio_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Miguel Hermoso Cuesta · CC BY-SA 4.0"
+      }
+    ]
+  },
+  "par-vincennes": {
+    "photos": [
+      {
+        "src": "images/galleries/par-vincennes/1.jpg",
+        "alt": "Canon de campagne de 12 autrichien, modèle 1753, exposé devant le Service Historique de la Défense à Vincennes.",
+        "source": "https://commons.wikimedia.org/wiki/File:Canon_de_campagne_de_12_Mod%C3%A8le_1753.JPG",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Canon_de_campagne_de_12_Mod%C3%A8le_1753.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "This picture belongs to Xavier Caré. Please credit : Xavier Caré / Wikimedia… · CC BY-SA 3.0"
+      },
+      {
+        "src": "images/galleries/par-vincennes/2.jpg",
+        "alt": "Bâtiments dans l'espace central du Château de Vincennes, Vincennes.",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%A2timents_Espace_Central_Ch%C3%A2teau_Vincennes_-_Vincennes_(FR94)_-_2020-10-10_-_4.jpg",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/c/c9/B%C3%A2timents_Espace_Central_Ch%C3%A2teau_Vincennes_-_Vincennes_%28FR94%29_-_2020-10-10_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Chabe01 · CC BY-SA 4.0"
+      },
+      {
+        "src": "images/galleries/par-vincennes/3.jpg",
+        "alt": "Bâtiments dans l'espace central du Château de Vincennes, Vincennes.",
+        "source": "https://commons.wikimedia.org/wiki/File:B%C3%A2timents_Espace_Central_Ch%C3%A2teau_Vincennes_-_Vincennes_(FR94)_-_2020-10-10_-_1.jpg",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/c/c2/B%C3%A2timents_Espace_Central_Ch%C3%A2teau_Vincennes_-_Vincennes_%28FR94%29_-_2020-10-10_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Chabe01 · CC BY-SA 4.0"
+      }
+    ]
+  },
+  "par-fontainebleau": {
+    "photos": [
+      {
+        "src": "images/galleries/par-fontainebleau/1.jpg",
+        "alt": "La comète C2020 F3 (NEOWISE) vue depuis la tour Denecourt, en forêt de Fontainebleau (France), le 12 juillet 2020 au soir.",
+        "source": "https://commons.wikimedia.org/wiki/File:C2020_F3_(NEOWISE)_Fontainebleau_12_juillet_2020.jpg",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/8/82/C2020_F3_%28NEOWISE%29_Fontainebleau_12_juillet_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Alexandre Cochard · CC BY-SA 4.0"
+      },
+      {
+        "src": "images/galleries/par-fontainebleau/2.jpg",
+        "alt": "Vue de Fontainebleau depuis le Mont Aigu, dans la forêt de Fontainebleau.",
+        "source": "https://commons.wikimedia.org/wiki/File:9017620571_-_Fontainebleau_-_Point_de_vue_du_Mont_Aigu.jpg",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/9017620571_-_Fontainebleau_-_Point_de_vue_du_Mont_Aigu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "David Fleg · CC BY 2.0"
+      },
+      {
+        "src": "images/galleries/par-fontainebleau/3.jpg",
+        "alt": "Poinçon pour une course d'orientation du lycée François-Ier, à Fontainebleau.",
+        "source": "https://commons.wikimedia.org/wiki/File:2024-04-12_18-54-53_-_Fontainebleau_-_For%C3%AAt.jpg",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/3/3c/2024-04-12_18-54-53_-_Fontainebleau_-_For%C3%AAt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Baidax · CC BY-SA 4.0"
+      }
+    ]
+  },
+  "par-palaisgarnier": {
+    "photos": []
   }
 }
