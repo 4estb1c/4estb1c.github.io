@@ -3570,7 +3570,11 @@
      "stops": [
       "par-vertgalant"
      ],
-     "mode": "walking"
+     "mode": "walking",
+     "link": {
+      "url": "https://www.google.com/maps/dir/?api=1&origin=H%C3%B4tel+Lodge+In+Paris+13%2C+2-16+Rue+Th%C3%A9roigne+de+M%C3%A9ricourt%2C+75013+Paris&destination=H%C3%B4tel+Lodge+In+Paris+13%2C+2-16+Rue+Th%C3%A9roigne+de+M%C3%A9ricourt%2C+75013+Paris&waypoints=Quai+Fran%C3%A7ois+Mauriac%2C+75013+Paris%7CQuai+Saint-Bernard%2C+75005+Paris%7CPont+de+la+Tournelle%2C+Paris%7CSquare+du+Vert-Galant%2C+Paris&travelmode=walking",
+      "label": "Open Seine sunrise run route in Google Maps (~5.4 mi)"
+     }
     },
     {
      "time": "10 AM",
