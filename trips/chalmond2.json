@@ -3457,15 +3457,15 @@
  "days": [
   {
    "id": "dec30",
-   "label": "Wed · Catacombs, Eiffel Climb & Christmas Night Walk",
+   "label": "Wed · Arrive in Paris",
    "date": "Dec 30",
    "hotel": "par-lodgein",
-   "tagline": "Sober arrival day: Butte-aux-Cailles snacks, underground Catacombs, Eiffel Tower stairs, dinner, and the 4.6 km Paris Christmas lights walk.",
+   "tagline": "Butte-aux-Cailles, the Catacombs, the Eiffel Tower stairs at night, dinner in the 7th, and the Paris Christmas lights walk.",
    "blocks": [
     {
      "time": "1 PM",
      "title": "Hôtel Lodge In Paris 13",
-     "text": "The overnight Delta flight from Boston lands at 12:15 PM. Fixed-fare taxi to the Left Bank (about €65, 50 minutes), drop bags at 1 PM, and head straight out on foot.",
+     "text": "The overnight Delta flight from Boston lands at 12:15 PM. Fixed-fare taxi to the Left Bank, about €65 and 50 minutes. Drop bags around 1 PM.",
      "note": "Booked: Dec 30 to Jan 5, check-in from 3 PM. Métro line 7 reaches the center in about 25 minutes.",
      "stops": [
       "par-lodgein"
@@ -3487,8 +3487,8 @@
     },
     {
      "time": "1:30 PM",
-     "title": "Walk through Butte-aux-Cailles for snacks & little shops",
-     "text": "Walk west toward the Catacombs straight through Butte-aux-Cailles, a cobblestone hillside village with street art, neighborhood bakeries, crepes, and little shops along the way.",
+     "title": "Butte-aux-Cailles",
+     "text": "Walk west toward the Catacombs through Butte-aux-Cailles, a quiet hillside village of cobblestone lanes, street art, bakeries, and small shops.",
      "stops": [
       "par-butteauxcailles"
      ],
@@ -3496,9 +3496,9 @@
     },
     {
      "time": "3 PM",
-     "title": "Paris Catacombs Underground Kickoff",
-     "text": "Just 15 minutes from your hotel. Descend 131 spiral steps into dark underground tunnels lined with six million skeletons, walk the 1.5 km ossuary, and climb 112 steps back up.",
-     "note": "€29/pp timed ticket. Book online 7 days ahead.",
+     "title": "Catacombs of Paris",
+     "text": "Descend 131 spiral steps into the underground quarries lined with six million skeletons, walk the 1.5 km ossuary, and climb 112 steps back to street level.",
+     "note": "€29 each. Timed entry required; tickets open online 7 days ahead.",
      "stops": [
       "par-catacombs"
      ],
@@ -3506,8 +3506,8 @@
     },
     {
      "time": "5 PM",
-     "title": "Hang out & head to the Eiffel Tower",
-     "text": "Take a breather after coming up from the Catacombs, grab a warm coffee or pastry, and head over to Trocadéro and the Eiffel Tower.",
+     "title": "Trocadéro",
+     "text": "Pause for coffee or hot chocolate overlooking the river before crossing to the Eiffel Tower.",
      "stops": [
       "par-trocadero"
      ],
@@ -3521,9 +3521,9 @@
     },
     {
      "time": "6 PM",
-     "title": "Eiffel Tower Night Stair Climb",
-     "text": "Skip the elevator and climb 674 steps to the second floor at night, catching the five-minute hourly sparkle on the hour.",
-     "note": "Stairs ticket is €14.80/pp (€7.40 for ages 12 to 24). Holiday hours run late.",
+     "title": "Eiffel Tower by stairs",
+     "text": "Climb the 674 steps to the second floor at night and catch the five-minute sparkle at the top of the hour.",
+     "note": "Stairs ticket is €14.80 each (€7.40 for ages 12 to 24). Holiday hours run late.",
      "stops": [
       "par-eiffel"
      ],
@@ -3531,8 +3531,8 @@
     },
     {
      "time": "7:15 PM",
-     "title": "Dinner before the Night Walk",
-     "text": "Sit down for a warm, filling bistro dinner just six minutes from the Eiffel Tower (Café de Mars on Rue Augereau) before starting your 8:30 PM Christmas lights walk.",
+     "title": "Dinner at Café de Mars",
+     "text": "Warm neighborhood bistro six minutes from the Eiffel Tower before the evening walk.",
      "stops": [
       "par-cafedemars"
      ],
@@ -3554,9 +3554,9 @@
     },
     {
      "time": "8:30 PM – 10:45 PM",
-     "title": "The Ultimate Paris Christmas Lights Walk (4.6 km)",
-     "text": "One continuous 2-hour night walk from the Eiffel Tower across Pont de l'Alma to Dior 30 Montaigne, down the glowing Champs-Élysées past the Grand Palais (with a straight view up to the Arc de Triomphe, which you will climb on Sunday), into the Tuileries Christmas Market for hot chocolate and a walk-up Ferris wheel ride (open until 11:45 PM, about €15/pp), straight north through Place Vendôme, and finishing past the lit holiday windows of Printemps Haussmann and Galeries Lafayette.",
-     "note": "Finishes at Galeries Lafayette around 10:45 PM. Take Métro line 7 straight from Chaussée d'Antin–La Fayette back to Hôtel Lodge In Paris 13 (25 min, zero transfers). Tap below for turn-by-turn directions.",
+     "title": "Paris Christmas Lights Walk (4.6 km)",
+     "text": "Walk from the Eiffel Tower across Pont de l'Alma to Dior 30 Montaigne, down the lit Champs-Élysées past the Grand Palais, into the Tuileries Christmas Market for hot chocolate and the Ferris wheel (open until 11:45 PM, walk-up about €15 each), north through Place Vendôme, and past the holiday windows of Printemps and Galeries Lafayette.",
+     "note": "Finishes at Galeries Lafayette around 10:45 PM. Métro line 7 runs direct from Chaussée d'Antin–La Fayette back to the hotel in about 25 minutes.",
      "stops": [
       "par-dior30",
       "par-tuileriesxmas",
@@ -3577,13 +3577,13 @@
    "label": "Thu · New Year's Eve",
    "date": "Dec 31",
    "hotel": "par-lodgein",
-   "tagline": "Sunrise Seine run, Montmartre pastries and Sacré-Cœur, shopping inside Galeries Lafayette and Printemps, Angelina hot chocolate, booked NYE dinner, and midnight on the Seine.",
+   "tagline": "A sunrise Seine run, Montmartre pastries, Galeries Lafayette and Printemps, Angelina hot chocolate, and midnight on the Seine.",
    "blocks": [
     {
      "time": "7:45 AM",
-     "title": "Sunrise Run Along the Seine Riverbanks",
-     "text": "Jog straight north from Hôtel Lodge In Paris 13 down to the car-free lower Seine quays and run west past Île Saint-Louis, Notre-Dame, and Square du Vert-Galant right as the sun rises (~8:44 AM). Turn around at any bridge (3 to 5 miles round-trip) and shower back at the hotel before Montmartre.",
-     "note": "Completely flat, zero traffic lights on the lower banks, and your best sober morning of the trip.",
+     "title": "Sunrise run along the Seine",
+     "text": "Run north from the hotel to the car-free lower Seine quays and head west past Île Saint-Louis, Notre-Dame, and Square du Vert-Galant as the sun comes up (~8:44 AM). Turn around at any bridge for a 3 to 5 mile loop and shower back at the hotel.",
+     "note": "Flat and traffic-free along the lower riverbanks.",
      "stops": [
       "par-vertgalant"
      ],
@@ -3624,7 +3624,7 @@
       "par-sacrecoeur"
      ],
      "mode": "walking",
-     "text": "Up to the basilica for the city view, then down through the old lanes. Optional Climb #4: tackle the 300 tight spiral stone steps up the Sacré-Cœur Dome (about €8/pp, self-guided, highest open dome view in Paris).",
+     "text": "Up to the basilica for the city view, then down through the old lanes. You can also climb the 300 spiral stone steps up the Sacré-Cœur dome (about €8 each).",
      "note": "The funicular takes one Métro ticket.",
      "nearby": [
       {
@@ -3643,31 +3643,27 @@
     },
     {
      "time": "12 PM",
-     "title": "Lunch at Richer on the Walk South",
-     "text": "Directly on the path south from Montmartre to Galeries Lafayette (zero backtracking): a relaxed Michelin Guide bistro serving nonstop with great fish and duck, or pick one of the nearby noodle/bakery options.",
+     "title": "Lunch near Opéra",
+     "text": "Hand-pulled noodle soup or pork confit noodles made in the window at Les Pâtes Vivantes, a fast, warm stop on the way south from Montmartre to Galeries Lafayette.",
      "stops": [
-      "par-richer"
+      "par-patesvivantes"
      ],
      "nearby": [
       {
-       "id": "par-patesvivantes",
-       "text": "Hand-pulled noodles made in the window, cheap and fast, right nearby."
-      },
-      {
        "id": "par-udonjubey",
-       "text": "Fresh hot udon with tempura a short walk further south."
+       "text": "Fresh hot udon with tempura near Palais-Royal."
       },
       {
        "id": "par-aki",
-       "text": "French-Japanese bakery for sandwiches and matcha pastries."
+       "text": "French-Japanese bakery nearby for sandwiches and matcha pastries."
       }
      ],
      "mode": "walking"
     },
     {
      "time": "1 PM",
-     "title": "Shopping inside Galeries Lafayette & Printemps Haussmann",
-     "text": "Go inside Galeries Lafayette for the giant Christmas tree under the stained-glass dome and the free suspended Glasswalk, then walk next door into Printemps Haussmann for shopping, its Art Deco dome, and rooftop view.",
+     "title": "Galeries Lafayette & Printemps Haussmann",
+     "text": "See the giant Christmas tree under the stained-glass dome and walk the free Glasswalk at Galeries Lafayette, then head next door to Printemps Haussmann for its Art Deco dome, shopping, and rooftop terrace.",
      "stops": [
       "par-lafayette",
       "par-printemps"
@@ -3683,12 +3679,12 @@
        "text": "Cédric Grolet's flower-shaped pastries and viennoiserie. Open Wednesday to Sunday, 9 AM to 6 PM. Expect a line, and popular items sell out by afternoon."
       }
      ],
-     "note": "Dec 31 hours are not posted yet. Check the store's opening hours page the day before."
+     "note": "Book the free timed Glasswalk slot online. Check Dec 31 closing hours (usually around 6 PM)."
     },
     {
      "time": "3:30 PM",
-     "title": "Hot Chocolate & Mont-Blanc at Angelina",
-     "text": "Walk south to Rue de Rivoli for Angelina's famous thick hot chocolate and chestnut Mont-Blanc before heading back to change for New Year's Eve.",
+     "title": "Hot chocolate at Angelina",
+     "text": "Thick hot chocolate and a chestnut Mont-Blanc on Rue de Rivoli before heading back to the hotel.",
      "stops": [
       "par-angelina"
      ],
@@ -3706,8 +3702,8 @@
     },
     {
      "time": "5:15 PM",
-     "title": "Reset & Dress Up at Hotel",
-     "text": "Head back to Hôtel Lodge In Paris 13 to change for New Year's Eve before your booked dinner and midnight cruise.",
+     "title": "Change at the hotel",
+     "text": "Head back to Hôtel Lodge In Paris 13 to dress for New Year's Eve.",
      "stops": [
       "par-lodgein"
      ],
@@ -3721,7 +3717,7 @@
      ],
      "mode": "transit",
      "text": "A flower-filled brasserie in Montparnasse.",
-     "note": "Booked for 7 PM. Leave the Tuileries by 6:15 PM. Walk to Rue du Bac and take Métro 12 to Falguière, about 30 minutes. Leave dinner by 9:15 PM to reach the pier by 10 PM. Phone: +33 1 45 44 67 25."
+     "note": "Booked for 7 PM. Leave the hotel by 6:15 PM."
     },
     {
      "time": "10 PM",
@@ -3768,17 +3764,17 @@
   },
   {
    "id": "jan1",
-   "label": "Fri · Woods, Wine & Cheese & Night DJ Skating",
+   "label": "Fri · Fontainebleau & Night Skating",
    "date": "Jan 1",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Break out of the city on New Year's Day: sleep in, hike the sandstone boulders of Fontainebleau Forest, come back for Saint-Germain wine and cheese, and skate at the 8:30 PM Grand Palais DJ session.",
+   "tagline": "Fontainebleau boulder forest, Saint-Germain wine and cheese, steak frites, and night DJ skating under the Grand Palais glass dome.",
    "blocks": [
     {
      "time": "10:30 AM",
-     "title": "Excursion 1: Fontainebleau Boulder Forest & Circuit des 25 Bosses",
-     "text": "Sleep in after NYE, then catch a 10:30 AM Transilien R train from Gare de Lyon to Fontainebleau-Avon (40 minutes, about €5). Scramble over the giant sandstone boulders of Fontainebleau Forest, or take a short cab to Trois Pignons to tackle the legendary Circuit des 25 Bosses (the full 16 km loop hits 25 steep rocky peaks with 2,700 ft of climbing, or do a 2.5 to 3 hour half-loop before heading back to Paris).",
-     "note": "Ideal scrambling temps in January (38 to 46°F, sheltered in the trees). Wear grippy shoes in case sandstone is damp, pack snacks/water, and finish before the 5:05 PM sunset.",
+     "title": "Fontainebleau Forest & Circuit des 25 Bosses",
+     "text": "Take the 10:30 AM Transilien R train from Gare de Lyon to Fontainebleau-Avon (40 minutes, about €5). Hike the sandstone boulder trails of Fontainebleau Forest, or take a short cab to Trois Pignons for a 2.5 to 3 hour half-loop of the rocky Circuit des 25 Bosses.",
+     "note": "Forest and palace gardens are open on Jan 1 (palace interior is closed). Wear grippy shoes, pack snacks and water, and finish well before the 5:05 PM sunset.",
      "stops": [
       "par-fontainebleau"
      ],
@@ -3786,8 +3782,8 @@
     },
     {
      "time": "4:30 PM",
-     "title": "Wine & Cheese in Saint-Germain",
-     "text": "Back in Paris for a proper New Year's Day wine and cheese session: share cured ham, sausage, and cheese with glasses of wine at the tiny standing counter of L'Avant Comptoir, then bounce around the corner to Freddy's for natural wine and small plates, plus gelato at Grom.",
+     "title": "Wine and cheese in Saint-Germain",
+     "text": "Share cured ham, sausage, and cheese with wine at the standing counter of L'Avant Comptoir, stop around the corner at Freddy's for natural wine and small plates, and grab gelato at Grom.",
      "note": "Share one board and a glass each. No reservations. L'Avant Comptoir lists daily hours of noon to 11 PM, but check on Jan 1. Grom's listing says it opens on Jan 1.",
      "stops": [
       "par-avantcomptoir",
@@ -3839,13 +3835,13 @@
     },
     {
      "time": "8:30 PM",
-     "title": "Grand Palais des Glaces Night DJ Ice Skating",
+     "title": "Night DJ ice skating at the Grand Palais",
      "stops": [
       "par-grandpalais"
      ],
      "mode": "transit",
-     "text": "Skate under the illuminated glass dome of the Grand Palais during the 8 PM to 2 AM nocturnal DJ session with light shows and music.",
-     "note": "Book the night DJ session online ahead (about €36 each with skates).",
+     "text": "Skate under the lit glass dome of the Grand Palais during the 8 PM to 2 AM nocturnal DJ session.",
+     "note": "About €36 each with skates. Sold online only.",
      "nearby": [
       {
        "id": "par-ladureechamps",
@@ -3857,16 +3853,16 @@
   },
   {
    "id": "jan2",
-   "label": "Sat · Louvre, Chapel Climbing, Darts & Pachamama",
+   "label": "Sat · Louvre, Climbing, Darts & Pachamama",
    "date": "Jan 2",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Central Paris big hits plus active escalation with zero zig-zagging: the Louvre, 422-step Notre-Dame climb, chapel rock climbing, 3Bis darts, Marais/Bastille dinner, and the four-story Pachamama club.",
+   "tagline": "The Louvre at opening, the Notre-Dame towers climb, chapel bouldering, darts at 3Bis, dinner in the Marais, and Pachamama.",
    "blocks": [
     {
      "time": "9 AM",
-     "title": "A long morning at the Louvre",
-     "text": "Mona Lisa, Winged Victory, and Venus de Milo first, then the Napoleon III apartments (or turn it into a 45-minute weirdest-art challenge in the Richelieu Wing). €32 each for non-EU visitors. Booking is required Dec 19 to Jan 4.",
+     "title": "Morning at the Louvre",
+     "text": "Mona Lisa, Winged Victory, and Venus de Milo first, then the Napoleon III apartments. €32 each for non-EU visitors. Timed booking is required Dec 19 to Jan 4.",
      "note": "€32 each for non-EU visitors. Booking is required Dec 19 to Jan 4.",
      "stops": [
       "par-louvre"
@@ -3875,9 +3871,9 @@
     },
     {
      "time": "12:30 PM",
-     "title": "Notre-Dame Towers Climb (422 Steps) & Cathedral",
-     "text": "Climb the 422 narrow medieval spiral stone steps up the towers of Notre-Dame to stand face-to-face with the gargoyles, chimeras, and the giant Emmanuel bell overlooking the Seine, plus visit the restored cathedral nave.",
-     "note": "Self-guided climb. Book a timed Notre-Dame Towers ticket online ahead (about €16/pp).",
+     "title": "Notre-Dame Towers & Cathedral",
+     "text": "Climb the 422 medieval spiral steps up the Notre-Dame towers to the gargoyles and the Emmanuel bell, plus visit the restored nave.",
+     "note": "Book a timed towers ticket online ahead (about €16 each).",
      "stops": [
       "par-notredame"
      ],
@@ -3895,9 +3891,9 @@
     },
     {
      "time": "2:45 PM",
-     "title": "Rock Climbing Inside a 19th-Century Chapel",
-     "text": "Ride north to Climbing District Saint-Lazare, a real bouldering gym built inside a deconsecrated 19th-century chapel with stained glass and stone arches. Grab a cold pint at the gym bar after.",
-     "note": "About €20/pp including climbing shoe rental.",
+     "title": "Climbing District Saint-Lazare",
+     "text": "Bouldering inside a 19th-century deconsecrated chapel with stained glass, stone arches, and a bar on site.",
+     "note": "About €20 each including shoe rental.",
      "stops": [
       "par-climbingdistrict"
      ],
@@ -3905,9 +3901,9 @@
     },
     {
      "time": "5:30 PM",
-     "title": "Interactive Darts & Drinks at 3Bis (Bercy Village)",
-     "text": "Take Métro line 14 straight from Saint-Lazare to Cour Saint-Émilion (15 minutes, zero transfers). Book a darts lane or quiz room with pints flowing at the lane. Loser buys the next round.",
-     "note": "About €15/pp plus drinks. Book a lane ahead online.",
+     "title": "Darts and drinks at 3Bis",
+     "text": "Direct 15-minute ride on Métro line 14 from Saint-Lazare to Cour Saint-Émilion in Bercy Village. Book a darts lane or quiz room with drinks at the lane.",
+     "note": "About €15 each plus drinks. Reserve a lane online.",
      "stops": [
       "par-3bis"
      ],
@@ -3921,13 +3917,13 @@
     },
     {
      "time": "8 PM",
-     "title": "Dinner in Marais / Bastille at Le Café des Musées",
+     "title": "Dinner at Le Café des Musées",
      "stops": [
       "par-cafedesmusees"
      ],
      "mode": "transit",
-     "text": "Right in the Marais/Bastille pocket between 3Bis Darts and Pachamama (eliminating 6 km of cross-town backtracking). Classic warm corner bistro known for boeuf bourguignon and wine.",
-     "note": "Book ahead online. Ten-minute walk or two Métro stops to Pachamama.",
+     "text": "Warm corner bistro in the Marais known for boeuf bourguignon and classic French plates.",
+     "note": "Book ahead online. Short walk to Bastille afterward.",
      "nearby": [
       {
        "id": "par-breizh",
@@ -3945,9 +3941,9 @@
     },
     {
      "time": "11 PM",
-     "title": "Pachamama Paris (Four-Story Club in Bastille)",
-     "text": "End Saturday night at Pachamama, a massive four-story club inside a 19th-century hall designed by Gustave Eiffel. Grand central ballroom dance floor, stacked mezzanines, cocktail bars, and lounges running late into the night.",
-     "note": "Dress sharp (no sportswear or hoodies). Entry typically €15 to €20 on Saturday night.",
+     "title": "Pachamama Paris",
+     "text": "Four-story club in Bastille housed in a 19th-century iron-framed hall designed by Gustave Eiffel, with a central ballroom dance floor, tiered mezzanines, and cocktail bars.",
+     "note": "Dress smart (no sportswear or hoodies). Entry is typically €15 to €20.",
      "stops": [
       "par-pachamama"
      ],
@@ -3963,17 +3959,17 @@
   },
   {
    "id": "jan3",
-   "label": "Sun · Abandoned Tracks, Balloon, Arc Climb & Cliffs",
+   "label": "Sun · Petite Ceinture, Balloon, Arc & Cliffs",
    "date": "Jan 3",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Only-in-Paris adrenaline finale (all open and self-guided in January): abandoned 1852 railway tracks, a 500-foot helium balloon over the Seine, the 284-step Arc de Triomphe climb, Place des Vosges and Marais, Buttes-Chaumont cliffs, and Bouillon Pigalle.",
+   "tagline": "Abandoned 1852 railway tracks, a helium balloon over the Seine, the Arc de Triomphe climb, Place des Vosges, Buttes-Chaumont, and Bouillon Pigalle.",
    "blocks": [
     {
      "time": "10 AM",
-     "title": "La Petite Ceinture (Abandoned 1852 Railway Walk)",
-     "text": "Start on the 15th Arrondissement stretch of La Petite Ceinture, Paris's abandoned 19th-century circular steam railway. Walk the mossy tracks, hidden viaducts, and overgrown bridges straight west toward Parc André Citroën.",
-     "note": "Free entry. Ends right by Parc André Citroën for the balloon.",
+     "title": "La Petite Ceinture",
+     "text": "Walk the 15th Arrondissement stretch of Paris's abandoned 1852 circular steam railway along mossy tracks and stone viaducts straight toward Parc André Citroën.",
+     "note": "Free entry.",
      "stops": [
       "par-petiteceinture"
      ],
@@ -3981,9 +3977,9 @@
     },
     {
      "time": "11 AM",
-     "title": "Ballon de Paris Generali (500-Foot Helium Balloon)",
-     "text": "Step into an open basket and rise 500 feet straight up into the sky over the Seine in a giant tethered helium balloon, looking straight across at the Eiffel Tower.",
-     "note": "About €18/pp, walk-up tickets. Wind-dependent: check ballondeparis.com before heading over.",
+     "title": "Ballon de Paris Generali",
+     "text": "Ride a tethered helium balloon 500 feet above Parc André Citroën and the Seine, looking straight across at the Eiffel Tower.",
+     "note": "€20 per adult, walk-up at the booth (no advance booking needed). Check ballondeparis.com in the morning to confirm flights are running.",
      "stops": [
       "par-ballondeparis"
      ],
@@ -3991,8 +3987,8 @@
     },
     {
      "time": "12:30 PM",
-     "title": "Arc de Triomphe 284-Step Spiral Climb",
-     "text": "Ride Métro 6 straight north to Place Charles de Gaulle and sprint 284 tight spiral stone steps to the open rooftop overlooking the Champs-Élysées, Eiffel Tower, and all 12 avenues radiating out below. 100% self-guided.",
+     "title": "Arc de Triomphe rooftop climb",
+     "text": "Climb the 284 spiral stone steps to the open rooftop overlooking the Champs-Élysées, the Eiffel Tower, and all 12 avenues radiating below.",
      "note": "Free entry on the first Sunday of the month (Jan 3). Open 10 AM to 10:30 PM.",
      "stops": [
       "par-arcdetriomphe"
@@ -4009,7 +4005,7 @@
      ],
      "mode": "transit",
      "text": "Stroll the red-brick arcades of Place des Vosges, stop at Carette under the arcades for tea, pastry, or a light lunch, and pop into the free Musée Carnavalet (Paris history museum) two blocks away.",
-     "note": "The falafel special is €10.",
+     "note": "Musée Carnavalet is free; last entry is around 5:15 PM.",
      "nearby": [
       {
        "id": "par-merci",
@@ -4070,8 +4066,8 @@
     },
     {
      "time": "4:45 PM",
-     "title": "Parc des Buttes-Chaumont Cliff & Cave Trek",
-     "text": "Head northeast to scramble up the steep cliffs, cross the high suspension bridge, explore the waterfall grotto cave, and climb to the hilltop Temple de la Sibylle overlooking Montmartre at dusk.",
+     "title": "Parc des Buttes-Chaumont",
+     "text": "Climb the steep paths, cross the high suspension bridge, walk through the waterfall grotto, and head up to the hilltop Temple de la Sibylle overlooking Montmartre at dusk.",
      "note": "Free entry. Open until 8 PM.",
      "stops": [
       "par-butteschaumont"
@@ -4102,16 +4098,16 @@
   },
   {
    "id": "jan4",
-   "label": "Mon · Unplanned Buffer Day",
+   "label": "Mon · Free Day & Travel Prep",
    "date": "Jan 4",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Assume Monday is unavailable for major plans. Everything important is packed into Wed Dec 30 through Sun Jan 3.",
+   "tagline": "An open day in Paris before the Tuesday morning flight to Florence.",
    "blocks": [
     {
-     "time": "All day",
-     "title": "Buffer / travel prep day",
-     "text": "No major activities scheduled here so you do not miss anything if Monday is unavailable. Pack for the Tuesday morning flight to Florence.",
+     "time": "Open",
+     "title": "Free day in Paris",
+     "text": "Unscheduled day for any favorite neighborhoods, last-minute shopping, or packing ahead of the Tuesday morning flight to Florence.",
      "stops": [
       "par-lodgein"
      ],
@@ -5377,30 +5373,6 @@
    "url": "https://www.bedandbreakfast.eu/en/a/49lKVR0FuV8r/dimore-paganica"
   },
   {
-   "name": "Notre-Dame Towers climb (422 steps)",
-   "when": "Sat Jan 2, 12:30 PM",
-   "booked": false,
-   "cost": "About €32",
-   "url": "https://www.notredamedeparis.fr/en/",
-   "note": "Self-guided spiral stair climb up to the gargoyles and bells. Book online ahead."
-  },
-  {
-   "name": "Villa Marquise, New Year's Eve dinner",
-   "when": "Thu Dec 31, 7 PM",
-   "booked": true,
-   "cost": "See booking",
-   "url": "https://villa-marquise-paris.com/",
-   "note": "111 Rue de Vaugirard."
-  },
-  {
-   "name": "Bateaux Parisiens champagne cruise",
-   "when": "Thu Dec 31, meet 10 PM",
-   "booked": true,
-   "cost": "See booking",
-   "url": "https://www.francetourisme.fr/en/new-years-eve-paris.html",
-   "note": "Meet at 10 PM at the Bateaux Parisiens ticket office, Port de la Bourdonnais. Board at pontoon 3. Departs 10:45 PM. Check the voucher for the exact times."
-  },
-  {
    "name": "Paris Catacombs timed ticket",
    "url": "https://www.catacombes.paris.fr/en",
    "when": "Wed Dec 30, 3 PM",
@@ -5425,12 +5397,20 @@
    "note": "Free timed slot suspended in front of the giant Christmas tree."
   },
   {
-   "name": "3Bis Darts or Quiz Room (Bercy Village)",
-   "url": "https://www.le3bis.com/",
-   "when": "Sat Jan 2, 5:30 PM",
-   "booked": false,
-   "cost": "About €30",
-   "note": "Direct 15-min ride on Métro 14 from Saint-Lazare. Book a lane online."
+   "name": "Villa Marquise, New Year's Eve dinner",
+   "when": "Thu Dec 31, 7 PM",
+   "booked": true,
+   "cost": "See booking",
+   "url": "https://villa-marquise-paris.com/",
+   "note": "111 Rue de Vaugirard."
+  },
+  {
+   "name": "Bateaux Parisiens champagne cruise",
+   "when": "Thu Dec 31, meet 10 PM",
+   "booked": true,
+   "cost": "See booking",
+   "url": "https://www.francetourisme.fr/en/new-years-eve-paris.html",
+   "note": "Meet at 10 PM at the Bateaux Parisiens ticket office, Port de la Bourdonnais. Board at pontoon 3. Departs 10:45 PM. Check the voucher for the exact times."
   },
   {
    "name": "Grand Palais ice rink (Night DJ session)",
@@ -5447,6 +5427,22 @@
    "booked": false,
    "cost": "€64",
    "note": "A timed reservation is required Dec 19 to Jan 4. Book the 9 AM slot now. Non-EU price is €32 each."
+  },
+  {
+   "name": "Notre-Dame Towers climb (422 steps)",
+   "when": "Sat Jan 2, 12:30 PM",
+   "booked": false,
+   "cost": "About €32",
+   "url": "https://www.notredamedeparis.fr/en/",
+   "note": "Self-guided spiral stair climb up to the gargoyles and bells. Book online ahead."
+  },
+  {
+   "name": "3Bis Darts or Quiz Room (Bercy Village)",
+   "url": "https://www.le3bis.com/",
+   "when": "Sat Jan 2, 5:30 PM",
+   "booked": false,
+   "cost": "About €30",
+   "note": "Direct 15-min ride on Métro 14 from Saint-Lazare. Book a lane online."
   },
   {
    "name": "Nonstop flights, Paris to Florence",
