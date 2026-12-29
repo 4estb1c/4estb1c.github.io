@@ -3337,6 +3337,14 @@
    "city": "Fontainebleau",
    "source": "https://www.chateaudefontainebleau.fr/en/",
    "mapQuery": "Château de Fontainebleau, 77300 Fontainebleau"
+  },
+  {
+   "id": "par-stgermainxmas",
+   "name": "Saint-Germain-des-Prés Christmas Market",
+   "lat": 48.854,
+   "lng": 2.3335,
+   "city": "Paris",
+   "mapQuery": "Marché de Noël de Saint-Germain-des-Prés, Boulevard Saint-Germain, 75006"
   }
  ],
  "days": [
