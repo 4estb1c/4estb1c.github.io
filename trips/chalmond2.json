@@ -3643,14 +3643,14 @@
   },
   {
    "id": "jan1",
-   "label": "Fri · Vincennes Trek, Ice Skating & Wine",
+   "label": "Fri · Fontainebleau Boulder Forest, Ice Skating & Wine",
    "date": "Jan 1",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Excursion 1 plus afternoon action: far-east Bois de Vincennes winter trek, Grand Palais afternoon ice skating, Saint-Germain wine and cheese, and steak frites.",
+   "tagline": "Excursion 1 plus afternoon action: regional train to Fontainebleau Boulder Forest, back in Paris for Grand Palais afternoon ice skating, Saint-Germain wine and cheese, and steak frites.",
    "blocks": [
     {
-     "time": "9:30 AM",
+     "time": "8:30 AM",
      "title": "Croissants at Café de Flore",
      "text": "The famous Saint-Germain café. Keep it to coffee and a croissant, since it is pricey.",
      "stops": [
@@ -3670,17 +3670,17 @@
      "note": "A croissant is €4 and an espresso is €5.50. A hot chocolate is €10.50. Croissants are not served all day, so come in the morning. Jan 1 hours are unconfirmed."
     },
     {
-     "time": "10:45 AM",
-     "title": "Excursion 1: Bois de Vincennes & Château de Vincennes Trek",
-     "text": "Ride Métro line 1 all the way to the very end of the line on the eastern edge of Paris. Walk the massive 14th-century moated fortress grounds and hike out into the Bois de Vincennes winter forest and frozen lakes.",
-     "note": "The forest, lakes, and castle exterior/moat are free and open on Jan 1 (the keep interior is closed Jan 1).",
+     "time": "9:30 AM",
+     "title": "Excursion 1: Fontainebleau Boulder Forest & Palace Grounds",
+     "text": "Take the Transilien R train from Gare de Lyon to Fontainebleau-Avon (40 minutes, about €5) for a real winter expedition out of Paris. Hike out among the surreal giant sandstone boulder formations of Fontainebleau Forest and walk Napoleon's palace courtyards and gardens.",
+     "note": "The boulder forest and palace grounds are free and open on Jan 1 (the palace interior is closed Jan 1). Catch a train back by 2 PM for Grand Palais skating.",
      "stops": [
-      "par-vincennes"
+      "par-fontainebleau"
      ],
      "mode": "transit"
     },
     {
-     "time": "2:30 PM",
+     "time": "3:30 PM",
      "title": "Ice skating under the Grand Palais glass roof",
      "stops": [
       "par-grandpalais"
@@ -3865,19 +3865,19 @@
   },
   {
    "id": "jan3",
-   "label": "Sun · Fontainebleau Boulder Forest & Marais Night",
+   "label": "Sun · Château de Vincennes Fortress & Marais Night",
    "date": "Jan 3",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Excursion 2 plus evening action: regional train to Napoleon's palace and sandstone boulder forest, back in Paris for Marais falafel, Place des Vosges, and Bouillon Pigalle.",
+   "tagline": "Excursion 2 plus evening action: far-east medieval fortress keep and Bois de Vincennes hike, back in Paris for Marais falafel, Place des Vosges, and Bouillon Pigalle.",
    "blocks": [
     {
-     "time": "9 AM",
-     "title": "Excursion 2: Fontainebleau Palace & Boulder Forest",
-     "text": "A real train expedition out of Paris (replaces Versailles): take the Transilien R train from Gare de Lyon to Fontainebleau-Avon (40 minutes, about €5). Tour Napoleon's massive royal palace (free on the first Sunday of the month, far less crowded than Versailles), then hike out into the surreal giant sandstone boulder formations of Fontainebleau Forest.",
-     "note": "Free palace entry on the first Sunday of the month (Jan 3). Book a free timed slot online.",
+     "time": "10 AM",
+     "title": "Excursion 2: Château de Vincennes & Bois de Vincennes",
+     "text": "Ride Métro line 1 all the way to the very end of the line on the eastern edge of Paris. Go inside Europe's tallest 14th-century moated medieval fortress keep and Sainte-Chapelle de Vincennes (free on the first Sunday of the month), then hike out into the Bois de Vincennes forest and lakes.",
+     "note": "Free entry inside the fortress keep on the first Sunday of the month (Jan 3). Opens at 10 AM.",
      "stops": [
-      "par-fontainebleau"
+      "par-vincennes"
      ],
      "mode": "transit"
     },
@@ -5346,12 +5346,12 @@
    "note": "Direct 15-min ride on Métro 14 from Saint-Lazare. Book a lane online."
   },
   {
-   "name": "Fontainebleau Palace free first-Sunday slot",
+   "name": "Château de Vincennes free first-Sunday slot",
    "when": "Sun Jan 3, 10 AM",
    "booked": false,
    "cost": "Free",
-   "url": "https://www.chateaudefontainebleau.fr/en/",
-   "note": "Free on the first Sunday of the month. 40-min Transilien R train from Gare de Lyon."
+   "url": "https://www.chateau-de-vincennes.fr/en",
+   "note": "Free entry inside the medieval keep on the first Sunday of the month. End of Métro line 1."
   },
   {
    "name": "Grand Palais ice rink",
