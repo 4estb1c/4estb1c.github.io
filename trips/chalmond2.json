@@ -3488,8 +3488,18 @@
    "label": "Thu · New Year's Eve",
    "date": "Dec 31",
    "hotel": "par-lodgein",
-   "tagline": "Montmartre pastries, Bouillon Chartier, covered passages, shopping inside Galeries Lafayette and Printemps, Palais Garnier, and midnight on the Seine.",
+   "tagline": "Sunrise run along the Seine, Montmartre pastries, Bouillon Chartier, covered passages, shopping inside Galeries Lafayette and Printemps, Palais Garnier, and midnight on the Seine.",
    "blocks": [
+    {
+     "time": "7:45 AM",
+     "title": "Sunrise Run Along the Seine Riverbanks",
+     "text": "Jog straight north from Hôtel Lodge In Paris 13 down to the car-free lower Seine quays and run west past Île Saint-Louis, Notre-Dame, and Square du Vert-Galant right as the sun rises (~8:44 AM). Turn around at any bridge (3 to 5 miles round-trip) and shower back at the hotel before Montmartre.",
+     "note": "Completely flat, zero traffic lights on the lower banks, and your best sober morning of the trip.",
+     "stops": [
+      "par-vertgalant"
+     ],
+     "mode": "walking"
+    },
     {
      "time": "10 AM",
      "title": "Pastries in Abbesses",
