@@ -3354,6 +3354,15 @@
    "city": "Paris",
    "source": "https://www.pachamama-paris.com/",
    "mapQuery": "Pachamama Paris, 46-48 Rue du Faubourg Saint-Antoine, 75012"
+  },
+  {
+   "id": "par-padel",
+   "name": "4PADEL Montreuil (Indoor Padel)",
+   "lat": 48.8675,
+   "lng": 2.4447,
+   "city": "Montreuil",
+   "source": "https://www.4padel.fr/clubs/montreuil",
+   "mapQuery": "4PADEL Montreuil, 156 Rue de la Nouvelle France, 93100 Montreuil"
   }
  ],
  "days": [
@@ -3858,11 +3867,11 @@
   },
   {
    "id": "jan3",
-   "label": "Sun · Vincennes Fortress, Sainte-Chapelle & Marais",
+   "label": "Sun · Vincennes Fortress, Indoor Padel & Marais",
    "date": "Jan 3",
    "year": "2027",
    "hotel": "par-lodgein",
-   "tagline": "Excursion 2 plus a packed Paris finale: far-east medieval fortress keep (free first Sunday) and Bois de Vincennes hike, back for Marais falafel, Sainte-Chapelle, Galerie Vivienne, and Bouillon Pigalle.",
+   "tagline": "Far-east medieval fortress keep (free first Sunday), a 90-minute indoor padel match right nearby, then back into Paris for Marais falafel, Sainte-Chapelle, Galerie Vivienne, and Bouillon Pigalle.",
    "blocks": [
     {
      "time": "10 AM",
@@ -3875,7 +3884,17 @@
      "mode": "transit"
     },
     {
-     "time": "1:45 PM",
+     "time": "12:30 PM",
+     "title": "Indoor Padel Match at 4PADEL Montreuil",
+     "text": "Ten minutes from Château de Vincennes: book a 60 to 90 minute court on one of five heated indoor padel courts (all filmed for highlights) with racket rentals, showers, and a sports bar on site.",
+     "note": "About €15 to €20/pp including racket rental. Book a court online ahead (or try UCPA Sport Station Paris 19 if you prefer closer to central Paris).",
+     "stops": [
+      "par-padel"
+     ],
+     "mode": "transit"
+    },
+    {
+     "time": "2:30 PM",
      "title": "Falafel on the Rue des Rosiers",
      "stops": [
       "par-asdufallafel"
@@ -3899,7 +3918,7 @@
      ]
     },
     {
-     "time": "2:45 PM",
+     "time": "3:15 PM",
      "title": "Place des Vosges and the Hôtel de Sully",
      "stops": [
       "par-placevosges",
@@ -3935,7 +3954,7 @@
      ]
     },
     {
-     "time": "4 PM",
+     "time": "4:15 PM",
      "title": "Sainte-Chapelle",
      "text": "Floor-to-ceiling 13th-century stained glass, brightest in morning light.",
      "note": "Book a timed slot online.",
@@ -3945,7 +3964,7 @@
      "mode": "transit"
     },
     {
-     "time": "5:15 PM",
+     "time": "5:30 PM",
      "title": "Galerie Vivienne and Stohrer",
      "text": "A mosaic-floored arcade, then a baba au rhum at the oldest pâtisserie in Paris.",
      "note": "Monday hours are unconfirmed.",
@@ -5318,6 +5337,14 @@
    "note": "Free entry inside Europe's tallest medieval keep on the first Sunday of the month."
   },
   {
+   "name": "4PADEL Montreuil indoor court",
+   "url": "https://www.4padel.fr/clubs/montreuil",
+   "when": "Sun Jan 3, 12:30 PM",
+   "booked": false,
+   "cost": "About €35",
+   "note": "Heated indoor padel court 10 minutes from Château de Vincennes, racket rental on site."
+  },
+  {
    "name": "Grand Palais ice rink (Night DJ session)",
    "when": "Fri Jan 1, 8 PM to 2 AM session",
    "booked": false,
@@ -5335,7 +5362,7 @@
   },
   {
    "name": "Sainte-Chapelle entry slot",
-   "when": "Sun Jan 3, 4 PM",
+   "when": "Sun Jan 3, 4:15 PM",
    "booked": false,
    "cost": "",
    "url": "https://www.sainte-chapelle.fr/en"

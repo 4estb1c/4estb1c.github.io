@@ -6643,5 +6643,30 @@
         "credit": "Mbzt · CC BY 3.0"
       }
     ]
+  },
+  "par-padel": {
+    "photos": [
+      {
+        "src": "images/galleries/par-padel/1.jpg",
+        "alt": "Die Arbeitsgruppen des Schweizer Padel Verbands",
+        "source": "https://commons.wikimedia.org/wiki/File:Arbeitsgruppen_SPV.png",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Arbeitsgruppen_SPV.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Swisspadel · CC BY-SA 4.0"
+      },
+      {
+        "src": "images/galleries/par-padel/2.jpg",
+        "alt": "Bagartorp padelbana. Bostadshus i Bagartorp, Solna.",
+        "source": "https://commons.wikimedia.org/wiki/File:Bagartorp_Padelbana_1000_Solnabilder.jpg",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bagartorp_Padelbana_1000_Solnabilder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Sniper Zeta · CC BY-SA 4.0"
+      },
+      {
+        "src": "images/galleries/par-padel/3.jpg",
+        "alt": "Padel Club playground in Bikás (hill) Park, Kelenföld neighborhood, District XI of Budapest.",
+        "source": "https://commons.wikimedia.org/wiki/File:Bik%C3%A1s_Park,_P%C3%A1del-Spielfeld,_2021_Kelenf%C3%B6ld.jpg",
+        "image_source": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Bik%C3%A1s_Park%2C_P%C3%A1del-Spielfeld%2C_2021_Kelenf%C3%B6ld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "credit": "Globetrotter19 · CC BY-SA 3.0"
+      }
+    ]
   }
 }
