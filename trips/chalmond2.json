@@ -3363,6 +3363,32 @@
    "city": "Montreuil",
    "source": "https://www.4padel.fr/clubs/montreuil",
    "mapQuery": "4PADEL Montreuil, 156 Rue de la Nouvelle France, 93100 Montreuil"
+  },
+  {
+   "id": "par-cafedemars",
+   "name": "Café de Mars",
+   "lat": 48.8569,
+   "lng": 2.3046,
+   "city": "Paris",
+   "source": "https://www.cafedemars.com/",
+   "mapQuery": "Café de Mars, 11 Rue Augereau, 75007"
+  },
+  {
+   "id": "par-ruecler",
+   "name": "Rue Cler Market Street & Bistros",
+   "lat": 48.8568,
+   "lng": 2.3059,
+   "city": "Paris",
+   "mapQuery": "Rue Cler, 75007 Paris"
+  },
+  {
+   "id": "par-fontainedemars",
+   "name": "La Fontaine de Mars",
+   "lat": 48.8584,
+   "lng": 2.3022,
+   "city": "Paris",
+   "source": "https://www.fontainedemars.com/",
+   "mapQuery": "La Fontaine de Mars, 129 Rue Saint-Dominique, 75007"
   }
  ],
  "days": [
@@ -3443,11 +3469,25 @@
     {
      "time": "7:15 PM",
      "title": "Dinner before the Night Walk",
-     "text": "Sit down for a warm, filling dinner near the Eiffel Tower and Champ de Mars to fuel up for the Christmas lights walk (keeping Day 1 sober).",
+     "text": "Sit down for a warm, filling bistro dinner just six minutes from the Eiffel Tower (Café de Mars on Rue Augereau) before starting your 8:30 PM Christmas lights walk.",
      "stops": [
-      "par-birhakeim"
+      "par-cafedemars"
      ],
-     "mode": "walking"
+     "mode": "walking",
+     "nearby": [
+      {
+       "id": "par-fontainedemars",
+       "text": "Classic 1908 checkered-tablecloth Southwest French bistro on Rue Saint-Dominique (cassoulet, duck confit)."
+      },
+      {
+       "id": "par-ruecler",
+       "text": "Pedestrian food street right nearby with casual cafés, crepes, and wine bistros."
+      },
+      {
+       "id": "par-carette",
+       "text": "Classic Trocadéro café facing the Eiffel Tower for a lighter meal and hot chocolate."
+      }
+     ]
     },
     {
      "time": "8:30 PM – 11:15 PM",
@@ -3534,6 +3574,29 @@
        "text": "Warm sweet crêpes below Sacré-Cœur, such as the homemade salted caramel. It opens at 11:30 AM on Thursdays, so make it the end of the walk."
       }
      ]
+    },
+    {
+     "time": "12 PM",
+     "title": "Lunch near Opéra before Shopping",
+     "text": "Quick, hot lunch on the way from Montmartre to Galeries Lafayette: fresh handmade udon with tempura at Udon Jubey, or pick one of the nearby options below.",
+     "stops": [
+      "par-udonjubey"
+     ],
+     "nearby": [
+      {
+       "id": "par-richer",
+       "text": "Relaxed Michelin Guide bistro serving nonstop, great fish and duck."
+      },
+      {
+       "id": "par-patesvivantes",
+       "text": "Hand-pulled noodles made in the window, cheap and fast."
+      },
+      {
+       "id": "par-aki",
+       "text": "French-Japanese bakery nearby for sandwiches and matcha pastries."
+      }
+     ],
+     "mode": "walking"
     },
     {
      "time": "1 PM",
@@ -3763,6 +3826,18 @@
       {
        "id": "par-eclairdegenie",
        "text": "Glossy éclairs in flavors like salted caramel and passion fruit."
+      },
+      {
+       "id": "par-udonjubey",
+       "text": "Hot udon with tempura near Palais-Royal if you want a savory sit-down lunch first."
+      },
+      {
+       "id": "par-breizh",
+       "text": "Savory buckwheat galettes and cider in the Marais."
+      },
+      {
+       "id": "par-avantcomptoir",
+       "text": "Standing charcuterie and small plates just across the river."
       }
      ],
      "note": "Pick one or two treats, not all four."
@@ -3814,6 +3889,10 @@
       {
        "id": "par-breizhodeon",
        "text": "A cheaper dinner of buckwheat galettes and cider, three minutes away. Saturday hours are unconfirmed, and it repeats the Dec 30 Breizh dinner."
+      },
+      {
+       "id": "par-bistrotdhenri",
+       "text": "Cozy Left Bank bistro nearby for duck confit and steak."
       }
      ]
     },
